@@ -124,3 +124,4 @@ Bila Kings minta video dibuatkan sekalian (bukan hanya prompt), pakai jalur rend
 - Isian poligon semi transparan wajib cukup pekat untuk dibedakan dari latar, tepinya lebih tebal dari garis biasa.
 - Periksa montase frame hasil render secara visual sebelum dinyatakan selesai; bila ada elemen yang tenggelam di latar, ganti warnanya dan render ulang.
 - Gaya suara patokan Kings untuk semua konten (2026-12-28): seperti video "20 Keanehan Peta Indonesia" https://youtu.be/grkIbk6fhKE — cepat, semangat, daging sejak detik pertama.
+- Target Kings (2026-12-28): persentase tetap menonton minimal 60% baru dianggap lumayan. Hook detik pertama, frame pertama, dan judul harus dikejar sampai target itu; Danau Nyos mencapai 53,1% dalam 45 menit pertama.
