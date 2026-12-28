@@ -213,3 +213,25 @@ Shorts). QC spacing: tandai posisi subjek pada selang waktu sama, jarak sama
 persis berarti linear berarti kaku. Perbaiki satu bagian setiap kali, uji
 gerak pendek, jangan tambah efek sebelum gerakan dasar terbaca tenaganya.
 Untuk kamera peta: label/batas target muncul sesaat sebelum kamera bergerak (antisipasi kamera), orbit/zoom ber-ease tidak linear dan tidak tanpa henti, lalu hold 0,4–0,8 detik di target dengan drift sangat lambat agar batas wilayah dan label sempat dibaca; chip fakta mendarat menyusul sesudah kamera berhenti, bukan serentak.
+
+## Gaya investigasi satelit (contoh pilihan Kings, 29 Des 2026)
+
+Kings menilai konten geografi contoh investigasi satelit (kasus cesium-137
+Cikande) lebih menarik penonton dari sisi editor, penataan, suara, dan
+ekspresinya. Bedah lengkap dan aturan penerapannya di
+`references/gaya-investigasi-satelit.md`; baca sebelum naskah dan storyboard
+Geography berikutnya. Intinya mengikat:
+
+- Naskah alur bukti/pertanyaan berantai (hook lokasi → pemicu → penelusuran →
+  dampak → payoff → pertanyaan penutup), bukan daftar fakta.
+- Kamera satelit bergerak terus mengikuti narasi; selingi peta dengan bukti
+  visual berlisensi jelas tampilan blur-fill; perbandingan citra dua waktu
+  bertanggal di poligon yang sama bila ada.
+- Penataan tiga lapis: kartu bab/fakta gelap di atas, label pil putih nama
+  tempat di titiknya plus chip tanggal/fakta kecil kiri atas, takarir satu
+  kalimat pendek di bawah. Poligon garis tipis mengikuti bentuk asli, satu
+  warna penanda konsisten dan berlawanan latar. Atribusi tetap di deskripsi,
+  tidak di frame.
+- Suara tenang tapi tegas: kalimat pendek satu fakta, angka/tanggal
+  eksplisit, atribusi lisan untuk klaim pihak lain, padat sekitar −14 LUFS.
+  Ketegangan dari urutan bukti, bukan teriakan.
