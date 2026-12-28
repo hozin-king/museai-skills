@@ -26,7 +26,7 @@ def pustaka():
 
 
 _L = None
-_v, _n, _t, _tab = [], [], [], []
+_v, _n, _t, _tab, _batas = [], [], [], [], []
 _nv = _nt = 0
 
 
@@ -38,6 +38,7 @@ def daftar(v, t, n=None):
         f = np.cross(v[t[:, 1]] - v[t[:, 0]], v[t[:, 2]] - v[t[:, 0]]); n = np.zeros_like(v)
         for k in range(3): np.add.at(n, t[:, k], f)
         n /= np.linalg.norm(n, axis=1, keepdims=True) + 1e-12
+    c = (v.min(0) + v.max(0)) / 2; _batas.append((*c, float(np.linalg.norm(v - c, axis=1).max()) if len(v) else 0.))
     _tab.append((_nv, len(v), _nt, len(t))); _v.append(v); _n.append(np.asarray(n, np.float32)); _t.append(t)
     _nv += len(v); _nt += len(t)
     return len(_tab) - 1
@@ -223,12 +224,12 @@ _c = {}
 
 def _data():
     if _c.get("n") != (len(_tab), len(_tx)):
-        _c.update(n=(len(_tab), len(_tx)), V=np.concatenate(_v), N=np.concatenate(_n), T=np.concatenate(_t), ms=np.array(_tab, np.int32),
+        _c.update(n=(len(_tab), len(_tx)), V=np.concatenate(_v), N=np.concatenate(_n), T=np.concatenate(_t), ms=np.array(_tab, np.int32), B=np.array(_batas, np.float32),
                   tx=np.array([t[:3] for t in _tx] or [(0, 1, 1)], np.int32), TX=np.concatenate([t[3].ravel() for t in _tx] or [np.zeros(3, np.uint8)]))
     return _c
 
 
-def render(ad, kam, cahaya, W, H, ss=2):
+def render(ad, kam, cahaya, W, H, ss=2, sm=1536):
     """kam: dict pos, lihat, fov(derajat tegak), fokus, bukaan. cahaya: dict."""
     global _L
     if _L is None: _L = pustaka()
@@ -241,5 +242,5 @@ def render(ad, kam, cahaya, W, H, ss=2):
                     kam.get("benih", 0), *cahaya.get("pusat", (0, .8, 0)), cahaya.get("jari", 5.), len(lp), *[x for l in lp for x in l]], np.float32)
     out = np.empty((H, W, 3), np.uint8); f = lambda a: np.ascontiguousarray(a).ctypes.data_as(ctypes.c_void_p)
     M = np.array(ad.M, np.float32); ob = np.array(ad.ob, np.int32); mt = np.array(ad.mt, np.float32)
-    _L.render(W, H, ss, len(ob), f(M), f(ob), f(d["ms"]), f(d["V"]), f(d["N"]), f(d["T"]), f(mt), f(cam), f(par), f(d["tx"]), f(d["TX"]), f(out))
+    _L.render(W, H, ss, sm, len(ob), f(M), f(ob), f(d["ms"]), f(d["V"]), f(d["N"]), f(d["T"]), f(mt), f(cam), f(par), f(d["tx"]), f(d["TX"]), f(d["B"]), f(out))
     return out

@@ -45,27 +45,37 @@ static int klip(const float in[3][9],float out[4][9],float zn){int n=0;for(int i
 
 /* par: 0-2 arah cahaya, 3-5 warna terang, 6-8 warna bayangan, 9-11 kabut, 12 jarak kabut, 13 langit(0 siang,1 malam,2 senja,3 subuh,4 polos), 14 garis, 15 fokus, 16 bukaan, 17 benih,
    18-20 titik tengah shadow, 21 jari shadow, 22 n lampu, 23.. lampu: x y z r g b radius */
-int render(int W,int H,int S,int no,const float*M,const int*ob,const int*ms,const float*V,const float*N,const int*T,const float*mat,const float*cam,const float*par,const int*tx,const uint8_t*TX,uint8_t*out){
+int render(int W,int H,int S,int SM,int no,const float*M,const int*ob,const int*ms,const float*V,const float*N,const int*T,const float*mat,const float*cam,const float*par,const int*tx,const uint8_t*TX,const float*bd,uint8_t*out){
   int w=W*S,h=H*S,np=w*h; const float*R=cam+3;float f=cam[12]*h*.5f; /* cam: pos3, R9 (kanan,atas,belakang), f */
   size_t cap=1<<16,nt=0;Tri*tr=malloc(cap*sizeof(Tri));int*id=malloc(np*4);float*zb=malloc(np*4);
   memset(id,255,np*4);memset(zb,0,np*4);
-  #define SM 1536
-  float*sm=malloc(SM*SM*4);for(int i=0;i<SM*SM;i++)sm[i]=1e9f;
+  float*sm=malloc((size_t)SM*SM*4);for(int i=0;i<SM*SM;i++)sm[i]=1e9f;
   float L[3]={par[0],par[1],par[2]},lx[3],ly[3];{float up[3]={0,1,0};if(fabsf(L[1])>.98f){up[1]=0;up[2]=1;}lx[0]=up[1]*L[2]-up[2]*L[1];lx[1]=up[2]*L[0]-up[0]*L[2];lx[2]=up[0]*L[1]-up[1]*L[0];float q=1/sqrtf(lx[0]*lx[0]+lx[1]*lx[1]+lx[2]*lx[2]);for(int i=0;i<3;i++)lx[i]*=q;ly[0]=L[1]*lx[2]-L[2]*lx[1];ly[1]=L[2]*lx[0]-L[0]*lx[2];ly[2]=L[0]*lx[1]-L[1]*lx[0];}
   const float*SC=par+18;float SR=par[21],sk=SM*.5f/SR;
   float*NM=malloc(no*36);
   for(int o=0;o<no;o++){const float*m=M+o*12;float*n=NM+o*9;/* cofactor */
     n[0]=m[5]*m[10]-m[6]*m[9];n[1]=m[6]*m[8]-m[4]*m[10];n[2]=m[4]*m[9]-m[5]*m[8];n[3]=m[2]*m[9]-m[1]*m[10];n[4]=m[0]*m[10]-m[2]*m[8];n[5]=m[1]*m[8]-m[0]*m[9];n[6]=m[1]*m[6]-m[2]*m[5];n[7]=m[2]*m[4]-m[0]*m[6];n[8]=m[0]*m[5]-m[1]*m[4];
     float det=m[0]*n[0]+m[1]*n[1]+m[2]*n[2];if(det<0)for(int i=0;i<9;i++)n[i]=-n[i];}
-  float*wv=0;size_t wc=0;
+  float*wv=0;size_t wc=0;float tanv=1/cam[12],tanh=tanv*w/h;
   for(int o=0;o<no;o++){const float*m=M+o*12;const int*q=ms+ob[o]*4;const float*v=V+q[0]*3,*nn=N+q[0]*3;const int*t=T+q[2]*3;int fl=(int)mat[o*16+8];
+    /* culling aman: bola pembatas objek; di luar kamera tidak digambar, di luar area bayangan tidak melempar bayangan.
+       Margin dilebihkan supaya tidak ada piksel hasil akhir yang berubah. */
+    const float*b=bd+ob[o]*4;float sc=fmaxf(sqrtf(m[0]*m[0]+m[4]*m[4]+m[8]*m[8]),fmaxf(sqrtf(m[1]*m[1]+m[5]*m[5]+m[9]*m[9]),sqrtf(m[2]*m[2]+m[6]*m[6]+m[10]*m[10])));
+    float rw=b[3]*sc*1.02f+.01f,wx=m[0]*b[0]+m[1]*b[1]+m[2]*b[2]+m[3],wy=m[4]*b[0]+m[5]*b[1]+m[6]*b[2]+m[7],wz=m[8]*b[0]+m[9]*b[1]+m[10]*b[2]+m[11];
+    float dx=wx-cam[0],dy=wy-cam[1],dz=wz-cam[2];
+    float cx=R[0]*dx+R[1]*dy+R[2]*dz,cy=R[3]*dx+R[4]*dy+R[5]*dz,cz=-(R[6]*dx+R[7]*dy+R[8]*dz);
+    int terlihat=(cz+rw>.06f&&fabsf(cx)<(cz+rw)*tanh+rw&&fabsf(cy)<(cz+rw)*tanv+rw&&mat[o*16+12]>0);
+    float sx=lx[0]*(wx-SC[0])+lx[1]*(wy-SC[1])+lx[2]*(wz-SC[2]),sy=ly[0]*(wx-SC[0])+ly[1]*(wy-SC[1])+ly[2]*(wz-SC[2]);
+    int bayang=(!(fl&1)&&fabsf(sx)<SR+rw&&fabsf(sy)<SR+rw);
+    if(!terlihat&&!bayang)continue;
     if((size_t)q[1]*6>wc){wc=q[1]*6;free(wv);wv=malloc(wc*4);}
     float mnz=1e9;for(int i=0;i<q[1];i++){const float*p=v+i*3;float x=m[0]*p[0]+m[1]*p[1]+m[2]*p[2]+m[3],y=m[4]*p[0]+m[5]*p[1]+m[6]*p[2]+m[7],z=m[8]*p[0]+m[9]*p[1]+m[10]*p[2]+m[11];
       float dx=x-cam[0],dy=y-cam[1],dz=z-cam[2];float*c=wv+i*6;c[0]=R[0]*dx+R[1]*dy+R[2]*dz;c[1]=R[3]*dx+R[4]*dy+R[5]*dz;c[2]=-(R[6]*dx+R[7]*dy+R[8]*dz);
       dx=x-SC[0];dy=y-SC[1];dz=z-SC[2];c[3]=(lx[0]*dx+lx[1]*dy+lx[2]*dz)*sk+SM*.5f;c[4]=(ly[0]*dx+ly[1]*dy+ly[2]*dz)*sk+SM*.5f;c[5]=-(L[0]*dx+L[1]*dy+L[2]*dz);if(c[2]>-1e9&&c[2]<mnz)mnz=c[2];}
     for(int i=0;i<q[3];i++){const int*k=t+i*3;const float*A=wv+k[0]*6,*B=wv+k[1]*6,*D=wv+k[2]*6;
-      if(!(fl&1)){float x0=A[3],y0=A[4],x1=B[3],y1=B[4],x2=D[3],y2=D[4];float ar=(x1-x0)*(y2-y0)-(x2-x0)*(y1-y0);if(fabsf(ar)>1e-6f){int xa=(int)cl(fminf(x0,fminf(x1,x2)),0,SM-1),xb=(int)cl(fmaxf(x0,fmaxf(x1,x2))+1,0,SM-1),ya=(int)cl(fminf(y0,fminf(y1,y2)),0,SM-1),yb=(int)cl(fmaxf(y0,fmaxf(y1,y2))+1,0,SM-1);float ia=1/ar;
+      if(bayang){float x0=A[3],y0=A[4],x1=B[3],y1=B[4],x2=D[3],y2=D[4];float ar=(x1-x0)*(y2-y0)-(x2-x0)*(y1-y0);if(fabsf(ar)>1e-6f&&fmaxf(x0,fmaxf(x1,x2))>=0&&fminf(x0,fminf(x1,x2))<SM&&fmaxf(y0,fmaxf(y1,y2))>=0&&fminf(y0,fminf(y1,y2))<SM){int xa=(int)cl(fminf(x0,fminf(x1,x2)),0,SM-1),xb=(int)cl(fmaxf(x0,fmaxf(x1,x2))+1,0,SM-1),ya=(int)cl(fminf(y0,fminf(y1,y2)),0,SM-1),yb=(int)cl(fmaxf(y0,fmaxf(y1,y2))+1,0,SM-1);float ia=1/ar;
           for(int y=ya;y<=yb;y++)for(int x=xa;x<=xb;x++){float px=x+.5f,py=y+.5f;float w1=((px-x0)*(y2-y0)-(x2-x0)*(py-y0))*ia,w2=((x1-x0)*(py-y0)-(px-x0)*(y1-y0))*ia,w0=1-w1-w2;if(w0>=0&&w1>=0&&w2>=0){float z=w0*A[5]+w1*B[5]+w2*D[5];if(z<sm[y*SM+x])sm[y*SM+x]=z;}}}}
+      if(!terlihat)continue;
       if(A[2]<.06f&&B[2]<.06f&&D[2]<.06f)continue;
       float in[3][9];for(int j=0;j<3;j++){const float*c=wv+k[j]*6,*p=v+k[j]*3,*u=nn+k[j]*3;in[j][0]=c[0];in[j][1]=c[1];in[j][2]=c[2];memcpy(in[j]+3,p,12);memcpy(in[j]+6,u,12);}
       float ou[4][9];int nn2=klip(in,ou,.06f);

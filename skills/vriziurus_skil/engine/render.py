@@ -16,7 +16,7 @@ from gerak import *
 from lokasi import KODE, bangun
 import lipsync
 
-MUTU = {"tinggi": (1080, 1920, 2, 16), "sedang": (720, 1280, 2, 18), "draf": (360, 640, 2, 22)}
+MUTU = {"tinggi": (1080, 1920, 2, 16), "sedang": (720, 1280, 2, 18), "pratinjau": (540, 960, 1, 23), "draf": (360, 640, 1, 24)}
 WSUB = {"Raka": "#FFFFFF", "Dimas": "#FFDE3B", "Kak Sari": "#C9A6FF", "Abah": "#FF9238", "Mamah": "#FF7FBF", "Bu Euis": "#46CDC3", "Lala": "#A8F05A", "Mang Ujang": "#E4A873", "Pak RT": "#5AC878", "Pak Darto": "#78DC8C", "Pak Beni": "#A5BEFF", "Nek Iyah": "#FF6B6B"}
 KARTU = 3.0  # detik kartu akhir
 LAJU = {"Raka": 2.4, "Dimas": 3.2, "Abah": 2.9, "Bu Euis": 3.0, "Pak Beni": 3.1, "Nek Iyah": 3.1, "Lala": 3.3}
@@ -317,7 +317,7 @@ class Scene:
             if j == "kipas": [A.tambah(kotak(.13, .015, .78, .005, 1), G(*q) @ RY(t * 5.5 + k * 2.094) @ G(0, 0, .46) @ RZ(.18), "#F1EDE2", flag=TANPA_BAYANG) for k in range(3)]
         if s.kode[:2] in ("RM", "SK") and s.kode not in ("RM4", "SK1"):  # debu cahaya
             for k in range(14): a = k * 2.399; A.tambah(bola(1, 1, 1, 6, 4), G(1.9 * math.sin(a * 3 + t * .07), .5 + (k * .37 + t * .035) % 1.9, -.6 + 1.7 * math.cos(a * 5 + t * .05)) @ S(.0065), "#FFF4CF", flag=TANPA_BAYANG | TANPA_GARIS | POLOS, alfa=.5)
-        k = s.kam(i); c = dict(cah); L = np.array(k["lihat"]); c["pusat"] = (float(L[0]) * .8, .8, float(L[2]) * .6 - .3); cs = next((q for q in s.km if q["a"] <= t + 1e-6 < q["b"]), s.km[-1]); c["jari"] = min(c["jari"], 3.4 if cs["jenis"] in ("CU", "ECU", "MCU") else 4.6 if cs["jenis"] in ("MS", "OTS") else 9); k["benih"] = i % 97; return render(A, k, c, W, H, ss)
+        k = s.kam(i); c = dict(cah); L = np.array(k["lihat"]); c["pusat"] = (float(L[0]) * .8, .8, float(L[2]) * .6 - .3); cs = next((q for q in s.km if q["a"] <= t + 1e-6 < q["b"]), s.km[-1]); c["jari"] = min(c["jari"], 3.4 if cs["jenis"] in ("CU", "ECU", "MCU") else 4.6 if cs["jenis"] in ("MS", "OTS") else 9); k["benih"] = i % 97; return render(A, k, c, W, H, ss, sm=1536 if W >= 720 else 768)
 
     def _mb(s, q, t, tg):
         dua, pg = Bd.JENIS[q["j"]]
@@ -488,7 +488,9 @@ def main():
         _S[s.i] = s
         for i in range(0, s.N, 30): p = str(pot / f"{len(semua):04d}.mp4"); semua.append(p); Path(p + ".json").exists() or kerja.append((len(semua) - 1, s.i, i, min(s.N, i + 30), p, W, H, sup, crf, None))
     if kerja:
-        from dasar import pustaka; pustaka(); ss[0].gambar(0, 90, 160, 1); n = len(kerja); sel = 0; q = mp.get_context("fork").Pool(max(1, os.cpu_count() or 1), maxtasksperchild=12); it = q.imap_unordered(_bagian, kerja); lama = 0.
+        from dasar import pustaka; pustaka()
+        for s in ss: s.gambar(0, 90, 160, 1)  # hangatkan cache mesh/tekstur/lokasi semua scene; worker fork mewarisinya
+        n = len(kerja); sel = 0; q = mp.get_context("fork").Pool(max(1, min(4, os.cpu_count() or 1))); it = q.imap_unordered(_bagian, kerja); lama = 0.
         try:
             for k, g in it:
                 if g is None: print("TAHAP GAGAL: ffmpeg gagal menulis potongan", k); q.terminate(); return 2

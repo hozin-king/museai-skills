@@ -133,7 +133,7 @@ Kerjakan semuanya tanpa bertanya:
 2. Lengkapi `film.json`: lokasi, waktu, letak tokoh, kostum, benda, aksi fisik, emosi per baris. Ikuti "Menulis scene yang hidup" di `references/scene-production.md`.
 3. `cek`, perbaiki sampai lulus.
 4. `uji`, buka lembar gambarnya, perbaiki yang salah menurut `references/quality-control.md` bagian A. Ulangi seperlunya.
-5. `film`. Ulangi perintah yang sama selama muncul `LANJUTKAN`. Mutu lebih penting daripada cepat; jangan menurunkan resolusi diam-diam.
+5. `film`. Ulangi perintah yang sama selama muncul `LANJUTKAN`. Mutu lebih penting daripada cepat; jangan menurunkan resolusi diam-diam. Untuk iterasi cepat pakai `--mutu pratinjau` (540x960) dulu, render `tinggi` hanya sekali di akhir; detail optimasi dan angka terukurnya di `references/mesin-render.md`.
 6. Lihat `judul-lembar.jpg` dan laporan. Gagal: perbaiki, render ulang.
 7. Serahkan MP4 sebagai berkas yang bisa diunduh, dengan laporan di bawah.
 
