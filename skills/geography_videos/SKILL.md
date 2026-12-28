@@ -235,3 +235,32 @@ Geography berikutnya. Intinya mengikat:
 - Suara tenang tapi tegas: kalimat pendek satu fakta, angka/tanggal
   eksplisit, atribusi lisan untuk klaim pihak lain, padat sekitar −14 LUFS.
   Ketegangan dari urutan bukti, bukan teriakan.
+
+## Gaya sejarah tempat ikonik (contoh Kelok 9 pilihan Kings, 29 Des 2026)
+
+Kings menunjuk video TikTok Raffi Clips Geografi soal sejarah Kelok 9
+https://www.tiktok.com/@raffi.clips.geografi/video/7724463009623543060,
+menilainya bagus, dan meminta diterapkan jadi skill. Bedah lengkap di
+`references/gaya-sejarah-tempat-kelok9.md`; baca sebelum naskah dan
+storyboard Geography bertema tempat bersejarah. Intinya mengikat:
+
+- Rangka "tempat yang lahir, kewalahan, diselamatkan": satu tempat, satu
+  garis waktu (dibangun/dibentuk → masalah membesar → solusi modern →
+  warisan hari ini), ditutup tantangan orang kedua yang loop ke hook.
+  Digilir anti-templat bersama investigasi satelit dan rangka lain;
+  jangan rangka sama dua video berurutan.
+- Bentuk aneh tempatnya adalah subjek besar sejak frame pertama
+  (40–60% frame, bergerak sejak detik 0); yang bergerak waktunya,
+  bukan pindah-pindah lokasi.
+- Teks babak besar 3–6 kata kata kerja konkret di pergantian babak
+  (maksimal dua kali per Shorts), menggantikan kartu bab gaya
+  investigasi — pilih satu gaya penataan per video, jangan ditumpuk.
+  Takarir satu kalimat pendek di bawah, label hanya yang diperlukan,
+  atribusi di deskripsi saja.
+- Angka/tahun eksplisit jadi jangkar dan re-hook tiap babak; fakta
+  diverifikasi ulang dari sumber publik, tidak menyalin kalimat,
+  ilustrasi, atau tagar referensi (ATM pola saja).
+- Suara Gadis ekspresif patokan Kings, taruhan orang kedua di hook dan
+  penutup, sekitar −14 LUFS. Gerbang ganda ≥85/100, tetap menonton
+  ≥60%, thumbnail full hook buatan sendiri, upload private dulu,
+  penanda AI diurus Kings.
