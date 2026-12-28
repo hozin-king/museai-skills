@@ -1527,3 +1527,36 @@ faktor keberuntungan akun.
    dasbor dua angka; yang menang diulang polanya dengan sudut baru, yang
    datar diganti satu variabelnya. Referensi tidak pernah jadi alasan
    menyalin judul, kata kunci, atau thumbnail channel besar apa adanya.
+
+### Alat cek metadata: MW Metadata (mattw.io), diberi Kings 28 Des 2026
+
+Kings memberi alat https://mattw.io/youtube-metadata/ untuk mengecek
+channel atau video: "nih lu bisa pake tools ini untuk cek cek ch nya
+atau video nya". Alat ini (MW Metadata) mengambil detail metadata satu
+video beserta pengunggahnya, satu playlist beserta pembuatnya, atau satu
+channel, dari tautan/ID video, Shorts, playlist, channel ID, username,
+handle @, atau custom URL. Hasilnya bisa diekspor sebagai zip berisi
+about.txt, video.json / playlist.json / channel.json, filmot.json bila
+ada arsipnya, dan thumbnail; ada juga reverse image search thumbnail.
+
+Cara pakainya di Hozin Wate — alat cek metadata dan bank referensi:
+
+1. **Cek channel/video sendiri**: verifikasi metadata publik Hozin Wate
+   dan video kita (judul, deskripsi, tag/kata kunci yang terbaca,
+   thumbnail, tanggal, kategori) sesudah upload/publik, sebagai cek
+   mandiri tambahan di audit pra-produksi dan cek jam pertama. Angka
+   retensi/CTR tetap hanya dari Studio Analytics, alat ini tidak
+   menggantikannya.
+2. **Bank referensi**: saat mengaudit video/channel referensi yang
+   Kings kirim atau dari riset tren, ambil metadatanya lewat alat ini
+   dan catat polanya (pola judul, kata kunci/tag yang dipakai,
+   thumbnail, struktur deskripsi) ke bank referensi Hozin Wate di atas.
+   Yang diambil hanya polanya untuk ATM (amati, tiru, modifikasi);
+   judul, kata kunci, dan thumbnail channel besar tidak pernah disalin
+   apa adanya (pelajaran audit Hendra Guci kedua).
+3. **Batas aman**: alat pihak ketiga ini hanya diberi tautan/ID publik
+   video atau channel. Jangan pernah memasukkan kredensial, cookie,
+   token, atau tautan private/unlisted yang belum boleh tersebar, dan
+   jangan login lewat alat ini. Hasil metadata pihak ketiga adalah
+   bahan cek, bukan fakta resmi; bila berbeda dengan Studio, angka dan
+   status Studio yang berlaku.
