@@ -1,0 +1,10 @@
+{
+  "name": "paperwork-skill-runtime",
+  "private": true,
+  "type": "module",
+  "description": "Runtime for the Paperwork skill: renders explainer scenes to MP4 with headless Chrome.",
+  "dependencies": {
+    "puppeteer-core": "^26.2.0",
+    "three": "0.187.0"
+  }
+}

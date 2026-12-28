@@ -1,0 +1,5 @@
+name: "paperwork"
+title: "Paperwork 3D Cara Kerja"
+description: "Buat video animasi 3D cara kerja mesin/mekanisme dari kode three.js tanpa berkas model: bagian detail, gerakan terhubung fisik, cutaway, exploded view, label, partikel aliran, render MP4 vertikal Shorts 720x1280 mode CPU; pakai saat Kings minta konten cara kerja, kenapa mesin bisa, animasi 3D alat berat, atau menyebut Paperwork."
+category: "Work and knowledge"
+include_in_prompt: true
