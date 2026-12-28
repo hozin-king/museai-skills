@@ -1271,3 +1271,57 @@ otomatis haram; yang dihukum templat massal tanpa orisinalitas). Tiga uji
 sebelum produksi berikutnya: grid channel terbaca satu janji? video ini bisa
 ditukar judulnya dengan video kemarin tanpa terasa beda? ada materi orang lain
 yang jadi tulang punggungnya? Satu saja ya = perbaiki dulu.
+
+## Audit klip Raditya Dika "Rahasia Algoritma YouTube 2026" (28 Des 2026)
+
+Shorts 46 detik https://www.youtube.com/shorts/3i5NdKSvS_4, klip podcast
+(Malaka Podcast) diunggah channel klip Clippiwwww, ±1.430 penayangan saat
+dicek. Ditranskrip pakai tool sendiri: 119 kata, bahasa Indonesia. Isinya
+satu pegangan Raditya Dika dari dulu: konten yang baik itu soal data, dan
+datanya cuma dua — (1) **CTR tinggi**: thumbnail dan judul terlihat lalu
+diklik orang; (2) **audience satisfaction tinggi**, diukur dari **retensi**:
+berapa persen video ditonton sampai habis (ada yang menyebut 30–40%, podcast
+biasanya lebih rendah). Dua data itu yang selalu dia pakai.
+
+**Yang benar dan sudah kita jalankan:**
+
+- Kerangkanya sehat dan bukan rahasia baru: kemasan membuat orang masuk
+  (judul + thumbnail), isi membuat orang bertahan (retensi/kepuasan). Itu
+  persis standar Kings semua hook daging semua + storytelling + gerbang mutu
+  ganda sebelum render, dan pelajaran Danny Why/Arnas St: kemasan diputuskan
+  sebelum produksi, angka dibaca sesudah tayang.
+- Kesederhanaannya yang berharga: dua angka pegangan, bukan puluhan metrik.
+  Sejalan permintaan Kings agar Dosis tidak overload dan ngawur — tiap video
+  dinilai dari dua angka intinya dulu, metrik lain hanya pendukung.
+
+**Nuansa yang wajib dibedakan untuk Hozin Wate:**
+
+- **CTR adalah metrik video panjang/pencarian, bukan Shorts feed.** Di feed
+  Shorts penonton tidak mengklik thumbnail; padanannya adalah **tetap
+  menonton** (tidak skip di detik pertama) dan frame pertama lulus tes mute.
+  Judul/thumbnail Shorts tetap hook untuk pencarian dan halaman channel, tapi
+  jangan menilai Shorts dari CTR. Sebaliknya video panjang kita (7 Tempat,
+  10 Raksasa) wajib dibaca CTR + rata-rata durasi tontonnya, seperti aturan
+  audit Arnas St.
+- **Angka retensi 30–40% itu konteks video panjang/podcast**, bukan Shorts.
+  Standar Kings tidak turun: Shorts tetap menonton minimal 60%, APV minimal
+  85% durasi. Untuk video panjang, retensi rata-rata 30–40% adalah kisaran
+  wajar pembanding, bukan target rendah yang dikejar.
+- Judul klipnya sendiri contoh kemasan yang tidak kita tiru: "Rahasia
+  Algoritma 2026" padahal isinya prinsip lama yang dia pakai dari dulu. Hook
+  Kings tetap jujur sesuai isi.
+- Klip ini sendiri adalah potongan podcast orang lain di channel klip —
+  pola reused content/clipper yang sudah ditolak untuk channel utama (audit
+  Johansa/Panji/Andree Tani). Yang diambil isinya, bukan format klipnya.
+
+**Aturan turunan — dasbor dua angka tiap video:**
+
+1. Shorts: tetap menonton (%) + APV/retensi. Video panjang: CTR (%) +
+   rata-rata durasi tonton/retensi (%).
+2. Dua angka itu dicatat di paket hook/log eksperimen tiap video sesudah cek
+   jam pertama dan cek 3–4 hari, lalu dibandingkan antarvideo seformat di
+   audit pra-produksi berikutnya. Kemasan lemah (CTR/tetap menonton rendah,
+   retensi bagus) = perbaiki judul/thumbnail/frame pertama; isi lemah
+   (kemasan bagus, retensi rendah) = perbaiki storytelling dan kepadatan.
+3. Jangan menambah metrik pegangan baru tanpa alasan data; dua angka ini
+   cukup untuk memutuskan perbaikan berikutnya, satu variabel sekali ubah.
