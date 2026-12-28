@@ -1,0 +1,149 @@
+{
+  "version": 1,
+  "video": "muse-video-2",
+  "title": "Koin yang belum mendarat",
+  "language": "id",
+  "fps": 60,
+  "width": 1080,
+  "height": 1920,
+  "wpm": 180,
+  "duration_frames": 420,
+  "style_key": "Original six-part block people with short cylindrical heads, square 2x2 torsos and four rigid 1x2 limbs rotating at shoulders and hips. Flat hand bands, no fingers. Simple expressive faces, tactile toy surfaces. Bright stylized 3D, clean shapes, soft key light, readable silhouettes. Vertical 9:16. Keep headroom and lower third clear. No logos, letters, captions, counters, game UI, speech or music.",
+  "cast": [
+    {
+      "id": "nara",
+      "color": "#00AEB5",
+      "description": "Nara, short dark geometric hair, teal shirt, navy trousers and coral shoes. Dot eyes. No accessories."
+    }
+  ],
+  "blocks": [
+    {
+      "id": "01",
+      "text": "Di kota ini, setiap lompatan menghasilkan satu koin. Nara melompat tiga kali.",
+      "start_frame": 0,
+      "end_frame": 240,
+      "source_seconds": 5,
+      "character_ids": [
+        "nara"
+      ],
+      "scene": "Only Nara, full figure centered over the paving stone, facing us. She starts mid-jump. Keep her shoes and the ground visible.",
+      "role": "Aturan dan percobaan"
+    },
+    {
+      "id": "02",
+      "text": "Kok koinnya cuma dua? Ternyata koin terakhir ikut melompat.",
+      "start_frame": 240,
+      "end_frame": 420,
+      "source_seconds": 5,
+      "character_ids": [
+        "nara"
+      ],
+      "scene": "Only Nara, standing on the center paving stone. Two gold coins lie by her feet. Keep a third coin out of view until the final beat.",
+      "role": "Selisih dan bukti"
+    }
+  ],
+  "shots": [
+    {
+      "block": "01",
+      "start_frame": 0,
+      "end_frame": 80,
+      "trigger": 0,
+      "move": "hold",
+      "action": "Start mid-jump. Nara lands with a rigid bounce and a gold coin drops onto the paving stone.",
+      "caption_y": 0.75,
+      "pose": "jump",
+      "prop": "none"
+    },
+    {
+      "block": "01",
+      "start_frame": 80,
+      "end_frame": 160,
+      "trigger": 4,
+      "move": "hold",
+      "action": "She springs again. A second coin glints in sunlight, then settles next to the first.",
+      "caption_y": 0.75,
+      "pose": "jump",
+      "prop": "coin"
+    },
+    {
+      "block": "01",
+      "start_frame": 160,
+      "end_frame": 240,
+      "trigger": 8,
+      "move": "hold",
+      "action": "A third jump. Nara lands and glances down. The two ground coins stay put.",
+      "caption_y": 0.75,
+      "pose": "jump",
+      "prop": "coin"
+    },
+    {
+      "block": "02",
+      "start_frame": 240,
+      "end_frame": 320,
+      "trigger": 12,
+      "move": "push",
+      "action": "Show just the two coins on the ground. Nara raises both arms in disbelief.",
+      "caption_y": 0.75,
+      "pose": "shock",
+      "prop": "none"
+    },
+    {
+      "block": "02",
+      "start_frame": 320,
+      "end_frame": 420,
+      "trigger": 16,
+      "move": "pull",
+      "action": "Tilt up as Nara points. A third coin is still bouncing above her head. Hold it at the apex.",
+      "caption_y": 0.75,
+      "pose": "point",
+      "prop": "coin"
+    }
+  ],
+  "graphics": [
+    {
+      "start": 0,
+      "end": 0.9,
+      "x": 0.21,
+      "y": 0.25,
+      "text": "0",
+      "color": "#FFDA55",
+      "font_size": 100,
+      "outline_px": 7,
+      "owner": "nara",
+      "reason": "Belum ada koin yang mendarat."
+    },
+    {
+      "start": 0.9,
+      "end": 2.2,
+      "x": 0.21,
+      "y": 0.25,
+      "text": "1",
+      "color": "#FFDA55",
+      "font_size": 100,
+      "outline_px": 7,
+      "owner": "nara",
+      "reason": "Koin pertama menyentuh tanah."
+    },
+    {
+      "start": 2.2,
+      "end": 7,
+      "x": 0.21,
+      "y": 0.25,
+      "text": "2",
+      "color": "#FFDA55",
+      "font_size": 100,
+      "outline_px": 7,
+      "owner": "nara",
+      "reason": "Koin kedua mendarat. Tahan angka dua saat koin ketiga masih di udara."
+    }
+  ],
+  "boom_at": 5.35,
+  "world_key": "Sunny peach plaza with a clear blue skyline. Soft daylight from the left. A pale square paving stone at center. Small round gold coins have a smooth rim. Reserve space on the left above shoulder level.",
+  "music_ducks": [
+    {
+      "start": 4.0,
+      "end": 5.28,
+      "db": -3
+    }
+  ]
+}

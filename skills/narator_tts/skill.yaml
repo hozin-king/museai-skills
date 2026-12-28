@@ -1,0 +1,4 @@
+name: narator_tts
+description: "Narator TTS bahasa Indonesia gaya Narator_TTS: edge-tts Gadis/Ardi, preset energik/ceria/dramatis, tag [JEDA] dan [SFX], auto-ducking BGM; pakai saat Kings minta narasi MP3 dengan efek, jeda, atau musik latar."
+version: 1.0.0
+entry: SKILL.md

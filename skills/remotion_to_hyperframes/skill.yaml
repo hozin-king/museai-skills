@@ -1,0 +1,5 @@
+name: "remotion_to_hyperframes"
+title: "Remotion To Hyperframes (HyperFrames)"
+description: "Bawa kode video yang sudah ada ke HyperFrames dan verifikasi frame demi frame: Remotion, Motion Canvas, Lottie, Three.js, p5.js, canvas, HTML/CSS, Manim, After Effects, Blender. Pakai saat Kings minta porting/konversi animasi ke HyperFrames."
+category: "Work and knowledge"
+include_in_prompt: true

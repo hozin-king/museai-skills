@@ -1,0 +1,10 @@
+# Notice
+
+- Sumber: repo GitHub `https://github.com/AgriciDaniel/claude-shorts`, dikloning ke `~/workspace/tools/claude-shorts-src`.
+- Commit terpin: `a369fad9d84287edbb8fa3ab515f268e770f683b` (2026-04-10).
+- Dipasang: 2026-12-27 (Asia/Jakarta) sebagai skill khusus `claude_shorts` di `~/workspace/custom-skills/claude_shorts/`, atas permintaan Kings ("ini juga" + tautan repo).
+- Persetujuan risiko: pemasangan sempat terblokir pemeriksaan risiko eksekusi; Kings menyetujui eksplisit pada 2026-12-27: "Tetap lanjutkan instalasi claude-shorts meski gagal pemeriksaan risiko eksekusi". Persetujuan itu hanya untuk pemasangan ini.
+- Lisensi: MIT, Copyright (c) 2026 Daniel Agrici. Berkas `LICENSE` disertakan di folder ini.
+- Pemeriksaan keamanan (2026-12-27): skrip Python hanya mengimpor pustaka standar di permukaan (argparse, json, os, subprocess, sys, tempfile, time, glob); faster-whisper/MediaPipe/OpenCV diimpor di dalam fungsi saat dipakai. `subprocess` hanya menjalankan `ffmpeg`/`ffprobe` lokal. Tidak ditemukan impor jaringan (requests/urllib/socket), kredensial, API key, atau token. Satu-satunya server jaringan adalah server HTTP lokal `127.0.0.1` di `remotion/render.mjs` untuk menyajikan klip ke Remotion. `setup.sh`/`install.sh` repo tidak dijalankan; setup.sh diketahui memasang faster-whisper, mediapipe, opencv, dan torch dari PyPI/index PyTorch.
+- Adaptasi: `SKILL.md`, `scripts/`, `references/`, `remotion/`, `requirements.txt`, dan `LICENSE` disalin utuh agar pipeline aslinya bisa dirujuk; frontmatter SKILL.md diganti nama/deskripsi pemicu bahasa Indonesia dan ditambah catatan lokal di atasnya: komunikasi bahasa Indonesia, root skill di folder ini, output ke `~/workspace/claude-shorts/`, persetujuan Kings sebelum render, jangan publikasi tanpa perintah eksplisit, layanan berbayar wajib izin Kings.
+- Dependensi belum dipasang: faster-whisper, MediaPipe, OpenCV, dan paket npm Remotion/Chrome headless belum dipasang saat instalasi ini; pasang saat pertama dipakai dengan izin Kings. VM ini tanpa GPU, jadi transkripsi Whisper dan render Remotion akan lambat; model `small` disarankan untuk uji pertama.

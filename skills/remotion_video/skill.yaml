@@ -1,0 +1,5 @@
+name: "remotion_video"
+title: "Remotion Video"
+description: "Buat video programatik Remotion di React dan render MP4/GIF dari kode, sinkron audio/beat; pakai saat Kings minta video Remotion, showreel, atau animasi logo/brand sebagai berkas video."
+category: "Work and knowledge"
+include_in_prompt: true

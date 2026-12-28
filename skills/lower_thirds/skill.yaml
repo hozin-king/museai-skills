@@ -1,0 +1,5 @@
+name: "lower_thirds"
+title: "Lower Thirds"
+description: "Buat lower third dan overlay siaran transparan: name strap, corner bug, pengingat subscribe, render WebM alpha atau ProRes 4444; pakai saat Kings minta lower third, overlay stream, atau grafik transparan untuk video/live."
+category: "Work and knowledge"
+include_in_prompt: true

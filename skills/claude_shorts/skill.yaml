@@ -1,0 +1,5 @@
+name: "claude_shorts"
+title: "Claude Shorts — video panjang jadi Shorts"
+description: "Ubah video panjang jadi klip Shorts vertikal siap viral (claude-shorts): transkripsi faster-whisper per kata, penilaian 8-12 kandidat segmen, persetujuan Kings, reframe wajah/kursor, render Remotion 1080x1920 dengan caption animasi Bold/Bounce/Clean, ekspor YouTube Shorts/TikTok/Reels. Pakai saat Kings minta potong video panjang jadi Shorts, klip vertikal, TikTok/Reels dari video, atau menyebut claude-shorts."
+category: "Work and knowledge"
+include_in_prompt: true

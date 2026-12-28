@@ -1,0 +1,5 @@
+name: "hyperframes_cli"
+title: "Hyperframes Cli (HyperFrames)"
+description: "HyperFrames CLI: scaffold proyek, cek frame, sunting timeline, pratinjau, render, berbagi, riwayat proyek. Pakai saat Kings minta menjalankan perintah hyperframes, render, atau preview proyek HyperFrames."
+category: "Work and knowledge"
+include_in_prompt: true

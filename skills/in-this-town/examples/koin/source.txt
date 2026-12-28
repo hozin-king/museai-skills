@@ -1,0 +1,1 @@
+Di kota ini, setiap lompatan menghasilkan satu koin. Nara melompat tiga kali. Kok koinnya cuma dua? Ternyata koin terakhir ikut melompat.

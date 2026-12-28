@@ -1,0 +1,5 @@
+name: narator_tts_id
+title: Narator TTS Bahasa Indonesia
+description: "Narasi TTS bahasa Indonesia natural (edge-tts Ardi/Gadis, cadangan Piper offline) dengan preset ekspresi dokumenter, horor, berita, ceria, anak, santai; pakai saat Kings minta narasi, voiceover, atau suara TTS Indonesia."
+category: audio
+include_in_prompt: true

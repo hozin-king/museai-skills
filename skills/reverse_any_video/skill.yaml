@@ -1,0 +1,5 @@
+name: "reverse_any_video"
+title: "Reverse Any Video (HyperFrames)"
+description: "Bangun ulang berkas video apa pun sebagai proyek HyperFrames yang bisa disunting, dicek frame demi frame terhadap aslinya. Pakai saat Kings minta meniru/merekreasi video referensi jadi proyek HyperFrames."
+category: "Work and knowledge"
+include_in_prompt: true

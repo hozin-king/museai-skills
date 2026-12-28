@@ -1,0 +1,8 @@
+name: "install_github_tool_or_skill"
+title: "Install a Tool or Skill From a Link"
+description: "Install a tool or skill pack from a GitHub, Drive or zip link the user shares, with a pinned version, a runtime check that its core output can run here, proper Muse descriptors and verified discovery, and use it whenever the user drops such a link or asks to install one."
+category: "Learning and customization"
+include_in_prompt: true
+skill_improvement:
+  managed: true
+  status: active

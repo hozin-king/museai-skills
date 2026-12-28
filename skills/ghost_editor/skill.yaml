@@ -1,0 +1,5 @@
+name: "ghost_editor"
+title: "Ghost Editor — rekaman talking-head jadi reel"
+description: "Editor video AI open-source (ghost-editor): ubah rekaman mentah talking-head dari HP jadi reel vertikal 1080x1920 selesai sekitar 30 detik, pilih take terbaik, potong jeda, takarir per kata, motion graphics, SFX, B-roll, 21 gaya visual. Pakai saat Kings minta edit rekaman talking-head jadi reel, potong jeda/retake, takarir per kata, re-cut, atau menyebut ghost-editor."
+category: "Work and knowledge"
+include_in_prompt: true

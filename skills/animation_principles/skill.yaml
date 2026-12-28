@@ -1,0 +1,5 @@
+name: "animation_principles"
+title: "Animation Principles"
+description: "Prinsip animasi agar gerakan terasa natural: easing, timing, overshoot, stagger, dan sinkron ke beat; pakai saat Kings minta animasi terasa hidup, tidak kaku, atau memilih kurva easing dan durasi transisi."
+category: "Work and knowledge"
+include_in_prompt: true

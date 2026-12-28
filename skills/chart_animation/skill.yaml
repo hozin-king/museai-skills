@@ -1,0 +1,5 @@
+name: "chart_animation"
+title: "Chart Animation"
+description: "Buat video grafik animasi dari data: bar chart race, counter angka, ranking bergerak, visualisasi statistik; pakai saat Kings minta chart bergerak, video dari CSV/angka, atau animasi peringkat."
+category: "Work and knowledge"
+include_in_prompt: true

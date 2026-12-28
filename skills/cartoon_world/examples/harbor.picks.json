@@ -1,0 +1,187 @@
+{
+ "models": [
+  {
+   "key": "shipMed",
+   "source": "polyhaven",
+   "id": "dutch_ship_medium"
+  },
+  {
+   "key": "shipLarge",
+   "source": "polyhaven",
+   "id": "dutch_ship_large_01"
+  },
+  {
+   "key": "pinnace",
+   "source": "polyhaven",
+   "id": "ship_pinnace"
+  },
+  {
+   "key": "pier",
+   "source": "polyhaven",
+   "id": "modular_wooden_pier"
+  },
+  {
+   "key": "fort",
+   "source": "polyhaven",
+   "id": "modular_fort_01"
+  },
+  {
+   "key": "cannon",
+   "source": "polyhaven",
+   "id": "cannon_01"
+  },
+  {
+   "key": "islandTree1",
+   "source": "polyhaven",
+   "id": "island_tree_01"
+  },
+  {
+   "key": "islandTree2",
+   "source": "polyhaven",
+   "id": "island_tree_02"
+  },
+  {
+   "key": "wineBarrel",
+   "source": "polyhaven",
+   "id": "wine_barrel_01"
+  },
+  {
+   "key": "crate1",
+   "source": "polyhaven",
+   "id": "wooden_crate_01"
+  },
+  {
+   "key": "crate2",
+   "source": "polyhaven",
+   "id": "wooden_crate_02"
+  },
+  {
+   "key": "chest",
+   "source": "polyhaven",
+   "id": "treasure_chest"
+  },
+  {
+   "key": "lantern",
+   "source": "polyhaven",
+   "id": "Lantern_01"
+  },
+  {
+   "key": "woodLantern",
+   "source": "polyhaven",
+   "id": "wooden_lantern_01"
+  },
+  {
+   "key": "bucket",
+   "source": "polyhaven",
+   "id": "wooden_bucket_01"
+  },
+  {
+   "key": "tub",
+   "source": "polyhaven",
+   "id": "wooden_bucket_02"
+  },
+  {
+   "key": "coastRocks",
+   "source": "polyhaven",
+   "id": "coast_rocks_05"
+  },
+  {
+   "key": "rockFace",
+   "source": "polyhaven",
+   "id": "rock_face_01"
+  },
+  {
+   "key": "mossRocks",
+   "source": "polyhaven",
+   "id": "rock_moss_set_01"
+  },
+  {
+   "key": "compass",
+   "source": "polyhaven",
+   "id": "seadogs_compass"
+  },
+  {
+   "key": "palm",
+   "source": "polypizza",
+   "id": "DsrrAYmucG",
+   "height_m": 9
+  },
+  {
+   "key": "plant",
+   "source": "polypizza",
+   "id": "NrJN7UcglF",
+   "height_m": 1.2
+  },
+  {
+   "key": "house",
+   "source": "polypizza",
+   "id": "L7h0SjZX2K",
+   "height_m": 6
+  },
+  {
+   "key": "inn",
+   "source": "polypizza",
+   "id": "x3ZcGn3jr4",
+   "height_m": 8
+  },
+  {
+   "key": "hut",
+   "source": "polypizza",
+   "id": "wxi3kAu5ey",
+   "height_m": 4
+  },
+  {
+   "key": "bags",
+   "source": "polypizza",
+   "id": "gzvyAQ797z",
+   "height_m": 0.55
+  },
+  {
+   "key": "rowboat",
+   "source": "polypizza",
+   "id": "5UEl54KsuC",
+   "height_m": 0.8
+  },
+  {
+   "key": "anchor",
+   "source": "polypizza",
+   "id": "SxdMzDMKpS",
+   "height_m": 1.6
+  },
+  {
+   "key": "cart",
+   "source": "polypizza",
+   "id": "l7bDe7ak6j",
+   "height_m": 2.2
+  },
+  {
+   "key": "fishBucket",
+   "source": "polypizza",
+   "id": "G61jVPof0G",
+   "height_m": 0.45
+  },
+  {
+   "key": "banner",
+   "source": "polypizza",
+   "id": "Kd94xlw5aj",
+   "height_m": 3.0
+  }
+ ],
+ "textures": [
+  {
+   "key": "planks",
+   "id": "dark_wooden_planks",
+   "repeat": 4
+  },
+  {
+   "key": "sand",
+   "id": "damp_sand",
+   "repeat": 20
+  },
+  {
+   "key": "mossy",
+   "id": "mossy_rock",
+   "repeat": 4
+  }
+ ]
+}

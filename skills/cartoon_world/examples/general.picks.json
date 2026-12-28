@@ -1,0 +1,183 @@
+{
+ "models": [
+  {
+   "key": "tankGreen",
+   "source": "polypizza",
+   "id": "jWS1CLA0RO",
+   "height_m": 2.6
+  },
+  {
+   "key": "tankTan",
+   "source": "polypizza",
+   "id": "FA5daiyZQq",
+   "height_m": 2.6
+  },
+  {
+   "key": "tankOlive",
+   "source": "polypizza",
+   "id": "cW3zvvkMOM",
+   "height_m": 2.6
+  },
+  {
+   "key": "sackTrench",
+   "source": "polypizza",
+   "id": "LW3jwpPfiN",
+   "height_m": 0.9
+  },
+  {
+   "key": "sackSmall",
+   "source": "polypizza",
+   "id": "iHyRewQQcN",
+   "height_m": 0.9
+  },
+  {
+   "key": "tent",
+   "source": "polypizza",
+   "id": "5Q7qIrfDxA",
+   "height_m": 1.0
+  },
+  {
+   "key": "searchlightPP",
+   "source": "polypizza",
+   "id": "BLq0yBWHce",
+   "height_m": 1.6
+  },
+  {
+   "key": "radar",
+   "source": "polypizza",
+   "id": "V7XQDxF8JC",
+   "height_m": 4.5
+  },
+  {
+   "key": "heli",
+   "source": "polypizza",
+   "id": "EQJ2MECUbx",
+   "height_m": 3.8
+  },
+  {
+   "key": "floodLights",
+   "source": "polyhaven",
+   "id": "flood_lights"
+  },
+  {
+   "key": "searchlight",
+   "source": "polyhaven",
+   "id": "portable_searchlight"
+  },
+  {
+   "key": "milCrate",
+   "source": "polyhaven",
+   "id": "wooden_military_crate"
+  },
+  {
+   "key": "oldCrate",
+   "source": "polyhaven",
+   "id": "old_military_crate"
+  },
+  {
+   "key": "ammoBox",
+   "source": "polyhaven",
+   "id": "ammo_box"
+  },
+  {
+   "key": "jerrycan",
+   "source": "polyhaven",
+   "id": "metal_jerrycan_green"
+  },
+  {
+   "key": "barrel1",
+   "source": "polyhaven",
+   "id": "Barrel_01"
+  },
+  {
+   "key": "barrel3",
+   "source": "polyhaven",
+   "id": "barrel_03"
+  },
+  {
+   "key": "generator",
+   "source": "polyhaven",
+   "id": "portable_generator"
+  },
+  {
+   "key": "coveredCar",
+   "source": "polyhaven",
+   "id": "covered_car"
+  },
+  {
+   "key": "fence",
+   "source": "polyhaven",
+   "id": "modular_chainlink_fence"
+  },
+  {
+   "key": "tyre",
+   "source": "polyhaven",
+   "id": "old_tyre"
+  },
+  {
+   "key": "hangLamp",
+   "source": "polyhaven",
+   "id": "hanging_industrial_lamp"
+  },
+  {
+   "key": "barrier2",
+   "source": "polyhaven",
+   "id": "concrete_road_barrier_02"
+  },
+  {
+   "key": "cementBag",
+   "source": "polyhaven",
+   "id": "cement_bag"
+  },
+  {
+   "key": "lpg",
+   "source": "polyhaven",
+   "id": "small_lpg_tank"
+  },
+  {
+   "key": "radio",
+   "source": "polyhaven",
+   "id": "vintage_radio_transceiver"
+  },
+  {
+   "key": "toolCart",
+   "source": "polyhaven",
+   "id": "tool_cart"
+  },
+  {
+   "key": "crate2",
+   "source": "polyhaven",
+   "id": "wooden_crate_02"
+  },
+  {
+   "key": "compressor",
+   "source": "polyhaven",
+   "id": "old_military_compressor"
+  },
+  {
+   "key": "factory",
+   "source": "polyhaven",
+   "id": "modular_factory_facade"
+  }
+ ],
+ "textures": [
+  {
+   "key": "sand",
+   "id": "sandy_gravel_02",
+   "res": "2k",
+   "repeat": 14
+  },
+  {
+   "key": "dry",
+   "id": "dry_ground_rocks",
+   "res": "2k",
+   "repeat": 14
+  },
+  {
+   "key": "conc",
+   "id": "concrete_floor_worn_001",
+   "res": "2k",
+   "repeat": 10
+  }
+ ]
+}

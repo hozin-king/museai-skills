@@ -1,0 +1,5 @@
+name: "javascript_animation"
+title: "JavaScript Animation"
+description: "Buat animasi canvas JavaScript frame demi frame tanpa aset gambar, satu berkas HTML mandiri lalu render MP4; pakai saat Kings minta animasi digambar dari kode, film animasi pendek, atau explainer canvas."
+category: "Work and knowledge"
+include_in_prompt: true

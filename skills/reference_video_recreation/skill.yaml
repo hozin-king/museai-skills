@@ -1,0 +1,8 @@
+name: "reference_video_recreation"
+title: "Reference Video Recreation"
+description: "Recreate a short video like a reference reel or clip the user points at, matching its look, movement, text and narration, and use it whenever the user asks for a video exactly like an example."
+category: "Media"
+include_in_prompt: true
+skill_improvement:
+  managed: true
+  status: active

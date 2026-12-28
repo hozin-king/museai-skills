@@ -1,0 +1,16 @@
+.env
+.env.*
+*.env
+*token*
+*secret*
+*credential*
+*.pem
+*.key
+id_rsa*
+id_ed25519*
+.aws/
+.ssh/
+node_modules/
+__pycache__/
+*.pyc
+.cache/

@@ -1,0 +1,5 @@
+name: "yt_channel_growth"
+title: "Analis Pertumbuhan Channel YouTube"
+description: "Analisis pertumbuhan channel YouTube Kings secara otomatis: jalankan alat analisis Shorts dari data publik, baca rata-rata vs median 10 Shorts terakhir, ambang hit internal 3x, pola durasi dan format yang naik vs datar, dinding distribusi Shorts dan sinyal algoritma, nilai video terakhir dibanding channel, lalu susun rencana pengembangan (format diulang, durasi target, hook detik pertama, paket hook, komentar tersemat, cek retensi). Pakai saat Kings minta analisis channel, kenapa views mentok, performa video terakhir, cara mengembangkan channel, atau strategi Shorts berikutnya."
+category: "Work and knowledge"
+include_in_prompt: true

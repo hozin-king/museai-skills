@@ -1,0 +1,184 @@
+{
+ "models": [
+  {
+   "key": "jtreeA",
+   "source": "polypizza",
+   "id": "qZtx0AHhcy",
+   "height_m": 12
+  },
+  {
+   "key": "jtreeB",
+   "source": "polypizza",
+   "id": "aVOxaHRPWe",
+   "height_m": 12
+  },
+  {
+   "key": "jtreeC",
+   "source": "polypizza",
+   "id": "QVOop92WmG",
+   "height_m": 12
+  },
+  {
+   "key": "jtreeD",
+   "source": "polypizza",
+   "id": "t9KbsfYdXz",
+   "height_m": 12
+  },
+  {
+   "key": "jtreeE",
+   "source": "polypizza",
+   "id": "YWjGDJ9F7g",
+   "height_m": 12
+  },
+  {
+   "key": "palmB",
+   "source": "polypizza",
+   "id": "DsrrAYmucG",
+   "height_m": 9
+  },
+  {
+   "key": "palmC",
+   "source": "polypizza",
+   "id": "P0tgwyXBgr",
+   "height_m": 9
+  },
+  {
+   "key": "palmD",
+   "source": "polypizza",
+   "id": "A6cKJYFsIb",
+   "height_m": 9
+  },
+  {
+   "key": "bamboo",
+   "source": "polypizza",
+   "id": "xBPj13w3JQ",
+   "height_m": 7
+  },
+  {
+   "key": "taro",
+   "source": "polypizza",
+   "id": "aKIm5k6l5F",
+   "height_m": 1.3
+  },
+  {
+   "key": "monsteraA",
+   "source": "polypizza",
+   "id": "kZQ2WmnJFI",
+   "height_m": 1.4
+  },
+  {
+   "key": "monsteraB",
+   "source": "polypizza",
+   "id": "s9Nocqk1Ge",
+   "height_m": 1.4
+  },
+  {
+   "key": "jplantA",
+   "source": "polypizza",
+   "id": "5Jmd3e25Sv",
+   "height_m": 1.2
+  },
+  {
+   "key": "jleafB",
+   "source": "polypizza",
+   "id": "pFGnax6UxJ",
+   "height_m": 1.0
+  },
+  {
+   "key": "vine",
+   "source": "polypizza",
+   "id": "BLebrBKjcH",
+   "height_m": 3
+  },
+  {
+   "key": "vineBranch",
+   "source": "polypizza",
+   "id": "EVS4viM9BL",
+   "height_m": 3
+  },
+  {
+   "key": "islandTree1",
+   "source": "polyhaven",
+   "id": "island_tree_01"
+  },
+  {
+   "key": "islandTree2",
+   "source": "polyhaven",
+   "id": "island_tree_02"
+  },
+  {
+   "key": "pachira",
+   "source": "polyhaven",
+   "id": "pachira_aquatica_01"
+  },
+  {
+   "key": "calathea",
+   "source": "polyhaven",
+   "id": "calathea_orbifolia_01"
+  },
+  {
+   "key": "anthurium",
+   "source": "polyhaven",
+   "id": "anthurium_botany_01"
+  },
+  {
+   "key": "fern",
+   "source": "polyhaven",
+   "id": "fern_02"
+  },
+  {
+   "key": "roots1",
+   "source": "polyhaven",
+   "id": "root_cluster_01"
+  },
+  {
+   "key": "roots2",
+   "source": "polyhaven",
+   "id": "root_cluster_02"
+  },
+  {
+   "key": "deadTrunk",
+   "source": "polyhaven",
+   "id": "dead_tree_trunk_02"
+  },
+  {
+   "key": "shrub2",
+   "source": "polyhaven",
+   "id": "shrub_02"
+  },
+  {
+   "key": "mossRocks",
+   "source": "polyhaven",
+   "id": "rock_moss_set_01"
+  },
+  {
+   "key": "mossRocks2",
+   "source": "polyhaven",
+   "id": "rock_moss_set_02"
+  },
+  {
+   "key": "nettle",
+   "source": "polyhaven",
+   "id": "nettle_plant"
+  },
+  {
+   "key": "stump",
+   "source": "polyhaven",
+   "id": "tree_stump_01"
+  }
+ ],
+ "textures": [
+  {
+   "key": "leaves",
+   "id": "forest_leaves_02",
+   "res": "2k",
+   "repeat": 9
+  },
+  {
+   "key": "mudLeaves",
+   "id": "brown_mud_leaves_01",
+   "res": "2k",
+   "repeat": 7
+  }
+ ]
+}

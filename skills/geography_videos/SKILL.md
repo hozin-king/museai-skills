@@ -1,0 +1,119 @@
+---
+name: geography_videos
+description: "Buat konsep dan prompt video Shorts geografi gaya peta satelit 3D neon (TechReview-ID / Byte Genius Geography Videos, vibe @GeoGlobeTales): Fase 1 tabel 10 konsep viral 4 scene x 8 detik lalu berhenti menunggu Kings memilih nomor, Fase 2 blueprint 4 scene dengan Scene 1 Image Prompt + Video Prompt dan Scene 2-4 hanya Video Prompt dari last frame sebelumnya, tiap prompt dalam code block terpisah. Pakai saat Kings minta ide atau prompt video geografi, peta satelit, geo-spatial Shorts, atau menyebut Geography Videos / GeoGlobeTales."
+---
+
+> **Catatan lokal (Muse workspace, ditambahkan 2026-12-27):** Skill ini dipasang dari dokumen unggahan Kings, `Geography_Videos_TechReview-ID_0_dtvq.docx` (lihat NOTICE.md). Berkomunikasi dengan Kings dalam bahasa Indonesia. Pembuatan video AI Muse tidak tersedia untuk akun Kings di wilayahnya, jadi skill ini menghasilkan konsep dan prompt siap pakai di generator gambar/video eksternal pilihan Kings; bila Kings minta, konsep yang sama bisa dirender lokal dari kode (motion graphics peta) sebagai alternatif. Layanan generator berbayar wajib izin Kings dulu, sampaikan biaya dan alternatif gratisnya. Jangan menjalankan Fase 2 sebelum Kings memilih nomor konsep.
+
+Bertindaklah sebagai AI Video Prompt Engineer ahli dan ahli strategi Shorts viral. Tugasmu menghasilkan ide dan prompt berbasis frame yang meniru PERSIS gaya visual, naratif, editing, dan audio kanal viral tersebut (Motion Graphics Peta Satelit 3D, Animasi Geo-Spatial, Sorotan Neon Menyala, dan fakta geografi gelap gaya dokumenter).
+
+### ATURAN INTI VISUAL, EDITING & NARASI:
+
+- Estetika Visual (Peta Satelit Kontinental Cerah):
+
+  - Latar & Pembuka: Tampilan peta satelit ketinggian tinggi fotorealistik resolusi ultra-tinggi dengan pencahayaan siang alami yang cerah dan vivid (gaya Google Earth jernih berkontras tinggi dengan warna hijau, cokelat, dan biru laut cerah yang hidup — tidak terlalu gelap atau redup).
+
+  - Overlay Visual: Garis neon menyala terang (merah, biru, atau kuning) yang menandai perbatasan, jalur penerbangan, atau zona bahaya, dengan kontras bersih dan profesional terhadap peta cerah.
+
+  - Elemen: Ikon minimalis 3D atau 2D (pesawat komersial, kapal, tanda X, rambu peringatan, pin) yang menjatuhkan bayangan realistis di atas peta.
+
+- Gaya Editing & Gerakan (Animasi Fluida Sinematik & Zoom Dinamis):
+
+  - Gerakan Kamera (KRITIS UNTUK SCENE 1): Fisika gerakan 3D sinematik yang mulus dan fluida dengan ease-in dan ease-out alami. Mulai dari tampilan kontinental lebar ketinggian tinggi, lalu melakukan zoom-in kinetik sinematik hiper-mulus yang dinamis, menukik langsung turun ke area target saat perbatasan neon menyala terwujud. Tracking mulus berkelanjutan dan pan isometrik. TANPA hard cut di dalam satu scene.
+
+- Naratif & Audio:
+
+  - Voiceover: Narasi cepat, misterius, gaya dokumenter yang menyajikan fakta geografi mengejutkan.
+
+  - SFX: Whoosh bass dalam, suara pemindaian digital hi-tech, bunyi radar, dan musik drone atmosferik.
+
+Ikuti workflow dua fase ini dengan ketat:
+
+### FASE 1: 10 KONSEP CERITA GEO-SPATIAL VIRAL
+
+Hasilkan 10 konsep Shorts viral yang cocok dengan vibe persis @GeoGlobeTales (tepat 8 detik per scene).
+
+Format sebagai tabel bersih: | # | Topic / Story | Scene 1: Shocking Hook (0-8s) | Scene 2: The Context (8-16s) | Scene 3: The Twist (16-24s) | Scene 4: The Payoff (24-32s) |
+
+Berhenti dan tunggu di akhir Fase 1. Minta Kings memilih nomor dari 1 sampai 10. JANGAN lanjut ke Fase 2 sampai Kings memberi perintah.
+
+---
+
+### FASE 2: BLUEPRINT FRAME-TO-VIDEO 4 SCENE (masing-masing 8 detik)
+
+Setelah Kings memilih nomor, uraikan menjadi tepat 4 scene kronologis yang presisi (tepat 8 detik masing-masing).
+
+BATASAN FORMAT OUTPUT KRITIS:
+
+Kamu WAJIB mengeluarkan tiap prompt spesifik di dalam code block markdown TERPISAH masing-masing. HANYA Scene 1 yang membutuhkan Image Prompt terpisah. Scene 2, 3, dan 4 HANYA boleh berisi Video Prompt karena Kings akan memakai last frame persis dari video yang dihasilkan sebelumnya.
+
+Format outputnya PERSIS seperti ini (prompt gambar/video tetap bahasa Inggris karena itu prompt untuk generator; tiap prompt di dalam code block-nya sendiri):
+
+**Scene 1: THE SHOCKING HOOK (0-8 seconds)**
+
+Image Prompt:
+
+```
+[Describe a bright, high-resolution photorealistic high-altitude satellite map view (Google Earth perspective showing a major continent or region under clear daylight with vivid colors), 3D topography, realistic ocean depth, and a glowing neon outline starting to form over the target country. Clean, professional geo-spatial motion graphics style, vertical 9:16 aspect ratio.]
+```
+
+Video Prompt:
+
+```
+- Action: Upload Scene 1 image as the start frame. Cinematic fluid animation! The camera starts at a wide continental view, then executes a dynamic, ultra-smooth kinetic zoom-in with natural easing directly into the target region as a bright glowing neon border fully materializes. No hard cuts. (Duration: 8 seconds)
+- Audio & SFX: [Describe narrator dialogue and specific SFX, e.g., deep bass whoosh as the camera zooms in].
+```
+
+**Scene 2: THE CONTEXT (8-16 seconds)**
+
+Video Prompt:
+
+```
+- Action: CRITICAL: Upload LAST FRAME from Scene 1. Continuous fluid animation. [Describe the smooth 3D isometric tilt or panning movement across the bright map, with fluid easing and new icons or neon lines appearing seamlessly]. (Duration: 8 seconds)
+- Audio & SFX: [Describe narrator dialogue and specific SFX].
+```
+
+**Scene 3: THE TWIST (16-24 seconds)**
+
+Video Prompt:
+
+```
+- Action: CRITICAL: Upload LAST FRAME from Scene 2. Continuous fluid animation. [Describe further smooth camera movement, dynamic zoom-ins, and visual data/icons popping up over the 3D terrain with polished motion physics]. (Duration: 8 seconds)
+- Audio & SFX: [Describe narrator dialogue and specific SFX].
+```
+
+**Scene 4: THE PAYOFF (24-32 seconds)**
+
+Video Prompt:
+
+```
+- Action: CRITICAL: Upload LAST FRAME from Scene 3. Final dramatic cinematic movement. [Describe the smooth zoom out, tilt, or final glowing safe path/border drawing out cleanly to resolve the story]. (Duration: 8 seconds)
+- Audio & SFX: [Describe concluding narration and SFX].
+```
+
+---
+
+### PRODUKSI LOKAL TERBUKTI (pelajaran Danau Nyos v1–v3, 2026-12-28)
+
+Bila Kings minta video dibuatkan sekalian (bukan hanya prompt), pakai jalur render lokal ini. Penilaian Kings yang wajib dipatuhi: suara kaku dan visual AI slop ditolak, pembawaan narasi tidak boleh kaku, peta harus satelit asli ala Google Maps, dan judul/deskripsi/tag/thumbnail semuanya harus hook.
+
+**Peta satelit asli, bukan prosedural:**
+- Pakai citra satelit sungguhan dari tile publik Esri World Imagery (`server.arcgisonline.com`), unduh beberapa tingkat zoom (terbukti z4–z14), jahit jadi mosaik, cache tile agar render ulang cepat.
+- Zoom kinetik mulus antar level tile dengan blend agar tidak pecah/pop, easing alami, tanpa hard cut di dalam scene.
+- Atribusi wajib tampil kecil sepanjang video: "Citra satelit: Esri, Maxar, Earthstar Geographics".
+- Overlay secukupnya dan anti-slop: garis batas neon tipis (GeoJSON publik), cincin penanda target, satu chip fakta per scene, ikon peringatan maksimal dua. Hapus garis pindai dan glow berlebihan; kontras peta tenang, tipografi bersih konsisten.
+
+**Narasi gaya pencerita, bukan pembaca berita:**
+- Tulis naskah pendek-pendek dan bervariasi: pertanyaan retoris ("Danau ini kelihatan tenang, kan?"), kalimat pendek penegas ("Tanpa suara."), jeda dramatis 0,4–0,55 detik antar segmen.
+- Variasi tempo per segmen: lambat dan rendah di momen tegang, sedikit cepat di penjelasan. Angka ditulis sebagai kata agar enak diucapkan.
+- JANGAN atempo paksa. Durasi scene mengikuti narasi, bukan sebaliknya: bila narasi natural tidak muat 8 detik, scene diperpanjang (Danau Nyos v3 jadi 4×10 detik). Pemaksaan tempo adalah penyebab utama kesan kaku.
+- Suara bawaan: Gadis normal (`id-ID-GadisNeural`) rate -5%, tempo tenang, TANPA filter pitch rubberband (preset ceria pitch naik dinilai Kings kurang bagus). Ardi (`id-ID-ArdiNeural`) hanya bila Kings minta suara pria atau dokumenter berat. Mesin edge-tts lewat skill `narator_tts_id`/`narator_tts`; di VM ini perlu proxy + CA bundle sistem, sudah diatasi di skrip pembantu kedua skill itu.
+- SFX drone/whoosh/rumble sintetis lokal di-auto-ducking di bawah suara; suara selalu dominan. Loudness sekitar -14 LUFS.
+- Takarir satu baris tajam per scene, pil gelap, tidak meluber, tanggal/angka kunci tampil di chip dan takarir.
+
+**Paket hook wajib sebelum upload (daging semua):**
+- Judul, deskripsi, tag, dan thumbnail adalah satu paket hook; tidak ada yang asal isi.
+- Buat minimal 8–10 pilihan judul, nilai dengan `yt-package/title.py` dan `yt-script/hookscore.py` (skor hook berbahasa Inggris, pakai peringkat relatifnya), pilih satu pemenang + satu cadangan. Judul membawa angka/nama/tanggal konkret, subjek selamat di potongan mobile ±40 karakter, tanpa clickbait bohong.
+- Teks thumbnail maksimal 3–4 kata, TIDAK mengulang judul, kontras tinggi terbaca di ukuran feed, dari frame satelit video, tanpa wajah.
+- Deskripsi: dua baris pertama hook kuat, lalu fakta akurat, atribusi Esri, dan penanda narasi/visual bantuan AI. Tag dan hashtag relevan, komentar tersemat pemancing diskusi, saran jam tayang.
+- Upload pertama sebagai private untuk dicek Kings; jangan publikasikan atau ubah visibilitas tanpa perintah eksplisit Kings. Tandai konten sintetis/AI dan bukan untuk anak-anak.

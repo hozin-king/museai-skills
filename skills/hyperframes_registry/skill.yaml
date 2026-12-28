@@ -1,0 +1,5 @@
+name: "hyperframes_registry"
+title: "Hyperframes Registry (HyperFrames)"
+description: "Registry HyperFrames: sekitar 450 blok dan komponen siap pakai sebagai sumber yang bisa disunting (transisi, overlay, judul, kinetic type, takarir, grafik, peta, 3D, gerakan kamera). Pakai sebelum membuat visual bernama sendiri, atau saat Kings minta komponen HyperFrames."
+category: "Work and knowledge"
+include_in_prompt: true

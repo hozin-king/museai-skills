@@ -1,0 +1,8 @@
+name: photo_cleanup_edit
+title: Photo Cleanup Edit
+description: Clean up a supplied photo by removing only the dirt or blemish the user named, such as bersihkan foto ini, and deliver it as PNG without changing colour, shape or background.
+category: Media
+include_in_prompt: true
+skill_improvement:
+  managed: true
+  status: active

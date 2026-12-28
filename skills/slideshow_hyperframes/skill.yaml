@@ -1,0 +1,5 @@
+name: "slideshow_hyperframes"
+title: "Slideshow Hyperframes (HyperFrames)"
+description: "Slideshow HyperFrames untuk presentasi langsung: slide, fragment reveal, hotspot bercabang, mode presenter dengan catatan. Pakai saat Kings minta deck/presentasi HyperFrames, bukan video render."
+category: "Work and knowledge"
+include_in_prompt: true

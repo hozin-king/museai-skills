@@ -1,0 +1,126 @@
+{
+ "models": {
+  "apt": {
+   "path": "assets/ph/modular_urban_apartments_facade/modular_urban_apartments_facade_1k.gltf",
+   "height_m": 17.0
+  },
+  "factory": {
+   "path": "assets/ph/modular_factory_facade/modular_factory_facade_1k.gltf",
+   "height_m": 29.0
+  },
+  "fireEscape": {
+   "path": "assets/ph/modular_fire_escape/modular_fire_escape_1k.gltf",
+   "height_m": 9.757
+  },
+  "aircon": {
+   "path": "assets/ph/exterior_aircon_unit/exterior_aircon_unit_1k.gltf",
+   "height_m": 0.928
+  },
+  "wallLamp": {
+   "path": "assets/ph/industrial_wall_lamp/industrial_wall_lamp_1k.gltf",
+   "height_m": 0.43
+  },
+  "securityLight": {
+   "path": "assets/ph/security_light/security_light_1k.gltf",
+   "height_m": 0.531
+  },
+  "cagedLight": {
+   "path": "assets/ph/caged_hanging_light/caged_hanging_light_1k.gltf",
+   "height_m": 0.75
+  },
+  "trashbag": {
+   "path": "assets/ph/trashbag/trashbag_1k.gltf",
+   "height_m": 0.575
+  },
+  "trash": {
+   "path": "assets/ph/metal_trash_can/metal_trash_can_1k.gltf",
+   "height_m": 0.906
+  },
+  "cardboard": {
+   "path": "assets/ph/cardboard_box_01/cardboard_box_01_1k.gltf",
+   "height_m": 0.342
+  },
+  "barrelStove": {
+   "path": "assets/ph/barrel_stove/barrel_stove_1k.gltf",
+   "height_m": 0.856
+  },
+  "hydrant": {
+   "path": "assets/ph/fire_hydrant/fire_hydrant_1k.gltf",
+   "height_m": 0.799
+  },
+  "manhole": {
+   "path": "assets/ph/water_manhole_cover/water_manhole_cover_1k.gltf",
+   "height_m": 0.068
+  },
+  "utilbox": {
+   "path": "assets/ph/utility_box_01/utility_box_01_1k.gltf",
+   "height_m": 1.12
+  },
+  "utilbox2": {
+   "path": "assets/ph/utility_box_02/utility_box_02_1k.gltf",
+   "height_m": 1.12
+  },
+  "carSedan": {
+   "path": "assets/pp/carSedan.glb",
+   "height_m": 1.5
+  },
+  "carSuv": {
+   "path": "assets/pp/carSuv.glb",
+   "height_m": 1.5
+  },
+  "carSedanB": {
+   "path": "assets/pp/carSedanB.glb",
+   "height_m": 1.5
+  },
+  "carSport": {
+   "path": "assets/pp/carSport.glb",
+   "height_m": 1.5
+  },
+  "taxi": {
+   "path": "assets/pp/taxi.glb",
+   "height_m": 1.6
+  },
+  "shutterDoor": {
+   "path": "assets/ph/rollershutter_door/rollershutter_door_1k.gltf",
+   "height_m": 2.4
+  },
+  "rat": {
+   "path": "assets/ph/street_rat/street_rat_1k.gltf",
+   "height_m": 0.034
+  },
+  "ductRound": {
+   "path": "assets/ph/modular_airduct_circular_01/modular_airduct_circular_01_1k.gltf",
+   "height_m": 1.324
+  },
+  "pipes": {
+   "path": "assets/ph/modular_pipes/modular_pipes_1k.gltf",
+   "height_m": 2.435
+  }
+ },
+ "tex": {
+  "asphalt": {
+   "diff": "assets/tex/asphalt_02_Diffuse.jpg",
+   "nor": "assets/tex/asphalt_02_nor_gl.jpg",
+   "rough": "assets/tex/asphalt_02_Rough.jpg",
+   "ao": "assets/tex/asphalt_02_AO.jpg",
+   "tile_m": 3.0,
+   "repeat": 7
+  },
+  "cobble": {
+   "diff": "assets/tex/cobblestone_floor_04_Diffuse.jpg",
+   "nor": "assets/tex/cobblestone_floor_04_nor_gl.jpg",
+   "rough": "assets/tex/cobblestone_floor_04_Rough.jpg",
+   "ao": "assets/tex/cobblestone_floor_04_AO.jpg",
+   "tile_m": 1.5,
+   "repeat": 6
+  },
+  "conc": {
+   "diff": "assets/tex/concrete_floor_worn_001_Diffuse.jpg",
+   "nor": "assets/tex/concrete_floor_worn_001_nor_gl.jpg",
+   "rough": "assets/tex/concrete_floor_worn_001_Rough.jpg",
+   "ao": "assets/tex/concrete_floor_worn_001_AO.jpg",
+   "tile_m": 3.0,
+   "repeat": 10
+  }
+ }
+}

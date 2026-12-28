@@ -1,0 +1,5 @@
+name: "stickman_2d3d"
+title: "Stickman 2D in 3D Shorts"
+description: "Make a vertical stickman 2D-in-3D animated short locally with three.js or the CPU fallback renderer; use when Kings asks for a stickman 2D in 3D video like the dida_sida reference."
+category: "Work and knowledge"
+include_in_prompt: true

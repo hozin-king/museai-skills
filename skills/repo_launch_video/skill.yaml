@@ -1,0 +1,5 @@
+name: "repo_launch_video"
+title: "Repo Launch Video"
+description: "Buat video peluncuran/rilis proyek perangkat lunak dari repo-nya sendiri, 15-30 detik MP4 plus GIF README; pakai saat Kings minta launch video, demo video, atau video promo repo/library/CLI."
+category: "Work and knowledge"
+include_in_prompt: true

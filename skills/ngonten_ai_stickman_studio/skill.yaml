@@ -1,0 +1,5 @@
+name: "ngonten_ai_stickman_studio"
+title: "Ngonten AI Stickman Studio"
+description: "Make a 55-70 second vertical stickman animated story Short with 2D cartoon characters in a 3D world, lip-sync, camera takes and a judge loop, rendered locally with three.js and Remotion; use when Kings asks for a stickman story Short, a Ricks Clips-style history or science story, or a follow-up episode with consistent characters."
+category: "Work and knowledge"
+include_in_prompt: true
