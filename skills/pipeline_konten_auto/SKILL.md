@@ -14,6 +14,7 @@ Skill orkestrator ini dipakai saat Kings minta konten full auto: otomatis mencar
 - Layanan berbayar wajib izin Kings, sampaikan harga dan alternatif gratis dulu.
 - Jangan pernah menghentikan live Kings.
 - Konten harus asli dan bernilai tambah, bukan templat produksi massal: format boleh diulang, isi pokok tiap video wajib beda nyata dan hasil riset sendiri (pelajaran demonetisasi konten tidak autentik). Jejak riset tiap video disimpan rapi supaya siap diaudit.
+- **Kerangka Kisah Investor berlaku untuk semuanya** (perintah Kings 28 Des 2026 malam): bukan hanya tipe cerita POV, tapi semua tipe konten yang ada dan tipe baru apa pun nanti. Tiap naskah, apa pun formatnya, memakai: dibuka dari adegan/pratinjau payoff POV, penonton jadi tokoh orang kedua sejak detik pertama, angka spesifik terverifikasi, benda/detail ditanam lalu dibayar lunas, eskalasi bertangga, payoff berkelas, dan dilema biner penutup yang loop ke awal. Bentuknya disesuaikan tipe; isi selalu asli/riset sendiri.
 
 ## Alur pipeline, tahap demi tahap
 
@@ -46,12 +47,12 @@ Perintah Kings 28 Des 2026: trik Isaac menit ±8.34 diterapkan **langsung oleh D
 5. **Tulis dari peta struktur** mengikuti struktur wajib di bawah, gaya suara patokan Kings, Gadis ekspresif.
 6. **Uji anti-templat sebelum render**: bila kalimat naskah masih bisa ditukar kata topiknya dengan pembanding, tulis ulang; tiga video berturut-turut tidak memakai peta yang sama persis; visual wajib khas Kings karena struktur bisa ditiru, visual pengunci mata tidak.
 
-Struktur wajib hasil peta itu, penonton dijadikan tokoh sejak kalimat pertama:
+Struktur wajib hasil peta itu, penonton dijadikan tokoh sejak kalimat pertama. Kerangka Kisah Investor ini berlaku semua tipe konten dan tipe baru nanti, disesuaikan bentuknya per format:
 
-1. **Detik 0–2, hook**: taruhan pribadi penonton, langsung daging. Frame pertama menarik dan lulus tes mute.
-2. **Detik 2–8, taruhan**: kenapa ini aneh/berbahaya buat penonton, pertanyaan terbuka.
-3. **Detik 8–25, daging**: fakta terverifikasi bertahap, tiap kalimat menambah, tanpa jeda kosong.
-4. **Akhir, payoff + loop**: jawab pertanyaan hook, kalimat terakhir menyambung ke awal agar ditonton ulang.
+1. **Detik 0–2, hook payoff POV**: pratinjau adegan payoff + angka spesifik, taruhan pribadi penonton, langsung daging. Frame pertama menarik dan lulus tes mute.
+2. **Detik 2–8, taruhan**: penonton jadi tokoh, kenapa ini aneh/berbahaya buat penonton, pertanyaan bagaimana yang terbuka, benda/detail pertama ditanam.
+3. **Detik 8–25, daging**: fakta terverifikasi bertahap dengan angka spesifik, eskalasi bertangga, tiap kalimat menambah, tanpa jeda kosong, benda yang ditanam diingatkan.
+4. **Akhir, payoff + dilema biner + loop**: benda/detail dibayar lunas, jawab pertanyaan hook dengan payoff berkelas, tutup dilema biner dua pilihan untuk komentar, kalimat terakhir menyambung ke awal agar ditonton ulang.
 
 Durasi Shorts padat sekitar 30–40 detik. Topik dipilih yang memberi dopamine cepat dengan payoff memuaskan, bukan yang membuat penonton suram.
 
