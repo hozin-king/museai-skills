@@ -100,7 +100,7 @@ Bila Kings minta video dibuatkan sekalian (bukan hanya prompt), pakai jalur rend
 **Peta satelit asli, bukan prosedural:**
 - Pakai citra satelit sungguhan dari tile publik Esri World Imagery (`server.arcgisonline.com`), unduh beberapa tingkat zoom (terbukti z4–z14), jahit jadi mosaik, cache tile agar render ulang cepat.
 - Zoom kinetik mulus antar level tile dengan blend agar tidak pecah/pop, easing alami, tanpa hard cut di dalam scene.
-- Atribusi wajib tampil kecil sepanjang video: "Citra satelit: Esri, Maxar, Earthstar Geographics".
+- Atribusi citra satelit TIDAK ditampilkan di frame video (koreksi Kings 28 Des 2026 malam, dari frame video panjang 7 Tempat yang ia kotaki): teks seperti "Citra satelit: Esri, Maxar, Earthstar Geographics" jangan ditaruh di layar. Atribusi sumber tetap dicantumkan di deskripsi video saja agar kewajiban atribusi sumber terpenuhi tanpa mengotori frame.
 - Overlay secukupnya dan anti-slop: garis batas neon tipis (GeoJSON publik), cincin penanda target, satu chip fakta per scene, ikon peringatan maksimal dua. Hapus garis pindai dan glow berlebihan; kontras peta tenang, tipografi bersih konsisten.
 
 **Narasi gaya pencerita, bukan pembaca berita:**
@@ -128,7 +128,7 @@ Bila Kings minta video dibuatkan sekalian (bukan hanya prompt), pakai jalur rend
 - Pemetaan warna otomatis (maunya Kings 2026-12-28): bentuk overlay tetap sama, hanya warna yang menyesuaikan latar. Latar gurun/pasir kuning-cokelat terang -> garis oranye pekat kemerahan. Latar laut gelap -> kuning/merah terang. Latar hijau hutan -> kuning/oranye terang. Latar salju/es putih -> merah/biru pekat. Latar kota/abu -> oranye/kuning terang. Renderer mendeteksi warna dominan latar lalu memilih warna garis dari pemetaan ini yang kontrasnya paling aman.
 
 **Garis batas wilayah (aturan Kings 2026-12-28, koreksi Danau Ranau):**
-- Wilayah yang dibahas wajib diberi pembatasan berupa garis batas yang mengikuti bentuk aslinya (tepian danau, garis pantai, batas negara/provinsi/kabupaten), bukan poligon kasar perkiraan, agar penonton tahu persis wilayahnya. Ambil geometri asli dari data terbuka (mis. OpenStreetMap/Nominatim/Overpass, GeoJSON publik), simpan berkas batasnya di folder video, dan cantumkan atribusi sumbernya di frame kecil dan deskripsi.
+- Wilayah yang dibahas wajib diberi pembatasan berupa garis batas yang mengikuti bentuk aslinya (tepian danau, garis pantai, batas negara/provinsi/kabupaten), bukan poligon kasar perkiraan, agar penonton tahu persis wilayahnya. Ambil geometri asli dari data terbuka (mis. OpenStreetMap/Nominatim/Overpass, GeoJSON publik), simpan berkas batasnya di folder video, dan cantumkan atribusi sumbernya di deskripsi saja, bukan di frame.
 - Batas per wilayah juga digaris jelas bila relevan dengan pembahasan, misalnya batas provinsi yang membelah danau (Danau Ranau: Sumsel di utara, Lampung di selatan), lengkap dengan label nama wilayah di sisi masing-masing garis. Garis batas administratif dibedakan gayanya dari garis tepian alam, misalnya putus-putus dan warna berbeda, supaya penonton tidak tertukar.
 - Hanya batas yang dibutuhkan sesuai pembahasan video itu saja yang digambar, jangan semua batas digambar. Batas yang tidak dibahas tidak ditampilkan, agar peta tidak ramai dan fokus penonton tidak pecah. Aturan ini berlaku untuk semua video berikutnya.
 - Warna garis batas berlawanan/kontras terhadap latar (bukan senada), tanpa tepian hitam-putih/outline tambahan; bentuk dan ketebalan garis tetap, hanya warna yang menyesuaikan latar. Label wilayah tetap terbaca, tidak menutupi garis batas, dan tidak saling tumpang tindih dengan label lain; atur label tampil per scene sesuai yang sedang dibahas.
@@ -183,3 +183,18 @@ Bila Kings minta video dibuatkan sekalian (bukan hanya prompt), pakai jalur rend
   detail yang ditanam, payoff, dan skor gerbang storytelling dicatat di paket hook.
   Fakta dan angka tetap terverifikasi, hook jujur, publikasi atas persetujuan Kings,
   upload pertama private, penanda AI diurus Kings sendiri.
+
+**Teks di frame hanya yang diperlukan (koreksi Kings 28 Des 2026 malam):**
+- Kings mengotaki teks atribusi citra satelit di frame video panjang dan menegaskan:
+  yang itu tidak usah ditampilkan; yang ditampilkan hanya yang memang diperlukan,
+  seperti lokasinya. Aturan ini berlaku untuk semua video Geography berikutnya,
+  Shorts maupun video panjang.
+- Di frame hanya tampil teks yang membantu penonton mengikuti pembahasan: nama
+  tempat/lokasi, label wilayah yang sedang dibahas, angka/fakta kunci, chip fakta,
+  dan takarir satu baris. Teks administratif/teknis (atribusi citra satelit, kredit
+  sumber data, keterangan renderer) tidak ditaruh di layar.
+- Atribusi sumber citra satelit dan data batas tetap ditulis di deskripsi video
+  (mis. "Citra satelit: Esri, Maxar, Earthstar Geographics"), bukan di frame.
+- Saat QC montase frame, periksa tidak ada teks atribusi/kredit yang bocor ke layar
+  dan tidak ada teks yang menutupi takarir atau subjek peta; bila ada, hapus dari
+  renderer dan render ulang sebelum dinyatakan selesai.
