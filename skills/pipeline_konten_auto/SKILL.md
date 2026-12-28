@@ -1,0 +1,110 @@
+# Pipeline Konten Otomatis — Channel Hozin Wate
+
+Skill orkestrator ini dipakai saat Kings minta konten full auto: otomatis mencari topik tren sendiri, ide konten sendiri, lalu dari ide langsung ke konten jadi. Skill ini menyambungkan skill-skill yang sudah ada menjadi satu alur utuh, bukan menggantikannya.
+
+## Aturan Kings yang selalu berlaku
+
+- **Target tetap menonton minimal 60%** baru dianggap lumayan. Semua keputusan topik, naskah, dan bedah hasil diukur dari angka ini.
+- **Semua hook, daging semua**: judul, deskripsi, tag, thumbnail, dan detik pertama video semuanya hook, tanpa basa-basi. Hook **jujur sesuai isi**, angka di judul wajib fakta yang dibahas, bukan clickbait menyesatkan.
+- **Tidak daur ulang konten**: konten yang sudah tayang di channel tidak dipakai lagi. Aset dan tipenya boleh dipakai ulang dengan topik dan sudut baru, sama seperti YouTuber gaming main game yang sama bertahun-tahun dengan isi tiap video berbeda.
+- **Penanda AI YouTube diurus Kings sendiri**, jangan disentuh atau diubah.
+- **Publikasi hanya atas persetujuan Kings**, kecuali jadwal yang sudah ia setujui. Upload pertama selalu **private dulu** untuk dicek Kings.
+- Gaya suara patokan semua konten: cepat, semangat, daging sejak detik pertama, seperti video "20 Keanehan Peta Indonesia yang Jarang Disadari". Narasi perempuan bawaan Gadis ekspresif; Ardi hanya bila diminta pria/dokumenter berat.
+- Bahasa Indonesia yang baik dan benar, jelas, tidak kaku. Teks layar bahasa Indonesia.
+- Layanan berbayar wajib izin Kings, sampaikan harga dan alternatif gratis dulu.
+- Jangan pernah menghentikan live Kings.
+- Konten harus asli dan bernilai tambah, bukan templat produksi massal: format boleh diulang, isi pokok tiap video wajib beda nyata dan hasil riset sendiri (pelajaran demonetisasi konten tidak autentik). Jejak riset tiap video disimpan rapi supaya siap diaudit.
+
+## Alur pipeline, tahap demi tahap
+
+### 1. Riset tren sendiri
+Jalankan alat riset yang sudah ada, jangan riset dari nol:
+
+```bash
+python3 ~/workspace/custom-skills/riset_topik_tren/tools/riset_tren.py --json
+```
+
+Alat mengambil sinyal publik yang sah (Google Trends RSS Indonesia, saran pencarian YouTube) tanpa login, scraping ilegal, atau bypass captcha, lalu memberi skor kandidat 0–100: minat tren 30, persaingan rendah 25, hook angka/kontras 25, retensi/format 20. Niche yang dipantau: fakta geografi dan tempat aneh (format utama terbukti), horor Nusantara, cerita animasi, fakta mengejutkan, gaming santai tipis-tipis sebagai pendamping.
+
+### 2. Skor, saring, pilih topik
+- Saring kandidat dari daftar topik yang sudah pernah dipakai (`~/workspace/pipeline-konten/topik-terpakai.json`): topik yang sudah tayang dibuang, anti daur ulang.
+- Nilai manual di atas skor alat: sudut unik yang belum dipakai orang, persaingan rendah minat tinggi, peluang tetap menonton ≥60%, pertanyaan terbuka yang terjawab di akhir, akhir yang bisa loop.
+- Pilih satu kandidat teratas. Bila Kings sedang aktif dan belum memberi lampu hijau full auto untuk putaran ini, sajikan tabel kandidat dan berhenti menunggu ia memilih. Bila ia sudah menyetujui putaran otomatisnya, lanjutkan dan laporkan topik terpilih beserta alasannya.
+- Setiap topik yang selesai diproduksi dicatat ke daftar topik terpakai.
+
+### 3. Verifikasi fakta
+Sebelum naskah ditulis, verifikasi fakta dan setiap angka hook dari sumber nyata. Jangan mengarang angka. Simpan sumbernya di folder produksi sebagai jejak riset.
+
+### 4. Naskah hook
+Struktur wajib, penonton dijadikan tokoh sejak kalimat pertama (pelajaran Isaac):
+
+1. **Detik 0–2, hook**: taruhan pribadi penonton, langsung daging. Frame pertama menarik dan lulus tes mute.
+2. **Detik 2–8, taruhan**: kenapa ini aneh/berbahaya buat penonton, pertanyaan terbuka.
+3. **Detik 8–25, daging**: fakta terverifikasi bertahap, tiap kalimat menambah, tanpa jeda kosong.
+4. **Akhir, payoff + loop**: jawab pertanyaan hook, kalimat terakhir menyambung ke awal agar ditonton ulang.
+
+Durasi Shorts padat sekitar 30–40 detik. Topik dipilih yang memberi dopamine cepat dengan payoff memuaskan, bukan yang membuat penonton suram.
+
+### 5. Render sesuai tipe
+Pasangkan topik ke satu format dan kerjakan lewat skill-nya, membaca SKILL.md skill itu dulu:
+
+| Format | Skill | Untuk |
+|---|---|---|
+| Geography | `geography_videos` | fakta tempat dan peta, satelit asli, overlay warna berlawanan latar |
+| Horor Malam | `horor_malam` | pamali dan kisah horor Nusantara, siluet lampu minyak |
+| Konten Horor | `konten_horor` | horor sinematik dalam, enam cue |
+| Sen Yapardın | `sen_yapardin_blender_shorts` | cerita kartun 2.5D garis tinta cokelat |
+| Mi Short | `mi_short` | fakta cepat Canvas 2D mapa/bloques/comic/pizarra |
+| Bloques 3D | `historias_bloques_3d` | cerita balok 3D, aturan mustahil + giro + callback |
+
+- Pakai ulang perpustakaan aset bersama `~/workspace/aset-bersama/` (karakter balok 3D, adegan kartun, renderer Geography, aset Nerru lisensi MIT dengan kredit, suara, musik, font, templat hook). Cukup tambah yang perlu, dan aset baru dari produksi ini disimpan kembali ke perpustakaan itu.
+- Render hanya yang masuk kamera untuk adegan 3D, resolusi vertikal 720×1280.
+- Narasi Gadis ekspresif lewat `narator_tts_id`, takarir Indonesia satu baris, musik sintetis buatan sendiri, audio sekitar -14 LUFS.
+- QC sebelum upload: hook frame pertama, takarir terbaca, tidak ada frame hitam/beku, akhir loop mulus, visual khas tidak terasa AI slop.
+
+### 6. Paket hook lengkap
+Setiap video wajib paket hook utuh, disimpan di folder produksi:
+
+- **Judul** hook berangka/kontras, jujur, sekitar 50 karakter sebelum `#shorts`.
+- **Deskripsi** hook pembuka, ajakan komentar, ajakan subscribe, baris Saweria `https://saweria.co/hozinking`, hashtag relevan.
+- **Tag** spesifik topik ditambah tag niche channel, tanpa tag menyesatkan.
+- **Thumbnail** teks hook besar dari frame paling kontras, terbaca di ukuran kecil.
+- **Komentar tersemat** pertanyaan pemancing komentar, dipasang begitu video publik.
+
+### 7. Upload private, gerbang persetujuan
+- Upload **private dulu**, kirim hasilnya ke Kings untuk dicek.
+- Publik atau jadwal publik hanya atas persetujuan Kings per video, kecuali jadwal yang sudah ia setujui sebelumnya.
+- Penanda AI tidak disentuh.
+- Begitu publik sesuai jadwal yang disetujui, pasang komentar tersemat dari paket hook.
+
+### 8. Cek angka jam pertama
+Sekitar 65 menit setelah publik, baca Analytics: penayangan, tetap menonton, rata-rata tonton, sumber trafik. Bandingkan dengan patokan 60% dan video sebelumnya, ingat penjara penayangan Shorts 0/1k/10k/30k. Laporkan ke Kings ringkas.
+
+### 9. Bedah kegagalan dan umpan balik
+Bila penayangan berhenti, bedah tiga titik (pelajaran Isaac) ditambah visual:
+
+1. **Topik**: dopamine cepat dengan payoff, atau membuat penonton suram?
+2. **Intro**: ada taruhan dan alasan peduli sejak detik pertama?
+3. **Akhir**: ada payoff sebenarnya dan loop ke awal?
+4. **Visual**: khas mengunci mata, atau generik/AI slop?
+
+Hasil bedah jadi bobot putaran berikutnya: tipe dan jenis topik yang menang diulang dengan topik baru, yang kalah ditinggal. Balas komentar sesuai konteks Kings: haters dibalas tegas berkelas, yang berlebihan disembunyikan dan diblokir.
+
+## Alat orkestrator (alur kering)
+
+`tools/pipeline.py` menjalankan tahap 1–2 dan menyusun rencana tahap 3–9 secara nyata tanpa merender atau upload:
+
+```bash
+python3 tools/pipeline.py --offline        # alur kering tanpa jaringan
+python3 tools/pipeline.py                  # riset tren nyata lalu pilih topik
+python3 tools/pipeline.py --niche horor    # fokus satu niche
+python3 tools/pipeline.py --topik "Danau Kelimutu" --format Geography
+```
+
+Keluaran: `~/workspace/pipeline-konten/<slug-topik>/rencana.md` dan `rencana.json` berisi topik terpilih, skor, kerangka naskah, paket hook draf, catatan render, gerbang persetujuan, jadwal cek jam pertama, dan templat bedah kegagalan. Alat menolak topik yang sudah ada di daftar topik terpakai. Render dan upload tetap dikerjakan agen lewat skill format dan browser, melewati gerbang persetujuan Kings.
+
+## Ritme otomatis
+
+- Satu putaran pipeline menghasilkan satu video. Jadwal tayang mengikuti jam yang sedang diuji Kings (tes tiga jam tayang Geography) sampai ada jam patokan dari data.
+- Kecepatan penting untuk topik tren sebelum basi, tanpa mengorbankan verifikasi fakta dan hook.
+- Jangan membanjiri channel dengan video mirip: itu pola konten tidak autentik yang didemonetisasi meski tanpa strike.
