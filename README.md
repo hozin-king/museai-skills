@@ -2,7 +2,7 @@
 
 Kumpulan skill khusus Kings untuk Dosis (Muse), dicadangkan dari `~/workspace/custom-skills/`. Repo ini private.
 
-Total: **62 skill** di folder `skills/`.
+Total: **63 skill** di folder `skills/`.
 
 ## Cara pakai
 
@@ -64,6 +64,7 @@ Total: **62 skill** di folder `skills/`.
 - `yt_channel_growth` — Analisis pertumbuhan channel YouTube Kings secara otomatis: jalankan alat analisis Shorts dari data publik, baca rata-rata vs median 10 Shorts terakhir, ambang 
 
 - `yt_creator_basics` — Dasar resmi YouTube Creator Basics untuk Hozin Wate: channel, format, pedoman/hak cipta, YPP dan iklan, upload, Studio, judul/thumbnail, kartu/layar akhir/playlist, postingan Komunitas, keselamatan kreator.
+- `yt_studio_tools` — Alat resmi YouTube Studio dari playlist YouTube Tools: navigasi Studio, tab Konten dan Pemberitahuan, Analytics dan Advanced Mode/Ask Studio, Trim & Cut, layar akhir, uji A/B judul/thumbnail, komentar dan jeda komentar, Copyright Match, deteksi kemiripan, pemulihan channel diretas, podcast RSS, Creator Awards.
 
 ## Keamanan
 
