@@ -1,6 +1,6 @@
 ---
 name: yt_channel_growth
-description: "Analisis pertumbuhan channel YouTube Kings secara otomatis: jalankan alat analisis Shorts dari data publik, baca rata-rata vs median 10 Shorts terakhir, ambang hit internal 3x, pola durasi dan format yang naik vs datar, dinding distribusi Shorts dan sinyal algoritma, nilai video terakhir dibanding channel, lalu susun rencana pengembangan (format diulang, durasi target, hook detik pertama, paket hook, komentar tersemat, cek retensi). Pakai saat Kings minta analisis channel, kenapa views mentok, performa video terakhir, cara mengembangkan channel, atau strategi Shorts berikutnya."
+description: "Analisis pertumbuhan channel YouTube Kings secara otomatis: jalankan alat analisis Shorts dari data publik, baca rata-rata vs median 10 Shorts terakhir, ambang hit internal 3x, pola durasi dan format yang naik vs datar, dinding distribusi Shorts dan sinyal algoritma, nilai video terakhir dibanding channel, lalu susun rencana pengembangan (format diulang, durasi target, hook detik pertama, paket hook, komentar tersemat, cek retensi). Pakai saat Kings minta analisis channel, kenapa views mentok, performa video terakhir, cara mengembangkan channel, atau strategi Shorts berikutnya, kelayakan dan pendaftaran Program Partner YouTube (YPP), tingkat awal fan funding, bagi hasil iklan Shorts, atau konten khusus pelanggan."
 ---
 
 > **Catatan lokal (Muse workspace, ditambahkan 2026-12-28):** Skill ini dibuat atas permintaan Kings agar analisis channel dan cara mengembangkannya bisa berpikir otomatis, bukan sekali jalan. Berkomunikasi dengan Kings dalam bahasa Indonesia yang baik dan benar, kata sederhana, kesimpulan dulu. Channel utama Kings: 《Hozin Wate》 @hozinwate. Alat analisisnya sudah ada dan terbukti jalan, jangan membuat alat baru dari nol bila alat yang ada cukup.
@@ -1902,3 +1902,154 @@ Kesimpulan: menguatkan arah Kings — faceless AI tipe 3 dengan
 substansi baru tiap video. Ambil data repetitive/unsatisfying dan
 garis subjek-berubahnya, tolak promosi alatnya, dan jaga jadwal
 2x sehari supaya tidak berubah jadi templat.
+
+## Playlist resmi "The YouTube Partner Program" (YouTube Creators, dipelajari 29 Des 2026 atas permintaan Kings)
+
+Sumber: playlist resmi YouTube Creators
+https://www.youtube.com/playlist?list=PLpjK416fmKwRfjCnBYUqUkZOXZzIHsZLu
+— 8 video, semuanya ditranskrip pakai tool sendiri
+(`~/workspace/tools/transkrip/transkrip.py`, hasil di
+`~/workspace/tools/transkrip/hasil/`): "YouTube Partner Program: How
+to Make Money on YouTube" (`om2WiDsHLso`), "Shorts in the YouTube
+Partner Program" (`xMs4e9esYkg`), dua pengumuman jalur baru YPP +
+bagi hasil Shorts 2023 (`ENv6DaJPQv0`, `coez1I0h5qw`), dua video
+akses lebih awal (`IHSBiWUR0OE`, `PdzbDY_XzQA`), persyaratan kontrak
+modular (`jf3nzOY-QO0`), dan konten khusus pelanggan
+(`X64LHlfx4qg`). Ini sumber resmi, bukan klaim kreator — tapi
+sebagian besar videonya pengumuman 2022–2023, jadi angka ambang di
+dalamnya adalah ambang yang berlaku saat itu; sebelum dipakai untuk
+keputusan, cocokkan dengan halaman Penghasilan Studio dan catatan
+kenaikan syarat 1 Februari 2027 di bagian kelayakan monetisasi di
+atas. Bila beda, Studio yang berlaku.
+
+### Dua tingkat kelayakan (inti playlist)
+
+1. **Akses lebih awal (fan funding + Shopping):** 500 subscriber +
+   3 upload publik valid dalam 90 hari terakhir + 3.000 jam tonton
+   publik valid video panjang dalam 12 bulan **atau** 3 juta
+   penayangan Shorts publik valid dalam 90 hari. Yang terbuka:
+   Super Thanks, Super Chat, Super Stickers, langganan channel
+   (membership), YouTube Shopping, dan akses Dukungan Kreator.
+   Belum termasuk bagi hasil iklan dan Premium.
+2. **Program Partner penuh (bagi hasil iklan + Premium):** 1.000
+   subscriber + 4.000 jam tonton publik valid dalam 12 bulan
+   **atau** 10 juta penayangan Shorts publik valid dalam 90 hari.
+   Naik dari tingkat awal ke penuh tidak perlu mengulang seluruh
+   proses pendaftaran; begitu ambang penuh tercapai, modul iklan
+   dan Premium bisa diaktifkan.
+
+Syarat dasar di luar angka: mematuhi kebijakan monetisasi channel,
+berada di negara tempat YPP tersedia, tidak ada teguran Pedoman
+Komunitas aktif, verifikasi dua langkah akun Google menyala, akses
+fitur lanjutan YouTube, dan siap membuat/menautkan akun AdSense.
+Verifikasi identitas, 2SV, dan AdSense hanya Kings sendiri yang
+mengerjakan; Dosis tidak menekan tombol daftar/terapkan monetisasi
+tanpa perintah eksplisit Kings (aturan cek mandiri yang sudah ada).
+
+### Proses daftar, peninjauan, dan banding
+
+- Daftar lewat YouTube Studio → Penghasilan. Belum memenuhi syarat:
+  progres kelayakan bisa dipantau di halaman yang sama dan ada opsi
+  notifikasi email saat sudah memenuhi syarat.
+- Peninjauan memakai kombinasi sistem otomatis dan peninjauan
+  manual atas **seisi channel** (bukan satu video), keputusan lewat
+  email, biasanya dalam waktu sekitar 1 bulan. Ini menguatkan
+  kesimpulan audit Romayroh dan Setiap Hari Belajar: yang dinilai
+  pola keseluruhan channel, jadi grid yang terlihat satu templat
+  adalah risiko nyata saat peninjauan.
+- Ditolak pertama kali: boleh banding dalam 21 hari, atau tetap
+  upload konten asli lalu daftar ulang sesudah 30 hari. Penolakan
+  berikutnya: daftar ulang sesudah 90 hari. Halaman Penghasilan
+  menunjukkan kebijakan spesifik yang ditandai; perbaiki channel
+  secara keseluruhan dulu sebelum daftar ulang, jangan daftar ulang
+  dengan channel yang sama persis.
+- Konten wajib orisinal dan autentik memberi nilai tambah. Konten
+  orang lain yang diubah kreatif sampai penonton jelas bisa
+  membedakannya dari aslinya boleh dimonetisasi; yang tidak
+  dibedakan jelas adalah reused content. Sejalan pagar anti-templat
+  dan uji tukar judul/thumbnail yang sudah jalan.
+
+### Cara bagi hasil iklan Shorts bekerja (45%)
+
+Empat langkah resmi: (1) pendapatan iklan yang tayang di antara
+Shorts dalam feed Shorts ditampung per bulan; (2) Tampungan Dana
+Kreator dihitung — Shorts tanpa musik, seluruh pendapatan
+penayangannya masuk tampungan; Shorts dengan satu trek musik,
+separuh masuk tampungan dan separuh untuk lisensi musik; dua trek,
+sepertiga masuk tampungan; (3) tampungan tiap negara dialokasikan
+ke kreator yang memonetisasi berdasarkan pangsa penayangan Shorts
+yang memenuhi syarat; (4) kreator menerima **45%** dari alokasi
+itu, sama saja memakai musik atau tidak. Artinya musik dari
+koleksi Shorts tidak memotong bagian kreator secara langsung, tapi
+mengecilkan tampungan bersama — dan Shorts khusus pelanggan justru
+dilarang memakai musik pihak ketiga sama sekali (lihat bawah).
+Penghasilan dan performa Shorts dibaca di Analytics → tab
+Pendapatan dan kartu cara memperoleh penghasilan, per jenis konten
+(Shorts, video, live).
+
+### Kontrak modular YPP
+
+Struktur persetujuan YPP itu modular: Persyaratan Dasar (wajib
+semua partner, termasuk cara pembayaran), Modul Monetisasi Halaman
+Tonton (iklan video panjang + Premium), Modul Monetisasi Shorts
+(iklan feed Shorts + Premium), dan Adendum Produk Commerce (fan
+funding: membership dan Supers). Kreator boleh menyetujui sebagian
+modul, tapi rekomendasi resmi menyetujui semuanya agar potensi
+penghasilan maksimal. Tenggat persetujuan di video itu (1 Februari
+dan 10 Juli 2023) sudah lewat dan tidak berlaku lagi; yang tetap
+relevan adalah struktur modularnya — saat nanti mendaftar/naik
+tingkat, pastikan modul yang sesuai format channel (Shorts, halaman
+tonton, commerce) ikut disetujui, dan baca tenggat modul baru apa
+pun yang tampil di Studio (termasuk modul kenaikan syarat 2027)
+sebelum tanggalnya lewat. Menyetujui kontrak adalah tindakan Kings
+sendiri.
+
+### Konten khusus pelanggan (membership)
+
+- Video, Shorts, live stream, dan postingan Komunitas bisa
+  ditetapkan khusus pelanggan per level langganan, termasuk konten
+  lama, dan bisa dijadwalkan berubah dari khusus pelanggan menjadi
+  publik (akses awal untuk pelanggan).
+- Shorts khusus pelanggan tidak memicu notifikasi; promosikan lewat
+  postingan khusus pelanggan yang menempelkan Shorts-nya. Live
+  khusus pelanggan memicu notifikasi 30 menit sebelum jadwal dan
+  saat mulai.
+- **Shorts khusus pelanggan wajib konten asli sepenuhnya dan tidak
+  boleh berisi musik pihak ketiga**, termasuk musik dari koleksi
+  Shorts. Konten khusus pelanggan yang ringan (tanya jawab, di
+  balik layar, cuplikan) adalah keuntungan favorit pelanggan
+  menurut YouTube; promosikan juga ke audiens luas lewat postingan,
+  kartu, playlist, dan bagian khusus pelanggan di halaman channel,
+  karena non-pelanggan yang melihatnya terdorong berlangganan.
+
+### Posisi dan penerapan untuk Hozin Wate
+
+- Subscriber Hozin Wate (701 per 28 Des 2026) **sudah melewati
+  ambang 500** tingkat awal, dan syarat 3 upload/90 hari sudah
+  terpenuhi. Yang belum: 3.000 jam (terakhir tercatat 57 jam per
+  data 23 Des 2026) atau 3 juta penayangan Shorts 90 hari
+  (tercatat 358). Jadi pintu fan funding terbuka lebih dulu daripada
+  iklan, tapi tetap menunggu salah satu angka tayang itu — bukan
+  tinggal daftar.
+- Urutan realistisnya: kejar penayangan Shorts (jalur tercepat,
+  sudah diputuskan) → tingkat awal membuka Super Thanks/Super
+  Chat/membership sebagai penghasilan pertama di luar Saweria →
+  ambang penuh 1.000 subscriber + 10 juta Shorts atau 4.000 jam
+  membuka bagi hasil iklan 45% Shorts dan iklan video panjang,
+  dikejar sebelum kenaikan syarat 1 Februari 2027.
+- Membership dan konten khusus pelanggan baru masuk akal sesudah
+  tingkat awal tercapai dan ada penonton setia yang nyata; sebelum
+  itu jangan mengunci konten apa pun dari publik, karena channel
+  masih membangun penayangan dan subscriber. Bila nanti dibuat,
+  Shorts khusus pelanggan harus bebas musik pihak ketiga.
+- Yang tidak berubah: penanda AI diurus Kings sendiri, cek Studio
+  baca saja, tidak menekan daftar monetisasi tanpa perintah Kings,
+  live tidak pernah dihentikan, dan kualitas di atas kuantitas —
+  peninjauan se-channel membuat templat berulang risiko langsung
+  terhadap kelayakan, bukan cuma retensi.
+
+Kesimpulan: playlist resmi ini menguatkan peta jalan yang sudah
+dipilih Kings. Ambang subscriber tingkat awal sudah lewat, yang
+dikejar sekarang angka tayangnya lewat Shorts daging semua; fan
+funding adalah penghasilan pertama yang realistis, bagi hasil iklan
+menyusul di ambang penuh sebelum syarat naik 2027.
