@@ -2053,3 +2053,24 @@ dipilih Kings. Ambang subscriber tingkat awal sudah lewat, yang
 dikejar sekarang angka tayangnya lewat Shorts daging semua; fan
 funding adalah penghasilan pertama yang realistis, bagi hasil iklan
 menyusul di ambang penuh sebelum syarat naik 2027.
+
+## Playlist resmi Creator Basics (29 Des 2026)
+
+Kings meminta memahami playlist resmi YouTube Creators "Creator Basics"
+(https://www.youtube.com/playlist?list=PLpjK416fmKwRaSyhTwKexEzhZSjDJdV0G)
+dan menjadikannya skill. Kesebelas videonya ditranskrip pakai tool sendiri
+(6.577 kata, hasil di `~/workspace/tools/transkrip/hasil/creator-basics/`)
+dan dijadikan skill fondasi resmi `yt_creator_basics`: penyesuaian
+channel, empat format, pedoman komunitas/hak cipta, YPP dan iklan, alur
+upload, navigasi Studio, judul/thumbnail, kartu/layar akhir/playlist/
+bagian channel, postingan Komunitas, keselamatan kreator, plus daftar
+periksa fondasi Hozin Wate.
+
+Yang menguatkan arah kita: judul bisa ditelusuri vs membuat penasaran
+keduanya sah dipilih sesuai mesin video; thumbnail menyesatkan
+menurunkan waktu tonton dan CTR wajar turun saat jangkauan meluas;
+klaim Content ID bukan teguran; konten berulang tidak diterima YPP
+meskipun berizin; kartu/layar akhir/playlist/bagian channel alat resmi
+waktu tonton; postingan Komunitas tanpa syarat subscriber menyertai
+jadwal pagi-sore. Bila audit kreator lain bertabrakan dengan aturan
+resmi di skill itu atau Pusat Bantuan, yang resmi yang berlaku.
