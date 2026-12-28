@@ -523,3 +523,19 @@ Video: `YYnLgnO359A`, 10:20, terbit 27 Des 2026, ±2,1 ribu penayangan saat diau
 - **Penunjuk visual sinkron kata:** panah/lingkaran menyorot detail persis saat narasi menyebutnya; sejalan aturan visual sinkron dari audit Everygen dan tes mute.
 - **Satu klik versi Kings sudah ada gratis:** pipeline_konten_auto + riset tren + verifikasi fakta + renderer sendiri + narator Gadis menggantikan GoMotion, bedanya topik dan fakta dipilih serta diverifikasi, bukan diserahkan ke agen pencari klip.
 - **Format komentar atas momen sendiri** (live bakso/gameplay Kings sendiri, dengan izin bila ada orang lain) boleh diuji satu video lawan patokan tetap menonton 60%; klip orang lain dan tangkapan layar komentar orang lain tidak dipakai.
+
+### Struktur "1 Minute" Last Soul (28 Des 2026)
+
+Video `NeWlC4bJTMs`, 4:59, ±1,56 juta penayangan. Film animasi nyaris tanpa
+dialog (transkrip tool hanya 15 kata bunyi), strukturnya dibedah dari chapter,
+deskripsi, dan frame. Rangka 5 babak yang diambil (trik Isaac, isi asli):
+(1) rencana besar tertulis + benda baru berlabel, (2) montase kegagalan
+bertangga, kalender dicoret merah, (3) menyerah lalu pertanyaan versi
+terkecilnya dari tokoh lain ("bisa satu menit saja?") sebagai titik balik,
+(4) bukti harian: kalender berubah centang, benda yang sama dipakai terus,
+(5) callback ke tempat/benda awal + akhir terbuka dibalik ke penonton.
+Kunci retensi: satu benda ditanam-dibayar, angka besar vs angka kecil
+spesifik, bukti visual tanpa dialog, emosi malu-lega-bangga, loop ke awal.
+Contoh penerapan Hozin Wate (Kampung Kompas, Geography, bloques, Sen
+Yapardın, Horor Malam) di `~/workspace/konsep-konten/struktur-1-menit-last-soul.md`.
+Berlaku semua tipe konten dan tipe baru, uji satu video lawan patokan 60%.
