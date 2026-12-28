@@ -693,3 +693,100 @@ Video: radeo (Owen Radde), "How to FORCE YouTube to Push Your Videos (Change The
 4. **Kesehatan channel** sekalian: teguran, klaim, dan status live — dibaca saja, live tidak pernah dihentikan, penanda AI tidak disentuh (diurus Kings).
 
 **Kesimpulan:** ambil daftar periksa pengaturannya (verifikasi tiga tingkat, negara, kata kunci, penetapan penonton, sulih suara) sebagai cek sekali jalan di audit berikutnya, dan nasihat prosesnya yang memang sudah kita jalankan. Buang kepastian "trust score memaksa promosi" dan jualan komunitasnya. Untuk Hozin Wate video ini tidak mengubah jalan: pengaturan dibereskan sekali, sesudah itu yang menentukan tetap hook berhenti scroll dan tetap menonton ≥60%.
+
+### Audit Danny Why "Kenapa Video Baru Anda Mandek di 1.000 Views" (28 Des 2026)
+
+Video: Danny Why, "Why Your New Videos Stop at 1,000 Views (and how to fix it)"
+(`aGLLcQn3aUU`). Dibedah tool transkrip `--bahasa en-orig`: 3.111 kata, 32 paragraf; teks
+bersih dan bedah struktur di
+`~/workspace/tools/transkrip/hasil/why-your-new-videos-stop-at-1-000-views-and-how-to-fix-it-bersih.txt`
+dan `-struktur.md`. **Baca dengan saringan jualan:** ujungnya memancing komunitas privat
+berbayar berisi review channel, bantuan thumbnail, dan "skills" riset/edit; angka
+penghasilannya ($5,57 video pertama 5 ribu penayangan; $3.000+ video 700 ribu; 1,5 juta
+penayangan; 782 → 230 ribu+ subscriber dalam dua tahun) adalah tangkapan layar pilihannya
+sendiri, tidak bisa diaudit penonton. Judulnya menjanjikan obat penjara 1.000, isinya
+sebenarnya dua pelajaran umum: jangan speedrun, dan kemasan + tren.
+
+**Isi videonya, diringkas jujur:**
+
+1. **YouTube itu permainan naik level, bukan speedrun.** Semua mulai level satu, kapan pun
+   mulai tetap dapat giliran naik; channel yang meledak cepat itu "speedrunner", bukan
+   patokan normal. Kesalahan terbesar kreator baru: ingin viral besok, lalu berhenti sesudah
+   beberapa video sepi. Enam bulan sepi tetap berguna karena yang naik duluan adalah
+   kemampuan (naskah, bicara, edit, membaca tren), bukan penayangan. Video pertamanya
+   sendiri masih mandek 5 ribu sesudah dua tahun; pertumbuhannya bertangga 5 ribu →
+   20–30 ribu → 50–100 ribu → 300 ribu–1 juta per video.
+2. **Kemasan + tren mengalahkan mutu video.** Kemasan = judul + thumbnail + ide. Analogi
+   GTA VI: kemasan dan tren membuat orang tetap main/menonton walau isinya mengecewakan.
+   Topik yang sedang dibicarakan orang membantu retensi dengan sendirinya; video evergreen
+   harus ditopang edit, kepribadian, dan cerita sepenuhnya. Urutan kerjanya dibalik: mulai
+   dari judul, thumbnail, dan topik tren ("tiga ramuan"), baru rekam dan edit. Ini yang
+   dia klaim mengangkatnya dari 10–30 ribu ke 50–100 ribu+ per video.
+3. **AI sebagai mobil, bukan pengganti ide.** Pakai AI untuk riset: prompt ke ChatGPT/Claude
+   mengganti kata niche, AI mencari video beberapa bulan terakhir yang sedang naik, lalu
+   kreator mempelajari judul/thumbnail-nya dan membuat versi sendiri. Prompt persisnya
+   ditampilkan di layar (tidak ada di transkrip), dan versi kompleksnya dijual di komunitas.
+
+**Mana yang masuk akal / sejalan bukti channel Kings:**
+
+- **Bertangga dan tidak speedrun itu nyata dan menenangkan dengan benar.** Sejalan Make
+  Money Matt (fase tak terlihat, komitmen 20 video) dan data kita sendiri: Danau Nyos
+  1,2 ribu penayangan adalah anak tangga pertama yang tembus, bukan kegagalan; Point Nemo
+  3 penayangan dalam 54 menit adalah uji sampel yang gagal, bukan vonis channel. Yang
+  dinilai per putaran adalah tetap menonton/APV dan satu variabel yang diperbaiki.
+- **Kemasan menentukan klik/berhenti scroll.** Untuk Shorts kemasannya bukan thumbnail
+  daftar, melainkan frame pertama + judul + topik. Bukti kita sendiri malam ini: Danau Nyos
+  (gas membunuh 1.700 orang, subjek jelas) jalan, Point Nemo (titik kecil di laut kosong)
+  tidak — persis pelajaran kemasan dia, dan sudah jadi gerbang mutu `shorts_berhenti_scroll`.
+- **Topik yang sedang dicari orang memang membantu retensi.** Manusia menonton karena
+  penasaran pada topiknya, bukan karena edit rapi. Ini alasan riset tren
+  (`riset_topik_tren`) dan skor hook angka ada di pipeline: topik evergreen Geography tetap
+  dipilih yang taruhannya terasa "sedang ingin diketahui", bukan sekadar fakta benar.
+- **AI untuk riset, bukan mengganti ide** — persis cara Dosis bekerja: transkrip dan bedah
+  struktur video yang naik (trik Isaac), riset tren, lalu naskah topik baru riset sendiri.
+  Prompt risetnya tidak perlu dibeli; tool transkrip dan riset tren kita sudah melakukan
+  fungsi yang sama gratis.
+
+**Mana yang jangan ditelan mentah:**
+
+- **Tidak ada obat khusus "penjara 1.000" di video ini.** Dia tidak menjelaskan mekanisme
+  uji sampel Shorts (tetap menonton, APV, loop) sama sekali; videonya soal video panjang.
+  Angka 1.000 di judul adalah umpan rasa sakit, bukan ambang resmi YouTube. Diagnosis
+  penjara kita tetap dari angka sendiri: tetap menonton di bawah 60% = distribusi berhenti.
+- **Analogi GTA VI-nya cacat sebagai bukti:** klaim biaya $2 miliar dan kekecewaan fans
+  disajikan sebagai fakta tanpa sumber, dan logikanya terbalik untuk channel kecil — GTA
+  bisa mengecewakan tapi tetap dimainkan karena sudah terlanjur dibeli dan mereknya raksasa;
+  penonton Shorts tidak membayar apa pun dan melewati dalam sedetik. Kemasan buruk isi
+  tetap dihukum tetap menonton rendah; kemasan menipu juga merusak kepercayaan dan bisa
+  kena kebijakan clickbait. Untuk kita: kemasan hook kuat tapi jujur, isi membayar lunas.
+- **"Tren menolong retensi walau video jelek" berbahaya bila dikejar mentah:** mengejar
+  tren berita/drama di luar niche Geography mengacaukan sinyal audiens channel (format
+  campur adalah penyebab mentok awal kita), cepat basi, dan meniru judul/thumbnail video
+  yang sedang naik persis-persis mendekati konten tidak autentik. Yang diambil: sudut tren
+  di dalam niche (tempat aneh yang sedang dicari), bukan lompat niche.
+- **Contoh pertumbuhannya anekdot penyintas:** yang ditampilkan channel yang berhasil
+  sesudah dua tahun; kreator yang konsisten dua tahun dan tetap sepi tidak ditampilkan.
+  Konsistensi menaikkan peluang dan kemampuan, bukan jaminan tangga berikutnya.
+- **Prompt AI-nya bukan jalan pintas:** hasil riset AI tetap harus diverifikasi (judul yang
+  "sedang naik" bisa karangan model), dan membuat "versi sendiri" tetap wajib riset fakta
+  dan visual sendiri, bukan kloning kemasan orang.
+
+**Penerapan untuk Hozin Wate (sudah sebagian jalan, ditegaskan):**
+
+1. **Urutan kerja dibalik sebelum render:** topik/sudut tren dalam niche → judul hook →
+   frame pertama, baru naskah dan render. Ini sudah gerbang mutu `shorts_berhenti_scroll`
+   tahap 4.5 pipeline; video ini menguatkan, bukan mengubah.
+2. **Nilai tangga, bukan speedrun:** target putaran berikutnya bukan "viral", melainkan
+   tetap menonton ≥60% dan anak tangga penayangan berikutnya (1 ribu → 10 ribu). Video
+   datar tidak dihapus-upload ulang; tipenya diulangi topik baru satu variabel diperbaiki.
+3. **Kemasan Shorts = frame pertama subjek besar + judul taruhan POV + angka**, teks frame
+   beda dari judul; perbaikan Point Nemo malam ini adalah contoh pertamanya.
+4. **Riset tren tetap di dalam niche** Geography/tempat aneh Indonesia-dunia; tren luar
+   niche hanya bila bisa diikat jujur ke janji seri channel.
+5. Batasan tetap: publikasi atas persetujuan Kings, upload pertama private, penanda AI
+   diurus Kings, live tidak pernah dihentikan, tidak membeli komunitas/prompt.
+
+**Kesimpulan:** ambil dua pelajarannya — jangan speedrun, kemasan dan topik diputuskan
+sebelum produksi — karena keduanya cocok dengan bukti channel kita sendiri. Buang janji
+obat penjara 1.000, analogi GTA-nya, dan jualan komunitasnya. Jalan tidak berubah: audit
+menyeluruh, gerbang berhenti scroll, tetap menonton ≥60%, naik tangga satu putaran sekali.

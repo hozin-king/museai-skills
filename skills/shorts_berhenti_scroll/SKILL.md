@@ -177,3 +177,26 @@ variabel yang diubah di video berikutnya. Tanpa log ini, perbaikan cuma tebakan.
 - `yt_channel_growth`: audit menyeluruh, kelayakan monetisasi, dan bedah angka channel.
 - Publikasi tetap hanya atas persetujuan Kings, upload pertama private, penanda AI diurus Kings
   sendiri, live tidak pernah dihentikan, konten tayang tidak didaur ulang.
+
+## Kemasan diputuskan sebelum render (audit Danny Why, 28 Des 2026)
+
+Dari audit Danny Why "Why Your New Videos Stop at 1,000 Views" (`aGLLcQn3aUU`, bedah lengkap
+di skill `yt_channel_growth`): kemasan dan topik menentukan orang berhenti dan bertahan,
+sering lebih menentukan daripada kerapian edit. Untuk Shorts kemasan itu tiga hal, dan
+ketiganya diputuskan **sebelum** naskah final dan render, bukan sesudah video jadi:
+
+1. **Topik/sudut yang sedang ingin diketahui** di dalam niche channel (riset tren, skor
+   hook angka). Topik yang taruhannya terasa sekarang membantu retensi dengan sendirinya;
+   topik evergreen datar memaksa hook dan edit menanggung semuanya. Tren luar niche yang
+   tidak bisa diikat jujur ke janji seri ditolak — format campur mengacaukan audiens.
+2. **Judul hook** rumus taruhan POV/angka/skala mustahil, digilir anti-templat.
+3. **Frame pertama** subjek besar 40–60% frame, teks 3–5 kata beda dari judul, lulus tes
+   mute 1 detik. Bukti channel sendiri: Danau Nyos jalan, Point Nemo titik kecil di laut
+   kosong mandek 3 penayangan/54 menit — kemasan gagal sebelum isi sempat dinilai.
+
+Batasnya: kemasan hook kuat tapi **jujur** dan isi membayar lunas. Kemasan menipu atau
+topik tren dengan isi jelek tetap dihukum tetap menonton rendah di Shorts (penonton tidak
+membayar apa pun, melewati dalam sedetik), jadi pelajaran Danny Why tidak pernah jadi izin
+mengorbankan isi. Target putaran adalah anak tangga berikutnya (tetap menonton ≥60%, lalu
+penayangan naik kelas), bukan speedrun viral; video datar diperbaiki satu variabel di
+topik berikutnya, tidak dihapus-upload ulang.
