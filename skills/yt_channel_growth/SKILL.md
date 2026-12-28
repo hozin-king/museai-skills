@@ -790,3 +790,103 @@ sebenarnya dua pelajaran umum: jangan speedrun, dan kemasan + tren.
 sebelum produksi — karena keduanya cocok dengan bukti channel kita sendiri. Buang janji
 obat penjara 1.000, analogi GTA-nya, dan jualan komunitasnya. Jalan tidak berubah: audit
 menyeluruh, gerbang berhenti scroll, tetap menonton ≥60%, naik tangga satu putaran sekali.
+
+### Audit One Person Business "30 Niche Tanpa Wajah BARU" (28 Des 2026)
+
+Video: One Person Business, "30 NEW Faceless YouTube Niches Stupidly EASY With AI"
+(`Tn3dBw0eWnE`). Dibedah tool transkrip `--bahasa en-orig`: 4.163 kata, 42 paragraf;
+teks bersih dan bedah struktur di
+`~/workspace/tools/transkrip/hasil/30-new-faceless-youtube-niches-stupidly-easy-with-ai-bersih.txt`
+dan `-struktur.md`. **Baca dengan saringan jualan paling tebal malam ini:** ini video
+One Person Business kedua yang diaudit Kings (yang pertama soal aturan channel tanpa
+wajah); ujungnya komunitas Skool OBC berisi "skill" gaya animasi siap unduh, kursus
+edit AI, dan alat Solo AI (estimasi penghasilan + pembuat produk PDF). Hampir tiap
+contoh ditutup angka dolar per bulan.
+
+**Isi videonya, diringkas jujur:** judulnya "30 niche", isinya daftar sekitar 30
+channel contoh yang kebanyakan baru berumur sekitar sebulan dan diklaim sudah jutaan
+penayangan. Kelompoknya: (1) animasi AI penjelasan/perilaku/sains gaya khas channel
+lain (Behavior in Ink, TOY, Miko/Myco, Depth Theory, Trust Me Bro, Kurzgesagt);
+(2) avatar AI "ahli" yang jualan ebook (pemakaman/kematian, pramugari tips travel,
+Uncle Kenji, nenek tips musim dingin/masak); (3) dokumenter/fakta ceruk sempit
+(aviasi Science Inside, Asia/Mongolia/Siberia, sejarah 30 menit, Archive in Minutes,
+game mobile lama "apa yang terjadi", rumah pemain NFL); (4) horor/seram (Edge of
+Earth, Scary Interesting, video seram 7 juta penayangan); (5) format perbandingan dan
+POV (budget vs miliarder bunker, hidup sebagai karakter fiksi game/film, cerita anak
+9:16 bertumpuk, GTA 6, filsafat lukisan, Consumer Watch supermarket, Quiet Wall,
+Jack Pockets humor kering manusia, satu channel bahasa Spanyol). Satu ide payungnya
+disebut "style remix": ambil gaya visual + kerangka judul channel yang jalan, terapkan
+ke niche lain. Penutupnya: cari topik yang 5-10 tahun lalu sudah jutaan penayangan,
+lalu buat ulang dengan salah satu gaya animasi itu memakai AI.
+
+**Yang cocok untuk Hozin Wate (sudah sejalan, bukan pivot):**
+
+- **Style remix = trik Isaac yang sudah kita pakai**, dengan pagar yang sama: pinjam
+  fungsi struktur/gaya secara umum, isi dan visual riset sendiri. Contoh paling nyambung:
+  Depth Theory (animasi + foto/footage asli) mirip resep Geography kita (satelit asli
+  Esri + overlay kontras); dokumenter Asia/tempat jauh dan Edge of Earth membuktikan
+  ceruk "tempat aneh/seram" memang ada penontonnya — itu janji seri Hozin Wate, bukan
+  alasan ganti niche.
+- **Sains/cara kerja ceruk sempit ber-RPM lebih baik** (aviasi, mekanisme) sejalan uji
+  tipe baru kita: Shorts cara kerja animasi 3D (Paperwork + Machine Reel) dan video
+  panjang kompilasi tempat aneh. Yang diambil ketajaman ceruknya, bukan topik aviasinya.
+- **Horor cerita** (Scary Interesting) menguatkan Horor Malam/Konten Horor sebagai tipe
+  selingan orisinal pamali Nusantara, bukan kloning cerita seram Inggris.
+- **Format perbandingan budget vs ekstrem** bisa jadi sudut Geography sesekali
+  (tempat termahal vs termurah, pulau pribadi vs tanah tak bertuan) selama angkanya
+  terverifikasi dan tidak jadi templat tiap video.
+- **Bahasa lokal bukan penghalang**: contoh channel Spanyol jutaan penayangan mendukung
+  tetap bahasa Indonesia; sulih suara otomatis dibiarkan jalan sesuai keputusan Kings,
+  bukan membuat channel bahasa yang tidak dikuasai.
+- **Jack Pockets adalah pengingat terbaik di daftar ini**: yang bekerja naskah manusia,
+  suara, dan humor keringnya — keaslian, bukan gaya edit. Itu sejalan pelajaran Make
+  Money Matt dan Danny Why: sudut manusia Kings yang membedakan, bukan skill unduhan.
+- **Ebook/produk digital sebagai validasi kecil** hanya dalam bentuk jujur kita sendiri
+  (Saweria sudah jalan); produk hanya bila Kings memang punya isi asli yang berguna,
+  bukan PDF hasil generate dari komentar.
+
+**Yang berisiko konten tidak autentik / jangan ditiru:**
+
+- **Avatar AI ahli + ebook** (pramugari, pemakaman, Uncle Kenji, nenek masak): persona
+  AI menyamar manusia ahli, apalagi topik sensitif kematian/kesehatan/keuangan, adalah
+  kategori yang paling diburu peninjauan (lihat audit Nizerpedia dan Romayroh). Hozin
+  Wate tidak memakai avatar berbicara; jangan mulai demi format ini.
+- **Mengunduh "skill" gaya channel lain lalu memproduksi gaya yang sama persis**
+  (Kurzgesagt, Trust Me Bro, TOY): itu kloning sidik jari visual kreator lain, pola
+  templat massal yang dihukum inauthentic, dan Kurzgesagt sendiri dia akui menang karena
+  25 juta subscriber bertahun-tahun, bukan karena gayanya bisa disalin.
+- **Slideshow gambar AI bertumpuk + narasi minim** (Archive in Minutes versi malas,
+  cerita anak 9:16 bertumpuk) persis contoh resmi konten tidak autentik; format anak
+  juga mengunci RPM dan risiko penetapan penonton anak.
+- **Footage stok/kreator lain** (rumah pemain NFL), **karakter fiksi game/film** (IP
+  orang), dan **spekulasi hype game** (GTA 6 yang dia sendiri bilang sedang mati):
+  risiko reused content, hak cipta, dan topik cepat basi di luar niche.
+- **Thumbnail seram "sketchy" dan judul sensasi tanpa isi** melanggar aturan hook jujur
+  Kings; horor kita tetap membayar janjinya.
+- **Lokalisasi massal ke bahasa yang tidak dikuasai** dan membuka banyak channel ceruk
+  sekaligus = produksi massal se-channel; Kings satu channel, satu janji seri, tipe lain
+  diuji satu-satu dan dibandingkan tetap menontonnya.
+
+**Mana promosinya (buang angkanya):**
+
+- Semua penghasilan adalah **estimasi Solo AI** dari penayangan publik ($9 ribu-$170 ribu
+  per bulan, RPM aviasi $7), bukan data Studio channel-channel itu; satu-satunya angka
+  "nyata" adalah tangkapan layar X yang dia ceritakan ($150 ribu/30 hari) dan klaim
+  channelnya sendiri ($30 ribu dari 5 juta penayangan) — tidak bisa diaudit penonton.
+- Hitungan ebook "0,1% dari 11 juta penayangan membeli $67" adalah aritmetika andaian,
+  bukan penjualan terbukti; alat pembuat produknya adalah iklan Solo AI di dalam video.
+- Daftarnya **anekdot penyintas murni**: hanya channel sebulan yang meledak yang
+  ditampilkan; ribuan channel AI sebulan yang tetap nol tidak ada. "Stupidly easy" dan
+  "2027 tahun terbaik memulai" adalah janji jualan komunitas/kursus/skill-nya, termasuk
+  klaim model AI terbaru yang "menggantikan editor" — kemampuan itu tidak dibuktikan di
+  video dan tidak perlu dibeli: renderer, tool transkrip, riset tren, dan aset bersama
+  kita sudah melakukan fungsi yang relevan gratis.
+- Niche-nya juga tidak 30 yang berbeda: banyak yang niche sama beda channel (animasi
+  penjelasan, avatar ebook, horor), jadi daftar ini katalog gaya, bukan peta peluang.
+
+**Kesimpulan:** ambil tiga hal — style remix dengan pagar anti-kloning kita, bukti ceruk
+tempat aneh/horor/cara kerja memang ada penontonnya, dan pengingat Jack Pockets bahwa
+keaslian manusia yang menang. Buang avatar ahli, skill gaya unduhan, slideshow AI,
+angka dolar estimasi, dan godaan pivot niche. Jalan Hozin Wate tidak berubah: Geography
+utama, tipe lain diuji satu video, audit menyeluruh pra-produksi, gerbang berhenti
+scroll, tetap menonton ≥60%, publikasi atas persetujuan Kings, penanda AI diurus Kings.
