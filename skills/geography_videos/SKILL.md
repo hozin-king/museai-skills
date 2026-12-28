@@ -154,3 +154,32 @@ Bila Kings minta video dibuatkan sekalian (bukan hanya prompt), pakai jalur rend
 - Catat di paket hook: rumus hook, komposisi frame pertama, skor gerbang mutu, lalu sesudah tayang
   tetap menonton, APV, penayangan jam pertama, subscriber/1.000 penayangan, dan satu variabel
   yang diubah video berikutnya. Patokan awal: Danau Nyos 56,4%, Danau Ranau 48,3% sampel awal.
+
+**Storytelling Geography (perintah Kings 28 Des 2026 malam, skill `storytelling`):**
+- Kings menegaskan storytelling dibuat dan ditingkatkan untuk channel utama, kualitas
+  video dan semuanya. Skill `storytelling` wajib dibaca sebelum naskah Geography
+  (Shorts maupun video panjang) ditulis; gerbang storytelling minimum 85/100 dinilai
+  sebelum gerbang `shorts_berhenti_scroll` dan sebelum render.
+- **Tempatnya adalah tokohnya:** danau, pulau, tanah, atau titik di peta punya sifat,
+  rahasia, dan taruhan buat penonton yang dijadikan tokoh orang kedua ("kamu terapung…",
+  "kamu terdampar…"). Naskah bukan daftar fakta tempat; satu pertanyaan utama dibuka
+  di detik pertama dan hanya dibayar di payoff.
+- **Garis batas adalah ambang cerita:** garis tepian/batas wilayah yang dibahas bukan
+  hiasan peta, tapi garis yang tokoh/penonton seberangi atau pertanyakan (dua provinsi
+  dalam satu danau, dua pulau beda hari, tanah yang tidak mau dimiliki). Kamera zoom
+  mengikuti pertanyaan yang sedang dibuka, konteks lebar sesudah hook, kembali dekat
+  saat payoff. Aturan warna berlawanan latar dan hanya batas yang dibahas tetap berlaku.
+- **Detail ditanam di peta, dibayar di akhir:** pin, cincin jarak, label, atau angka
+  kecil ditunjukkan awal tanpa dijelaskan, diingatkan di tengah, dibayar visual di
+  payoff. Eskalasi bertangga: fakta berikutnya lebih aneh/berbahaya dari sebelumnya,
+  fakta paling mengejutkan disimpan menjelang akhir.
+- **Shorts vs video panjang:** Shorts ditutup payoff + dilema biner + loop ke frame
+  pertama, tanpa outro. Video panjang Geography (mis. peringkat 7 tempat) tiap babnya
+  mini-cerita utuh dengan jembatan pertanyaan, payoff nomor 1 ditahan, dan ditutup
+  outro betah ±20–40 detik: pilihan penonton untuk komentar, subscribe menyatu seri,
+  kotak video berikutnya untuk end screen.
+- Rangka digilir anti-templat (taruhan POV, mekanisme tersembunyi + tugas hitung,
+  peringkat, investigasi misteri, menyeberangi garis); rangka, tokoh, pertanyaan utama,
+  detail yang ditanam, payoff, dan skor gerbang storytelling dicatat di paket hook.
+  Fakta dan angka tetap terverifikasi, hook jujur, publikasi atas persetujuan Kings,
+  upload pertama private, penanda AI diurus Kings sendiri.

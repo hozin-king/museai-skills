@@ -15,6 +15,7 @@ Skill orkestrator ini dipakai saat Kings minta konten full auto: otomatis mencar
 - Jangan pernah menghentikan live Kings.
 - Konten harus asli dan bernilai tambah, bukan templat produksi massal: format boleh diulang, isi pokok tiap video wajib beda nyata dan hasil riset sendiri (pelajaran demonetisasi konten tidak autentik). Jejak riset tiap video disimpan rapi supaya siap diaudit.
 - **Kerangka Kisah Investor berlaku untuk semuanya** (perintah Kings 28 Des 2026 malam): bukan hanya tipe cerita POV, tapi semua tipe konten yang ada dan tipe baru apa pun nanti. Tiap naskah, apa pun formatnya, memakai: dibuka dari adegan/pratinjau payoff POV, penonton jadi tokoh orang kedua sejak detik pertama, angka spesifik terverifikasi, benda/detail ditanam lalu dibayar lunas, eskalasi bertangga, payoff berkelas, dan dilema biner penutup yang loop ke awal. Bentuknya disesuaikan tipe; isi selalu asli/riset sendiri.
+- **Storytelling dibuat dan ditingkatkan untuk channel utama** (perintah Kings 28 Des 2026 malam): skill inti `storytelling` wajib dibaca di tahap naskah untuk **semua tipe konten** (Geography Shorts/panjang, Horor, Sen Yapardın, Mi Short, bloques 3D, Kampung Kompas, Paperwork, explainer, tipe baru). Fakta wajib diubah jadi cerita: tokoh, taruhan, satu pertanyaan utama yang hanya terjawab di payoff, eskalasi bertangga, detail ditanam-dibayar, emosi per beat. Gerbang storytelling minimum 85/100 dinilai sebelum gerbang `shorts_berhenti_scroll` dan sebelum render. Channel utama adalah etalase kualitas Kings; eksperimen konten orang lain/jalan pintas tidak masuk sini.
 
 ## Alur pipeline, tahap demi tahap
 
@@ -200,3 +201,40 @@ Skill intinya `shorts_berhenti_scroll`, wajib dibaca di tahap naskah untuk semua
 - Aturan lain tidak berubah: audit menyeluruh pra-produksi dulu, publikasi atas persetujuan Kings,
   upload pertama private, penanda AI diurus Kings, live tidak pernah dihentikan, konten tayang
   tidak didaur ulang, hook jujur sesuai isi.
+
+## Storytelling wajib di tahap naskah (perintah Kings 28 Des 2026 malam)
+
+Kings menegaskan storytelling dibuat dan ditingkatkan, kualitas video dan semuanya
+untuk channel utama. Skill intinya `storytelling`; tahap 4 pipeline sekarang berjalan
+dengan urutan ini untuk semua tipe konten dan tipe baru:
+
+1. **Satu kalimat cerita dulu:** siapa menghadapi taruhan/keanehan apa, pertanyaan apa
+   yang hanya terjawab di akhir, pemahaman penonton berubah jadi apa. Bila kalimat ini
+   tidak bisa ditulis, sudut topik diperbaiki sebelum naskah, bukan sesudah render.
+2. **Pilih rangka dari perpustakaan `storytelling`** (taruhan POV Kisah Investor,
+   mekanisme tersembunyi + tugas hitung, versi terkecil 1 menit, peringkat/countdown,
+   investigasi misteri, menyeberangi garis, aturan mustahil, pamali dan akibat),
+   digilir anti-templat; rangka, tokoh, pertanyaan utama, detail yang ditanam, dan
+   payoff dicatat di paket hook.
+3. **Tulis naskah dengan mesin cerita universal:** tokoh, taruhan sebagai akibat,
+   pertanyaan utama terbuka, halangan melawan intuisi, eskalasi bertangga, detail
+   ditanam-diingatkan-dibayar, payoff + perubahan. Satu kalimat satu tugas; kalimat
+   tanpa tugas dipotong. Baca keras-keras sebelum render; suara pencerita Gadis
+   ekspresif, cepat-semangat, jeda dramatis sebelum payoff, tanpa atempo paksa.
+4. **Gerbang ganda sebelum render:** gerbang storytelling minimum 85/100 dan tidak ada
+   kategori nol (tokoh+taruhan 20, pertanyaan utama 20, eskalasi 20, tanam–bayar 15,
+   emosi+kejelasan 15, akhir 10), lalu untuk Shorts gerbang `shorts_berhenti_scroll`
+   minimum 85/100 di tahap 4.5. Salah satu gagal = perbaiki naskah/visual, jangan render.
+5. **Akhir sesuai format:** Shorts payoff + dilema biner + loop tanpa outro; video
+   panjang tiap bab mini-cerita utuh, titik tengah pembalikan, payoff terbesar ditahan,
+   outro betah ±20–40 detik (pilihan komentar, subscribe menyatu seri, end screen).
+6. **Bedah hasil dari sisi cerita:** titik penonton pergi dicocokkan dengan beat naskah
+   (awal tanpa taruhan, tengah fakta sejajar/payoff bocor, akhir tanpa callback),
+   satu variabel diubah putaran berikutnya, dicatat di log eksperimen paket hook.
+
+Sambungan per tipe: `geography_videos` tempat jadi tokoh dan garis batas jadi ambang
+cerita; skill horor/kartun/bloques/Kampung Kompas/Paperwork menjalankan mesin yang sama
+dengan pemeran dan visual masing-masing. Aturan lain tidak berubah: audit menyeluruh
+pra-produksi dulu, fakta terverifikasi, hook jujur, publikasi atas persetujuan Kings,
+upload pertama private, penanda AI diurus Kings, live tidak pernah dihentikan, konten
+tayang tidak didaur ulang.

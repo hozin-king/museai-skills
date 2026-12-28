@@ -171,6 +171,10 @@ variabel yang diubah di video berikutnya. Tanpa log ini, perbaikan cuma tebakan.
 
 ## Hubungan dengan skill lain
 
+- `storytelling`: mesin cerita semua tipe konten (tokoh, taruhan, pertanyaan utama,
+  eskalasi, tanam–bayar, payoff). Gerbang storytelling minimum 85/100 dinilai **sebelum**
+  gerbang mutu skill ini; skill ini menentukan rapatnya hook/re-hook/visual/loop,
+  storytelling menentukan isi pertanyaan dan tangga taruhannya. Keduanya wajib lulus.
 - `pipeline_konten_auto`: gerbang mutu skill ini adalah tahap wajib sesudah naskah, sebelum render.
 - `geography_videos`: aturan frame pertama peta (subjek besar, bukan titik kecil) mengikat render.
 - `yt-shorts` / `yt-retention`: versi Shorts Kings dari pemilihan momen dan pembacaan retensi.
@@ -250,3 +254,32 @@ Aturan pakainya:
   danau di dalam pulau (Geography), sepeda tegak saat jalan (Kampung
   Kompas). Fakta tiap konsep diverifikasi ulang sebelum produksi, dan
   produksi tetap lewat audit menyeluruh pra-produksi + gerbang mutu di atas.
+
+## Storytelling mengikat hook dan retensi (perintah Kings 28 Des 2026 malam)
+
+Kings menegaskan storytelling dibuat dan ditingkatkan untuk channel utama, kualitas
+video dan semuanya. Skill intinya `storytelling`, wajib dibaca sebelum naskah Shorts
+tipe apa pun ditulis. Sambungannya ke skill ini:
+
+- **Hook bukan kalimat keren, tapi adegan taruhan:** tiga varian hook yang dibuat di
+  gerbang mutu wajib masing-masing menyebut tokoh, taruhan/angka, dan pertanyaan utama
+  yang hanya terjawab di payoff. Varian yang hanya berisi fakta mengejutkan tanpa
+  taruhan buat penonton gugur sebelum dinilai.
+- **Re-hook adalah sub-pertanyaan cerita,** bukan fakta baru asal beda: tiap 5–7 detik
+  pertanyaan kecil ditutup dan pertanyaan baru dibuka, eskalasi bertangga menuju payoff,
+  detail yang ditanam di awal diingatkan lalu dibayar lunas di akhir.
+- **Loop adalah callback cerita:** kalimat/frame terakhir membayar detail yang ditanam
+  dan membuka kembali pertanyaan awal, atau dilema biner yang memaksa tonton ulang.
+  Tugas hitung kedua (rangka Dramapendek) adalah salah satu bentuk loop yang digilir.
+- **Gerbang ganda sebelum render:** gerbang storytelling minimum 85/100 (tokoh+taruhan,
+  pertanyaan utama, eskalasi, tanam–bayar, emosi+kejelasan, akhir) dinilai dulu,
+  lalu gerbang mutu skill ini minimum 85/100. Salah satu gagal = perbaiki naskah,
+  jangan render. Skor keduanya ditulis di paket hook beserta rangka cerita terpilih.
+- **Diagnosis retensi dibaca dua lapis:** tabel diagnosis skill ini untuk pola angka,
+  tabel diagnosis `storytelling` untuk sebab ceritanya (pergi di awal = tanpa taruhan,
+  pergi di tengah = fakta sejajar/payoff bocor, tidak loop = detail tidak dibayar).
+  Satu variabel diubah tiap video, dicatat di log eksperimen.
+- Subscribe tetap bonus menyatu cerita di titik puas; janji seri yang konsisten adalah
+  cerita berlanjut channel ini, bukan ajakan yang diulang. Aturan lain tidak berubah:
+  audit pra-produksi dulu, publikasi atas persetujuan Kings, upload pertama private,
+  penanda AI diurus Kings, live tidak pernah dihentikan, hook jujur sesuai isi.
