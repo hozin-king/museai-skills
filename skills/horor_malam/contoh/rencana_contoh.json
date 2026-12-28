@@ -1,0 +1,144 @@
+{
+  "judul": "Kata Nene 01 - Jangan Foto Bertiga v2",
+  "seri": "KATA NENE #1",
+  "handle": "@namachannelkamu",
+  "warna_kunci": "biru",
+  "naskah": "Kata Nene, jangan pernah foto *bertiga*. Yang di tengah... *diambil duluan*. Makanya setiap foto keluarga, Nene selalu ikut. Biar kami berempat. Bapak, Ibu, aku... dan Nene. Seratus hari setelah Nene pergi, Bapak ingin foto keluarga. Ia menaruh HP di atas lemari. Pakai timer. Sudah, bertiga saja. Itu cuma omongan orang tua. Bapak berdiri di tengah. Sepuluh detik... Malamnya, aku membuka foto itu. Kami *tidak bertiga*. Di belakang Bapak, ada *Nene*. Kedua tangannya memeluk bahu Bapak. *Erat sekali*. Seperti menjaga. Atau... seperti *tidak mau melepaskan*. Tadi pagi, Bapak cerita mimpi didatangi Nene. Nene cuma bilang satu kalimat. Foto berikutnya... *berdua saja*, ya. Menurutmu... Nene sedang menjaga Bapak, atau *menjemputnya*?",
+  "bab": [
+    {
+      "mulai": "",
+      "latar": "rumah_kayu",
+      "transisi": "fade",
+      "depan": "pintu",
+      "hujan": true,
+      "kilat_jendela": true,
+      "jam_dinding": true,
+      "kursi_goyang": true,
+      "kedip_lampu": true,
+      "kamera": {"dari": [540, 960, 1.0], "ke": [540, 900, 1.1]},
+      "isi": [
+        {"jenis": "teks_pamali", "atas": "PAMALI LAMA", "teks": "Jangan Pernah Foto Bertiga", "y": 500},
+        {"jenis": "sosok", "tipe": "hijab", "x": 310, "y": 1160, "skala": 1.05, "sisi_cahaya": 1, "pose": "berdiri"},
+        {"jenis": "sosok", "tipe": "peci", "x": 540, "y": 1130, "skala": 1.12, "sisi_cahaya": 1, "pose": "berdiri"},
+        {"jenis": "sosok", "tipe": "anak", "x": 765, "y": 1190, "skala": 0.96, "sisi_cahaya": -1, "pose": "berdiri"}
+      ]
+    },
+    {
+      "mulai": "Makanya setiap foto",
+      "latar": "teras_kabut",
+      "transisi": "fade",
+      "depan": "daun",
+      "hujan": true,
+      "kamera": {"dari": [540, 960, 1.0], "ke": [540, 910, 1.1]},
+      "isi": [
+        {"jenis": "sosok", "tipe": "hijab", "x": 265, "y": 1165, "skala": 1.02, "sisi_cahaya": 1, "pose": "berdiri"},
+        {"jenis": "sosok", "tipe": "peci", "x": 465, "y": 1135, "skala": 1.08, "sisi_cahaya": 1, "pose": "berdiri"},
+        {"jenis": "sosok", "tipe": "anak", "x": 665, "y": 1195, "skala": 0.94, "sisi_cahaya": -1, "pose": "berdiri"},
+        {"jenis": "sosok", "tipe": "nenek", "saat": "Nene selalu ikut", "x": 850, "y": 1160, "skala": 1.0, "muncul": "geser", "sisi_cahaya": -1, "pose": "menunduk"}
+      ]
+    },
+    {
+      "mulai": "Seratus hari setelah",
+      "latar": "rumah_kayu",
+      "transisi": "kedip",
+      "depan": "pintu",
+      "hujan": true,
+      "kilat_jendela": true,
+      "jam_dinding": false,
+      "kursi_goyang": false,
+      "kedip_lampu": true,
+      "kamera": {"dari": [540, 940, 1.04], "ke": [540, 880, 1.15]},
+      "isi": [
+        {"jenis": "sosok", "tipe": "hijab", "x": 300, "y": 1150, "skala": 1.08, "sisi_cahaya": 1, "pose": "menoleh"},
+        {"jenis": "sosok", "tipe": "peci", "x": 540, "y": 1120, "skala": 1.15, "sisi_cahaya": 1, "pose": "berdiri"},
+        {"jenis": "sosok", "tipe": "wanita", "x": 775, "y": 1170, "skala": 1.02, "sisi_cahaya": -1, "pose": "berdiri"}
+      ]
+    },
+    {
+      "mulai": "Bapak berdiri di tengah",
+      "latar": "layar_hp",
+      "kamera_hp": true,
+      "hitung": "10",
+      "transisi": "kedip",
+      "kamera": {"dari": [540, 960, 1.0], "ke": [540, 940, 1.06]},
+      "isi": [
+        {"jenis": "sosok", "tipe": "hijab", "x": 310, "y": 1170, "skala": 1.02, "rim": "cold", "sisi_cahaya": 1},
+        {"jenis": "sosok", "tipe": "peci", "x": 540, "y": 1140, "skala": 1.08, "rim": "cold", "sisi_cahaya": 1},
+        {"jenis": "sosok", "tipe": "wanita", "x": 765, "y": 1185, "skala": 0.96, "rim": "cold", "sisi_cahaya": -1},
+        {"jenis": "kilat", "saat": "Sepuluh detik", "getar": false}
+      ]
+    },
+    {
+      "mulai": "Malamnya aku membuka",
+      "latar": "close_up",
+      "cahaya": "cold",
+      "mata_buka": true,
+      "transisi": "fade",
+      "kamera": {"dari": [540, 960, 1.0], "ke": [540, 930, 1.08]},
+      "isi": []
+    },
+    {
+      "mulai": "Kami tidak bertiga",
+      "latar": "kamar_gelap",
+      "depan": "tirai",
+      "hujan": true,
+      "kilat_jendela": true,
+      "transisi": "kedip",
+      "kamera": {"dari": [540, 940, 1.02], "ke": [540, 845, 1.18]},
+      "isi": [
+        {"jenis": "foto_bingkai", "x": 540, "y": 730, "lebar": 520, "tinggi": 600, "hantu_muncul": "Kami tidak bertiga", "bentuk_hantu": "bayangan", "teks": "23:47"}
+      ]
+    },
+    {
+      "mulai": "Di belakang Bapak",
+      "latar": "kamar_gelap",
+      "depan": "tirai",
+      "hujan": true,
+      "kilat_jendela": false,
+      "transisi": "kedip",
+      "kamera": {"dari": [540, 930, 1.06], "ke": [540, 870, 1.2]},
+      "isi": [
+        {"jenis": "hantu", "bentuk": "bayangan", "saat": "Di belakang Bapak", "x": 540, "y": 980, "skala": 1.2, "efek": "merayap", "opasitas": 0.94},
+        {"jenis": "sosok", "tipe": "peci", "x": 540, "y": 1160, "skala": 1.18, "rim": "cold", "mata": "none"},
+        {"jenis": "hantu", "bentuk": "tangan", "saat": "Kedua tangannya memeluk", "x": 540, "y": 965, "skala": 1.12, "efek": "merayap", "opasitas": 0.96},
+        {"jenis": "kilat", "saat": "Erat sekali", "getar": true}
+      ]
+    },
+    {
+      "mulai": "Tadi pagi Bapak",
+      "latar": "intip_pintu",
+      "transisi": "fade",
+      "kamera": {"dari": [540, 960, 1.0], "ke": [540, 920, 1.12]},
+      "isi": [
+        {"jenis": "hantu", "bentuk": "sosok_tinggi", "saat": "Nene cuma bilang", "x": 540, "y": 1150, "skala": 1.04, "efek": "kedip", "opasitas": 0.9},
+        {"jenis": "teks_pamali", "saat": "Foto berikutnya", "atas": "BISIKAN NENE", "teks": "“Foto berikutnya... berdua saja, ya.”", "y": 500},
+        {"jenis": "kilat", "saat": "berdua saja", "getar": true}
+      ]
+    }
+  ],
+  "penutup": {
+    "saat": "Menurutmu Nene sedang",
+    "teks": "Nene sedang menjaga Bapak... atau menjemputnya?",
+    "sub": "Tulis pendapatmu di komentar"
+  },
+  "thumbnail": {
+    "detik": 46.8,
+    "teks": "JANGAN FOTO|BERTIGA",
+    "kunci": "DIAMBIL DULUAN",
+    "y": 1360
+  },
+  "unggah": {
+    "judul": "Kata Nene: Jangan Pernah Foto Bertiga...",
+    "opsi": [
+      "Seratus Hari Setelah Nene Pergi, Kami Foto Bertiga",
+      "Kenapa Orang Tua Melarang Foto Bertiga?"
+    ],
+    "deskripsi": "Pamali lama bilang, jangan pernah foto bertiga karena yang di tengah diambil duluan. Menurutmu, Nene di belakang Bapak sedang menjaga... atau menjemput?",
+    "hashtag": "#horor #ceritahoror #pamali #horornusantara #shorts",
+    "tag": "cerita horor, pamali, jangan foto bertiga, horor nusantara, kisah seram"
+  },
+  "sfx": [
+    ["Kami tidak bertiga", "synth:detak", -14],
+    ["tidak mau melepaskan", "synth:detak", -15]
+  ]
+}
