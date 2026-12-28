@@ -141,3 +141,19 @@ Dari audit video `QlmEhlADiG8` (iklan plugin EveryGen; angka $1.700/hari perkira
 - **Twist ditunggu**: payoff di akhir yang membuat penonton bertahan, sesuai kerangka Kisah Investor untuk semua tipe.
 - **Yang menang diulang tipenya, bukan videonya**: dilarang membuat ulang video yang sama dengan variasi kecil dan dilarang memakai klip viral orang lain sebagai bahan utama; isi selalu riset/buatan sendiri agar tidak kena konten digunakan ulang/tidak autentik dan hak cipta.
 - EveryGen, Claude berbayar, atau plugin sejenis tidak dipasang tanpa izin eksplisit Kings; suara Gadis, musik sintetis, dan renderer sendiri menggantikan perannya.
+
+## Cek kelayakan monetisasi mandiri sebelum produksi (perintah Kings 28 Des 2026)
+
+Kings memerintahkan Dosis bisa mengecek sendiri angka kelayakan monetisasi untuk kebutuhan audit dan perkiraan produksi konten berikutnya, tanpa menunggu tangkapan layar dari Kings. Rincian lengkap dan riwayat angkanya ada di skill `yt_channel_growth` bagian "Kelayakan monetisasi Hozin Wate + cek mandiri Studio"; ringkasan yang mengikat pipeline:
+
+- **Angka dasar (data Studio per 23 Des 2026):** subscriber **700/1.000**, jam tonton memenuhi syarat **57/4.000** (365 hari), penayangan Shorts memenuhi syarat **358/10 juta** (90 hari); tingkat awal 3 upload/90 hari terpenuhi, jalur 3.000 jam atau 3 juta Shorts. Data Studio tertinggal beberapa hari, jadi angka ini bukan angka terkini sesudah video baru publik.
+- **Syarat naik 1 Februari 2027:** 1.000 subscriber + 8.000 jam atau 20 juta penayangan Shorts 90 hari. Ambang yang dikejar sebelum itu adalah 4.000 jam atau 10 juta Shorts.
+- **Jalur tercepat adalah Shorts**, bukan jam tonton. Karena itu pipeline memprioritaskan rangkaian Shorts format terbukti (Geography utama, tipe lain diuji satu-satu) dengan hook kuat semua dan target tetap menonton ≥60%; live/video panjang pendamping jam tonton saja.
+
+**Tahap 0 pipeline — cek mandiri sebelum riset/produksi putaran berikutnya dan sebelum audit apa pun:**
+
+1. Buka YouTube Studio lewat browser yang sudah login sebagai Hozin Wate, **baca saja**: halaman Penghasilan/Earn → Kelayakan (tanggal data, subscriber, jam tonton, penayangan Shorts, tingkat awal) plus Analytics (penayangan 28 hari, tetap menonton vs 60%, video yang naik). Lewati iklan otomatis bila membuka halaman video.
+2. **Jangan mengubah penanda AI** (diurus Kings sendiri), jangan mengubah pengaturan, jangan menekan daftar/terapkan monetisasi tanpa perintah eksplisit Kings, jangan pernah menghentikan live Kings.
+3. Hitung sisa menuju ambang dan perkirakan kebutuhan produksi dari laju nyata per video terakhir (penayangan dan subscriber baru), asumsi disebut terang-terangan; bukan janji tanggal monetisasi.
+4. Catat potret bertanggal ke `~/workspace/youtube-analisis/kelayakan-monetisasi.md` (tambah, jangan timpa) dan pakai untuk memilih format/topik putaran ini: format yang tembus penjara penayangan diulang tipenya dengan topik baru.
+5. Bila Studio minta verifikasi login atau halaman tidak terbaca, laporkan ke Kings dan jalan terus memakai angka dasar terakhir beserta tanggal datanya; jangan mengarang angka terkini.

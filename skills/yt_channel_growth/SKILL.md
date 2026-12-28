@@ -560,3 +560,31 @@ Video: `8CGQ3n8FSss`, 14:16, terbit 6 Nov 2026, ±325 ribu penayangan saat diaud
 - **Versi aman untuk Kings sudah jalan:** validasi finansial kecil tanpa menunggu YPP = Saweria di deskripsi/paket hook. Produk digital hanya masuk akal jauh nanti bila audiens dan keahlian yang bisa diajarkan sudah terbukti (misalnya paket templat produksi), bukan sekarang, dan bukan kursus cari uang. Afiliasi hanya produk yang benar-benar relevan dengan isi video dan diungkapkan jujur. Program dan tool Matt tidak dibeli tanpa izin Kings; pipeline sendiri sudah menggantikan tubemagic.
 
 **Kesimpulan:** ambil kerangka bertahannya (20 video, fase akar, ukur mutu berdampingan, struktur niche sebelah, sudut asli, suka prosesnya), buang janji uangnya. Untuk Hozin Wate video ini menguatkan jalan yang sudah dipilih: rangkaian Geography konsisten, target tetap menonton 60%, isi asli, Saweria sebagai validasi kecil, kejar ambang YPP sebelum 1 Feb 2027 dengan channel sendiri.
+
+### Kelayakan monetisasi Hozin Wate + cek mandiri Studio (perintah Kings 28 Des 2026)
+
+Kings mengirim tangkapan layar halaman Penghasilan YouTube Studio dan memerintahkan angka ini masuk skill, supaya Dosis bisa **mengecek sendiri secara mandiri** untuk kebutuhan audit dan perkiraan produksi konten berikutnya, tanpa menunggu Kings mengirim tangkapan layar lagi.
+
+**Angka dasar (data Studio per 23 Des 2026, dilihat Kings 28 Des 2026 malam):**
+
+- **Subscriber: 700 / 1.000** — kurang 300 lagi untuk ambang Program Partner penuh.
+- **Jam tonton memenuhi syarat: 57 / 4.000 jam** (365 hari terakhir).
+- **Penayangan Shorts memenuhi syarat: 358 / 10 juta** (90 hari terakhir).
+- Tingkat awal yang tampil di layar yang sama: 3 upload video 90 hari terakhir sudah terpenuhi (3/3), dengan jalur 57 / 3.000 jam atau 358 / 3 juta penayangan Shorts.
+- Data Studio tertinggal beberapa hari ("menampilkan data per 23 Des 2026"), jadi angka hari berjalan sesudah video baru publik (Danau Nyos, Point Nemo, Danau Ranau, dst.) pasti lebih tinggi; jangan menyampaikan angka dasar ini sebagai angka terkini tanpa cek ulang.
+
+**Ambang dan tenggat:**
+
+- **Syarat naik 1 Februari 2027** (terverifikasi resmi, lihat audit One Person Business di atas): pendaftar baru butuh 1.000 subscriber + **8.000 jam** tayang berkualitas 365 hari **atau 20 juta** penayangan Shorts berkualitas 90 hari; bagi hasil Shorts per bulan sesudah itu butuh mempertahankan 10 juta penayangan Shorts 90 hari, dan modul baru wajib diterima di Studio paling lambat 31 Januari 2027.
+- Artinya ambang yang dikejar **sebelum** 1 Feb 2027 adalah yang sekarang: 1.000 subscriber + 4.000 jam **atau** 10 juta penayangan Shorts 90 hari. Sesudah tanggal itu targetnya dobel.
+- **Jalur tercepat untuk Hozin Wate adalah Shorts**, bukan jam tonton: 57 jam dari 4.000 terlalu jauh dikejar video panjang/live saja, sedangkan satu Shorts yang tembus penjara penayangan (1k → 10k → 100k+) menggerakkan penayangan Shorts dan subscriber sekaligus. Live dan video panjang tetap pendamping jam tonton, bukan jalur utama.
+
+**Prosedur cek mandiri (wajib sebelum audit dan sebelum produksi konten berikutnya):**
+
+1. Buka YouTube Studio lewat browser Muse yang sudah login sebagai channel Hozin Wate (@hozinwate). Ini cek **baca saja**: jangan mengubah pengaturan apa pun, **jangan menyentuh penanda AI** (diurus Kings sendiri), jangan menekan tombol daftar/terapkan monetisasi tanpa perintah eksplisit Kings, dan jangan pernah menghentikan live Kings.
+2. Baca halaman **Penghasilan/Earn → Kelayakan**: catat tanggal data yang ditampilkan Studio, subscriber saat ini/ambang, jam tonton memenuhi syarat/ambang (365 hari), penayangan Shorts memenuhi syarat/ambang (90 hari), dan status tingkat awal (upload 90 hari, 3.000 jam / 3 juta Shorts).
+3. Baca **Analytics** sekalian untuk konteks produksi: penayangan 28 hari, tetap menonton video terakhir vs target 60%, rata-rata tonton, sumber trafik, dan video mana yang sedang naik. Lewati iklan otomatis bila membuka halaman video untuk audit (perintah Kings 28 Des 2026).
+4. Hitung sisanya secara eksplisit: subscriber kurang berapa, jam kurang berapa, penayangan Shorts kurang berapa; lalu perkirakan kebutuhan produksi dari laju nyata channel (rata-rata penayangan dan subscriber baru per video terakhir), bukan andaian viral. Sampaikan ke Kings sebagai perkiraan dengan asumsi disebut, bukan janji tanggal monetisasi.
+5. Simpan potret angka bertanggal ke `~/workspace/youtube-analisis/kelayakan-monetisasi.md` (tambah baris baru tiap cek, jangan timpa riwayat) supaya audit berikutnya bisa membandingkan kemajuan antar-cek.
+6. Pakai hasil cek untuk memutuskan produksi berikutnya: selama jalur Shorts yang tercepat, prioritaskan rangkaian Shorts format terbukti (Geography utama) dengan hook kuat dan target tetap menonton ≥60%; bila satu format mulai tembus penjara penayangan, ulangi **tipenya** dengan topik baru, bukan videonya.
+7. Bila Studio meminta verifikasi login ulang atau halaman kelayakan tidak bisa dibaca, laporkan apa adanya ke Kings dan pakai angka dasar terakhir yang tercatat, disebut tanggal datanya. Jangan mengarang angka terkini.
