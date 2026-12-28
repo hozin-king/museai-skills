@@ -59,6 +59,34 @@ Sajikan **tabel 10 kandidat topik**, urut skor tertinggi, dengan kolom:
 - Setelah tabel, **berhenti dan tunggu Kings memilih nomor**. Jangan langsung membuat video, jangan upload apa pun sebelum Kings memilih.
 - Bila Kings memilih, lanjutkan ke skill format yang cocok dengan aturan Kings di atas: paket hook lengkap (judul, deskripsi, tag, thumbnail, komentar tersemat), render, upload private dulu.
 
+## Alat riset (Python)
+
+Skill ini dilengkapi alat Python di `tools/riset_tren.py`, hanya memakai library bawaan Python 3, tidak perlu `pip install`. Python dipilih karena ringan di VM ini dan gampang dirawat.
+
+Alat mengambil sinyal tren publik yang sah, tanpa login, tanpa scraping ilegal, tanpa bypass captcha:
+
+- Google Trends RSS Indonesia (`trends.google.com/trending/rss?geo=ID`).
+- Saran pencarian YouTube publik (`suggestqueries.google.com`, `ds=yt`, bahasa dan wilayah Indonesia), dengan jeda sopan antarpermintaan.
+
+Lalu alat menggabungkan sinyal itu dengan bank topik evergreen per niche, memberi skor sesuai rumus di atas (minat 30, persaingan rendah 25, hook angka 25, retensi/format 20), dan mengeluarkan tabel 10 kandidat teratas beserta rincian skornya.
+
+Cara pakai, dari folder skill ini:
+
+```bash
+python3 tools/riset_tren.py                  # riset nyata, tabel 10 kandidat
+python3 tools/riset_tren.py --niche horor    # fokus satu niche: geografi/horor/animasi/fakta/gaming
+python3 tools/riset_tren.py --seed "danau"   # tambah kata kunci benih sendiri, boleh berulang
+python3 tools/riset_tren.py --json           # keluaran JSON untuk diolah lagi
+python3 tools/riset_tren.py --offline        # tanpa jaringan, data contoh
+```
+
+Catatan pemakaian:
+
+- Skor alat adalah saringan awal, bukan keputusan akhir. Tetap nilai manual: sudut unik, anti-templat, dan peluang tetap menonton ≥60%.
+- Hook dari saran pencarian masih generik; tajamkan dengan angka/kontras nyata sebelum disajikan ke Kings.
+- Verifikasi fakta dan setiap angka di hook sebelum produksi, jangan mengarang.
+- Setelah tabel disajikan, berhenti dan tunggu Kings memilih nomor, sama seperti aturan keluaran wajib di atas.
+
 ## Ritme pemakaian
 
 - Jalankan riset ini sebelum membuat video baru, dan setiap kali Kings meminta ide atau topik tren.
