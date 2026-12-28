@@ -24,3 +24,18 @@ motor/grabar.mjs memakai chrome-headless-shell lokal + --no-sandbox --use-angle=
 3. `python3 motor/ver.py` untuk tangkapan frame dan cek error.
 4. Isi sonidos.json, `python3 motor/montar.py` untuk video final salida/short.mp4.
 Jangan mengubah folder motor kecuali adaptasi Linux di atas. Panduan asli: LEEME.txt, AGENTS.md, textos/.
+
+## Gerak anti-kaku (audit KreiiV, 28 Des 2026)
+
+Kings menunjuk video KreiiV "Sudah Banyak Keyframe, Kok Animasi Masih Kaku?"
+https://www.youtube.com/watch?v=8N95jz8MpDc agar animasi buatan Dosis lebih
+baik. Resep lengkap di `~/workspace/custom-skills/animation_principles/references/anti-kaku-karakter.md`.
+Aturan mengikat: banyak keyframe bukan obat kaku — tiap aksi utama ditulis
+lima beat (lihat target → antisipasi 0,15–0,35 detik → aksi dengan
+timing/spacing tidak linear, gravitasi parabola → kontak dan follow-through
+berantai offset 2–5 frame antar bagian tubuh, selektif jangan terasa karet →
+hold hidup 0,3–0,8 detik sesudah payoff, bukan freeze dan bukan di pembuka
+Shorts). QC spacing: tandai posisi subjek pada selang waktu sama, jarak sama
+persis berarti linear berarti kaku. Perbaiki satu bagian setiap kali, uji
+gerak pendek, jangan tambah efek sebelum gerakan dasar terbaca tenaganya.
+Untuk Canvas 2D: jangan lerp linear posisi tokoh/benda; pakai easing per fase (naik ease-out, turun ease-in), antisipasi kecil sebelum aksi, bagian tubuh/benda berhenti tidak serentak, dan jeda sesudah fakta/payoff agar penonton sempat membaca.

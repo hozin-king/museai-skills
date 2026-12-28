@@ -256,3 +256,18 @@ Watch every version yourself at full size, then write down what feels off in pla
 - **Short sounds (< 0.4 s)** read quiet on the mixer's 400 ms meter; `tools_mix.py` now caps their gain, but prefer no
   sound at all for small actions. Fewer sounds is better: 6–10 story sounds in a 60 s Short, never one per shot.
 - **Ask the user before adding any new kind of sound effect.**
+
+## Gerak anti-kaku (audit KreiiV, 28 Des 2026)
+
+Kings menunjuk video KreiiV "Sudah Banyak Keyframe, Kok Animasi Masih Kaku?"
+https://www.youtube.com/watch?v=8N95jz8MpDc agar animasi buatan Dosis lebih
+baik. Resep lengkap di `~/workspace/custom-skills/animation_principles/references/anti-kaku-karakter.md`.
+Aturan mengikat: banyak keyframe bukan obat kaku — tiap aksi utama ditulis
+lima beat (lihat target → antisipasi 0,15–0,35 detik → aksi dengan
+timing/spacing tidak linear, gravitasi parabola → kontak dan follow-through
+berantai offset 2–5 frame antar bagian tubuh, selektif jangan terasa karet →
+hold hidup 0,3–0,8 detik sesudah payoff, bukan freeze dan bukan di pembuka
+Shorts). QC spacing: tandai posisi subjek pada selang waktu sama, jarak sama
+persis berarti linear berarti kaku. Perbaiki satu bagian setiap kali, uji
+gerak pendek, jangan tambah efek sebelum gerakan dasar terbaca tenaganya.
+Untuk stickman cerita: tiap aksi utama lima beat di atas, spacing tidak linear, follow-through selektif pada tangan/properti, dan hold sesudah payoff; lip-sync dan kamera tidak menutupi gerakan dasar yang kaku.

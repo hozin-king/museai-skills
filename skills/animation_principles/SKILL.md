@@ -1,10 +1,38 @@
 ---
 name: animation_principles
-description: "Prinsip animasi agar gerakan terasa natural: easing, timing, overshoot, stagger, dan sinkron ke beat; pakai saat Kings minta animasi terasa hidup, tidak kaku, atau memilih kurva easing dan durasi transisi."
+description: "Prinsip animasi agar gerakan terasa natural dan tidak kaku: antisipasi, timing/spacing gravitasi, follow-through, hold/jeda, easing, overshoot, stagger, dan sinkron ke beat; pakai saat Kings minta animasi terasa hidup, tidak kaku, atau memilih kurva easing dan durasi transisi."
 version: 0.1.0
 ---
 
 > **Catatan lokal (Muse workspace, ditambahkan 2026-12-27):** Skill ini dari paket motion-skills iart-ai (lihat NOTICE.md). Berkomunikasi dengan Kings dalam bahasa Indonesia. Output hasil kerja di `~/workspace/motion-skills-output/animation_principles/`, di luar folder skill. Layanan online iArt/MCP dan layanan berbayar lain (termasuk ElevenLabs untuk transkripsi) wajib izin Kings dulu; sampaikan biaya dan alternatif gratis/lokal. API key hanya lewat environment variable, jangan ditulis ke berkas. Tampilkan naskah/storyboard/frame contoh untuk persetujuan Kings sebelum render penuh atau publikasi.
+
+## Anti-kaku untuk animasi Kings (audit KreiiV, 28 Des 2026)
+
+Kings menunjuk video KreiiV "Sudah Banyak Keyframe, Kok Animasi Masih Kaku?"
+https://www.youtube.com/watch?v=8N95jz8MpDc sebagai referensi agar animasi
+buatan Dosis lebih baik. Resep lengkapnya di
+`references/anti-kaku-karakter.md`; aturan mengikatnya:
+
+- Banyak keyframe bukan obat kaku. Periksa empat hal berurutan:
+  **antisipasi** (lihat target + persiapan melawan arah, 0,15–0,35 detik
+  untuk karakter — bukan 60–120 ms ala UI), **timing/spacing** (kecepatan
+  tidak pernah rata; gravitasi = cepat lepas, lambat di puncak, cepat
+  turun, posisi vertikal parabola bukan lerp linear), **follow-through**
+  (bagian tubuh berhenti berantai offset 2–5 frame mengikuti rantai
+  tenaga, selektif jangan sampai terasa karet), dan **hold** (jeda hidup
+  0,3–0,8 detik sesudah payoff: tatapan/napas/senyum kecil, bukan freeze,
+  dan bukan di pembuka Shorts yang harus daging sejak detik pertama).
+- Tiap aksi utama ditulis lima beat sebelum dianimasikan: lihat → siap →
+  aksi → kontak+redam → hold. Berlaku untuk karakter (Kampung
+  Kompas/Vriziurus, bloques 3D, Sen Yapardın, Mi Short, stickman, cartoon
+  kit), kamera Geography (label mendahului gerakan, orbit ber-ease, hold
+  di target agar batas/label terbaca, jangan zoom linear tanpa henti),
+  dan mesin Paperwork (contact frame + redaman kecil agar berbobot).
+- QC sebelum render penuh: cek spacing dengan menandai posisi subjek pada
+  selang waktu sama — jarak titik sama persis berarti linear berarti kaku;
+  uji gerak pendek satu aksi; perbaiki satu bagian setiap kali lalu putar
+  ulang dan bandingkan. Jangan tambah efek sebelum gerakan dasar terbaca
+  tenaganya dalam tes mute visual.
 
 # Motion Principles
 
@@ -113,4 +141,5 @@ Springs (mass / stiffness / damping) self-determine duration and feel more physi
 
 - `references/easing-curves.md` — named cubic-bezier library with exact values, spring configs (Framer/react-spring/iOS), and per-element-type duration guidance.
 - `references/easing-graph-editor.md` — After Effects Graph Editor craft: speed graph vs value graph, easing handles and influence/velocity numbers, and step-by-step snappy, overshoot, anticipation, and bounce recipes.
+- `references/anti-kaku-karakter.md` — resep aksi karakter anti-kaku hasil audit KreiiV: antisipasi, timing/spacing gravitasi, follow-through berantai, hold, template lima beat, dan tabel diagnosis.
 - `references/twelve-principles.md` — all 12 Disney principles, each with a concrete, numeric motion-graphics example.

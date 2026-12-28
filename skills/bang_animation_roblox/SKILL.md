@@ -156,3 +156,18 @@ python <skill>/assets/scripts/render.py <project>/three  # after the OK: <projec
 
 Requirements: Chrome, Edge or Chromium; Python 3 with numpy; ffmpeg. Optional: `pip install openai-whisper` (word
 timings), the earshot skill (sound checks). The caption font (Bangers, SIL OFL) is included in `lib/fonts/`.
+
+## Gerak anti-kaku (audit KreiiV, 28 Des 2026)
+
+Kings menunjuk video KreiiV "Sudah Banyak Keyframe, Kok Animasi Masih Kaku?"
+https://www.youtube.com/watch?v=8N95jz8MpDc agar animasi buatan Dosis lebih
+baik. Resep lengkap di `~/workspace/custom-skills/animation_principles/references/anti-kaku-karakter.md`.
+Aturan mengikat: banyak keyframe bukan obat kaku — tiap aksi utama ditulis
+lima beat (lihat target → antisipasi 0,15–0,35 detik → aksi dengan
+timing/spacing tidak linear, gravitasi parabola → kontak dan follow-through
+berantai offset 2–5 frame antar bagian tubuh, selektif jangan terasa karet →
+hold hidup 0,3–0,8 detik sesudah payoff, bukan freeze dan bukan di pembuka
+Shorts). QC spacing: tandai posisi subjek pada selang waktu sama, jarak sama
+persis berarti linear berarti kaku. Perbaiki satu bagian setiap kali, uji
+gerak pendek, jangan tambah efek sebelum gerakan dasar terbaca tenaganya.
+Untuk avatar balok: condong/tekuk sebagai antisipasi sebelum aksi besar, lengan dan properti berhenti menyusul badan, lompat/jatuh spacing parabola, dan jeda ekspresi sesudah payoff sebelum adegan berikutnya.

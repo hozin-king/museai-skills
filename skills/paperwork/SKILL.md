@@ -167,3 +167,18 @@ Timeline (camera: `{ pos:[x,y,z], target:[x,y,z], drift: deg/s orbit, move: tran
 - Callout dot in the wrong place → set `anchor` on the part (local coords) or `at` on the label (part-local).
 - Frames black / renderer crashes → add `--cpu`.
 - Dependencies live in `$S/node_modules` (`npm install` there if missing). Chrome not found → set `CHROME_PATH`.
+
+## Gerak anti-kaku (audit KreiiV, 28 Des 2026)
+
+Kings menunjuk video KreiiV "Sudah Banyak Keyframe, Kok Animasi Masih Kaku?"
+https://www.youtube.com/watch?v=8N95jz8MpDc agar animasi buatan Dosis lebih
+baik. Resep lengkap di `~/workspace/custom-skills/animation_principles/references/anti-kaku-karakter.md`.
+Aturan mengikat: banyak keyframe bukan obat kaku — tiap aksi utama ditulis
+lima beat (lihat target → antisipasi 0,15–0,35 detik → aksi dengan
+timing/spacing tidak linear, gravitasi parabola → kontak dan follow-through
+berantai offset 2–5 frame antar bagian tubuh, selektif jangan terasa karet →
+hold hidup 0,3–0,8 detik sesudah payoff, bukan freeze dan bukan di pembuka
+Shorts). QC spacing: tandai posisi subjek pada selang waktu sama, jarak sama
+persis berarti linear berarti kaku. Perbaiki satu bagian setiap kali, uji
+gerak pendek, jangan tambah efek sebelum gerakan dasar terbaca tenaganya.
+Untuk mesin: bagian bergerak mulai dengan beban/antisipasi kecil sesuai tenaga, kontak diberi contact frame dan redaman/overshoot kecil teredam agar terasa berbobot, bagian terhubung berhenti berantai bukan serentak, dan hold singkat sesudah langkah selesai agar kartu langkah sempat dibaca.

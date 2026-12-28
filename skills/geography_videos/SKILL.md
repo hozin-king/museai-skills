@@ -198,3 +198,18 @@ Bila Kings minta video dibuatkan sekalian (bukan hanya prompt), pakai jalur rend
 - Saat QC montase frame, periksa tidak ada teks atribusi/kredit yang bocor ke layar
   dan tidak ada teks yang menutupi takarir atau subjek peta; bila ada, hapus dari
   renderer dan render ulang sebelum dinyatakan selesai.
+
+## Gerak anti-kaku (audit KreiiV, 28 Des 2026)
+
+Kings menunjuk video KreiiV "Sudah Banyak Keyframe, Kok Animasi Masih Kaku?"
+https://www.youtube.com/watch?v=8N95jz8MpDc agar animasi buatan Dosis lebih
+baik. Resep lengkap di `~/workspace/custom-skills/animation_principles/references/anti-kaku-karakter.md`.
+Aturan mengikat: banyak keyframe bukan obat kaku — tiap aksi utama ditulis
+lima beat (lihat target → antisipasi 0,15–0,35 detik → aksi dengan
+timing/spacing tidak linear, gravitasi parabola → kontak dan follow-through
+berantai offset 2–5 frame antar bagian tubuh, selektif jangan terasa karet →
+hold hidup 0,3–0,8 detik sesudah payoff, bukan freeze dan bukan di pembuka
+Shorts). QC spacing: tandai posisi subjek pada selang waktu sama, jarak sama
+persis berarti linear berarti kaku. Perbaiki satu bagian setiap kali, uji
+gerak pendek, jangan tambah efek sebelum gerakan dasar terbaca tenaganya.
+Untuk kamera peta: label/batas target muncul sesaat sebelum kamera bergerak (antisipasi kamera), orbit/zoom ber-ease tidak linear dan tidak tanpa henti, lalu hold 0,4–0,8 detik di target dengan drift sangat lambat agar batas wilayah dan label sempat dibaca; chip fakta mendarat menyusul sesudah kamera berhenti, bukan serentak.

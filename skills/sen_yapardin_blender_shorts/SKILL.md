@@ -177,3 +177,18 @@ Pelajaran yang wajib dipakai tiap membuat Short gaya ini:
 2. **Trik refleksi genangan terbalik tanpa Blender:** pantulan tanah basah dibuat dengan menggambar ulang adegan terbalik (mirror vertikal) di bawah garis tanah dengan opacity rendah dan blur, bukan path tracing sungguhan. Hasilnya di layar HP nyaris tidak bisa dibedakan dari render Blender.
 3. **Render cepat dulu, Blender belakangan:** adegan yang sama dirender three.js headless di bawah 30 detik untuk iterasi dan cek, sedangkan Blender path tracing butuh sekitar 1 jam untuk 9 detik. Pakai mode cepat sebagai bawaan; mode Blender hanya untuk cahaya akhir bila Kings minta, dan beri tahu estimasi waktunya dulu.
 4. Satu berkas `scene.js` deterministik adalah sumber kebenaran; kedua mode render membaca berkas yang sama agar hasil bisa dibandingkan piksel demi piksel.
+
+## Gerak anti-kaku (audit KreiiV, 28 Des 2026)
+
+Kings menunjuk video KreiiV "Sudah Banyak Keyframe, Kok Animasi Masih Kaku?"
+https://www.youtube.com/watch?v=8N95jz8MpDc agar animasi buatan Dosis lebih
+baik. Resep lengkap di `~/workspace/custom-skills/animation_principles/references/anti-kaku-karakter.md`.
+Aturan mengikat: banyak keyframe bukan obat kaku — tiap aksi utama ditulis
+lima beat (lihat target → antisipasi 0,15–0,35 detik → aksi dengan
+timing/spacing tidak linear, gravitasi parabola → kontak dan follow-through
+berantai offset 2–5 frame antar bagian tubuh, selektif jangan terasa karet →
+hold hidup 0,3–0,8 detik sesudah payoff, bukan freeze dan bukan di pembuka
+Shorts). QC spacing: tandai posisi subjek pada selang waktu sama, jarak sama
+persis berarti linear berarti kaku. Perbaiki satu bagian setiap kali, uji
+gerak pendek, jangan tambah efek sebelum gerakan dasar terbaca tenaganya.
+Untuk karakter 2.5D: antisipasi dan follow-through digambar di rig/pose (telinga, ekor, pakaian, benda pegangan tertinggal 2–5 frame), spacing lompat/jatuh mengikuti parabola, dan hold sesudah payoff tetap hidup dengan kedip/napas.

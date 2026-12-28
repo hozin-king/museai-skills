@@ -27,3 +27,18 @@ Built on github.com/mromidev/claude-animated-shorts (MIT): toon.ts, look values 
 4. Tulis ulang `web/story.js` (rencana shot) dan `audio.py` (tabel cue musik/SFX) untuk cerita baru, mencontoh `example/soldier/`.
 5. Render frame contoh dulu dan tunjukkan ke Kings; setelah disetujui, render penuh: `node render.mjs frames 1-<total>`
 6. Selesaikan dan QA: `bash tools/finish.sh "Judul Short"` menghasilkan MP4 di `out/` dengan loudnorm -14 LUFS dan pemeriksaan black/freeze frame.
+
+## Gerak anti-kaku (audit KreiiV, 28 Des 2026)
+
+Kings menunjuk video KreiiV "Sudah Banyak Keyframe, Kok Animasi Masih Kaku?"
+https://www.youtube.com/watch?v=8N95jz8MpDc agar animasi buatan Dosis lebih
+baik. Resep lengkap di `~/workspace/custom-skills/animation_principles/references/anti-kaku-karakter.md`.
+Aturan mengikat: banyak keyframe bukan obat kaku — tiap aksi utama ditulis
+lima beat (lihat target → antisipasi 0,15–0,35 detik → aksi dengan
+timing/spacing tidak linear, gravitasi parabola → kontak dan follow-through
+berantai offset 2–5 frame antar bagian tubuh, selektif jangan terasa karet →
+hold hidup 0,3–0,8 detik sesudah payoff, bukan freeze dan bukan di pembuka
+Shorts). QC spacing: tandai posisi subjek pada selang waktu sama, jarak sama
+persis berarti linear berarti kaku. Perbaiki satu bagian setiap kali, uji
+gerak pendek, jangan tambah efek sebelum gerakan dasar terbaca tenaganya.
+Untuk karakter bean-head: kepala/mata mendahului badan, tangan dan properti menyusul saat berhenti, spacing aksi kena gravitasi berbentuk parabola, dan hold ekspresi 0,3–0,5 detik sesudah punchline/payoff.

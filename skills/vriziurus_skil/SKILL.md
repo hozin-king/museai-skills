@@ -152,3 +152,18 @@ CATATAN: hal yang tidak bisa ditiru atau diperagakan, bila ada
 
 ## Revisi
 Kerjakan bagian yang diminta saja: ubah scene terkait di `film.json`, `uji --scene N`, lalu render ulang. Bila perubahan berdampak ke tahap lain, misalnya dialog berubah setelah voice over masuk, sebutkan dampaknya dulu.
+
+## Gerak anti-kaku (audit KreiiV, 28 Des 2026)
+
+Kings menunjuk video KreiiV "Sudah Banyak Keyframe, Kok Animasi Masih Kaku?"
+https://www.youtube.com/watch?v=8N95jz8MpDc agar animasi buatan Dosis lebih
+baik. Resep lengkap di `~/workspace/custom-skills/animation_principles/references/anti-kaku-karakter.md`.
+Aturan mengikat: banyak keyframe bukan obat kaku — tiap aksi utama ditulis
+lima beat (lihat target → antisipasi 0,15–0,35 detik → aksi dengan
+timing/spacing tidak linear, gravitasi parabola → kontak dan follow-through
+berantai offset 2–5 frame antar bagian tubuh, selektif jangan terasa karet →
+hold hidup 0,3–0,8 detik sesudah payoff, bukan freeze dan bukan di pembuka
+Shorts). QC spacing: tandai posisi subjek pada selang waktu sama, jarak sama
+persis berarti linear berarti kaku. Perbaiki satu bagian setiap kali, uji
+gerak pendek, jangan tambah efek sebelum gerakan dasar terbaca tenaganya.
+Untuk pemeran Kampung Kompas: mata/kepala menoleh duluan sebelum badan, lutut menekuk sebelum melompat/berlari, tangan dan benda pegangan berhenti menyusul sesudah kaki kontak, dan sesudah payoff beri jeda tatapan/napas sebelum dialog/aksi berikutnya.

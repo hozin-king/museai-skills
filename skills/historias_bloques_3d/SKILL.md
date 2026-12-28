@@ -422,3 +422,18 @@ Estos errores ocurrieron de verdad en la primera producción y la persona los co
 - Respeta la duración pedida: 30 a 40 segundos si piden corto, sin pasar nunca del máximo; 55 a 65 por defecto.
 - Mantén la regla simple, las tres pruebas claras, el giro inesperado y el callback final.
 - Cierra siempre con título, descripción y hashtags.
+
+## Gerak anti-kaku (audit KreiiV, 28 Des 2026)
+
+Kings menunjuk video KreiiV "Sudah Banyak Keyframe, Kok Animasi Masih Kaku?"
+https://www.youtube.com/watch?v=8N95jz8MpDc agar animasi buatan Dosis lebih
+baik. Resep lengkap di `~/workspace/custom-skills/animation_principles/references/anti-kaku-karakter.md`.
+Aturan mengikat: banyak keyframe bukan obat kaku — tiap aksi utama ditulis
+lima beat (lihat target → antisipasi 0,15–0,35 detik → aksi dengan
+timing/spacing tidak linear, gravitasi parabola → kontak dan follow-through
+berantai offset 2–5 frame antar bagian tubuh, selektif jangan terasa karet →
+hold hidup 0,3–0,8 detik sesudah payoff, bukan freeze dan bukan di pembuka
+Shorts). QC spacing: tandai posisi subjek pada selang waktu sama, jarak sama
+persis berarti linear berarti kaku. Perbaiki satu bagian setiap kali, uji
+gerak pendek, jangan tambah efek sebelum gerakan dasar terbaca tenaganya.
+Untuk karakter balok: antisipasi tetap wajib meski tubuhnya kotak (condong/menunduk sebelum aksi), mendarat diredam lutut/badan berantai bukan berhenti serentak, dan uji gerak 5 detik yang disetujui Kings harus sudah lulus cek spacing ini.
