@@ -35,8 +35,18 @@ Alat mengambil sinyal publik yang sah (Google Trends RSS Indonesia, saran pencar
 ### 3. Verifikasi fakta
 Sebelum naskah ditulis, verifikasi fakta dan setiap angka hook dari sumber nyata. Jangan mengarang angka. Simpan sumbernya di folder produksi sebagai jejak riset.
 
-### 4. Naskah hook
-Struktur wajib, penonton dijadikan tokoh sejak kalimat pertama (pelajaran Isaac):
+### 4. Naskah hook — trik struktur viral Isaac, diterapkan langsung oleh Dosis
+
+Perintah Kings 28 Des 2026: trik Isaac menit ±8.34 diterapkan **langsung oleh Dosis, bukan lewat ChatGPT** — ambil struktur naskah video yang sudah viral, tulis topik baru dengan struktur yang sama, isi tetap riset sendiri agar tidak kena konten templat/inauthentic. Prosedurnya:
+
+1. **Pilih pembanding terbukti** di niche berdekatan dari riset tren/feed; catat tautan dan alasan memilihnya di folder produksi.
+2. **Bedah struktur, bukan kalimat**: petakan transkripnya ke lima fungsi — hook (janji/angka detik 0–2), taruhan (penonton tokoh, alasan peduli), eskalasi (fakta/langkah bertahap, pertanyaan baru), payoff (janji hook dibayar di akhir), loop (akhir menyambung ke awal). Tulis peta ini kata sendiri, satu baris per bagian plus durasinya.
+3. **Buang isi, simpan rangka**: tidak ada kalimat, frasa khas, urutan fakta, atau lelucon pembanding yang ikut; yang berpindah hanya fungsi dan ritme tiap bagian.
+4. **Isi riset sendiri**: topik tahap 2, angka hook terverifikasi tahap 3, sudut unik beda nyata dari pembanding dan video yang sudah tayang.
+5. **Tulis dari peta struktur** mengikuti struktur wajib di bawah, gaya suara patokan Kings, Gadis ekspresif.
+6. **Uji anti-templat sebelum render**: bila kalimat naskah masih bisa ditukar kata topiknya dengan pembanding, tulis ulang; tiga video berturut-turut tidak memakai peta yang sama persis; visual wajib khas Kings karena struktur bisa ditiru, visual pengunci mata tidak.
+
+Struktur wajib hasil peta itu, penonton dijadikan tokoh sejak kalimat pertama:
 
 1. **Detik 0–2, hook**: taruhan pribadi penonton, langsung daging. Frame pertama menarik dan lulus tes mute.
 2. **Detik 2–8, taruhan**: kenapa ini aneh/berbahaya buat penonton, pertanyaan terbuka.
