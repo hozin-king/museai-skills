@@ -1715,3 +1715,85 @@ Kesimpulan: audit ini menguatkan arah yang sudah dipilih Kings —
 faceless AI tipe 3, bukan pabrik prompt dan bukan slideshow TTS.
 Ambil lima syarat filternya (uji tukar judul/thumbnail jadi tambahan
 cek anti-templat), tolak memanjangkan durasi demi angka.
+
+## Audit YOUTUBER DESA "Upload Video Shorts 8 dan 5 Video Setiap Hari" (29 Des 2026)
+
+Sumber: https://www.youtube.com/watch?v=zNTwYnVtyRg, ditranskrip tool
+sendiri (1.132 kata, 12 paragraf). Kings minta audit untuk Hozin Wate.
+
+Isi videonya: eksperimen dua channel Shorts remix milik istrinya.
+Awalnya 12 video/hari per channel: sempat ramai melejit, lalu sepi
+berulang; video bahkan tidak muncul di HP keluarga yang sudah subscribe
+dan menyalakan lonceng. Jumlahnya lalu diturunkan jadi satu channel
+5/hari dan satu channel 8/hari. Hasil yang ia laporkan:
+
+- Channel 8/hari: dari 8 video sehari hanya 1–2 yang disebarluaskan
+  sampai ribuan–puluhan ribu views (satu 53–58 ribu), sisanya ratusan.
+  Yang melejit sering video lama yang sedang dicari, bukan video terbaru.
+- Channel 5/hari: begitu turun dari 12 ke 5, ada video melejit
+  1,2–1,6 juta views; tetapi hari-hari sesudahnya kebanyakan kelompok
+  5 video itu tidak ada yang tembus ribuan. Jadi lonjakannya sesekali,
+  bukan tiap hari.
+- Kesimpulan dia: penonton ratusan yang setia itulah fondasi audiens;
+  pertahankan konsistensi dan kualitas dulu, upload 10–12/hari baru
+  masuk akal sesudah subscriber 1–2 juta dan penonton setia terbentuk.
+- Dugaan dia berikutnya: jumlah upload harian jangan selalu sama
+  (rencana eksperimen 4–6/hari bergantian) supaya tidak dikira bot/spam,
+  meniru channel remix besar yang upload di atas 10/hari dengan jumlah
+  berubah-ubah. Ia sendiri berulang kali bilang belum tahu apakah itu
+  berpengaruh.
+
+Catatan jujur: ini pengalaman dua channel remix bersubscriber ratusan
+ribu, tanpa data tetap menonton/retensi, dan lonjakan sesudah menurunkan
+jumlah bisa kebetulan — video lama yang ditemukan algoritma, bukan bukti
+sebab-akibat. Angka melejitnya pun disebut tidak konsisten
+(2 juta/1 juta, lalu 1,6 juta/1,2 juta). Yang bisa diambil polanya,
+bukan angkanya.
+
+Yang benar dan sudah kita jalankan:
+- **Tidak semua upload disebarluaskan.** Algoritma memilih per video;
+  subscribe + lonceng bukan jaminan muncul. Karena itu tiap video kita
+  wajib lulus gerbang ganda (storytelling + berhenti scroll, minimum
+  85/100) dan dinilai dari tetap menonton minimal 60%, bukan dari
+  jumlah upload. Danau Nyos 56,4% adalah patokan yang harus dilewati.
+- **Video lama bisa melejit belakangan.** Sejalan audit Make Money Matt
+  dan Arnas St: jangan hapus/privatkan video flop yang sudah publik
+  (jam tontonnya hilang dari hitungan monetisasi), jangan panik
+  mengubah kemasan di 48 jam pertama; keputusan perubahan sesudah data
+  cukup, satu variabel sekali jalan.
+- **Fondasi penonton setia kecil dulu.** Di 701 subscriber, yang
+  dibangun satu janji Geography/tempat aneh yang konsisten kualitasnya,
+  bukan volume. Jadwal 2 Shorts/hari + video panjang uji corong yang
+  sedang jalan sudah di sisi konsisten, bukan banjir.
+- **Konsistensi sebagai kebiasaan dan variabel uji**, bukan jam/jumlah
+  sakti: jam publik 18.50 yang dipilih Kings diuji dari angka
+  tetap menonton/CTR, bukan dipercaya membabi buta.
+
+Yang ditolak untuk Hozin Wate:
+- **Banjir 5–12 Shorts/hari.** Di channel sekecil kita itu menggerus
+  kualitas channel utama (aturan Kings), memaksa pola templat
+  (zoom satelit + suara sama + rangka berulang) dan menaikkan risiko
+  inauthentic content tipe pabrik prompt (audit Setiap Hari Belajar),
+  padahal dari pengalamannya sendiri hanya 1–2 dari 8 yang disebar.
+  Volume bukan pengganti hook dan storytelling.
+- **Konten remix** sebagai mesin volume: bukan janji kita dan risiko
+  reused content; isi kita riset dan tulisan sendiri, citra berlisensi
+  jelas.
+- **Mengacak jumlah upload supaya tidak dikira bot**: tidak ada bukti
+  di videonya, ia sendiri bilang belum tahu. Kita tidak menjalankan
+  takhayul algoritma; yang diubah hanya berdasarkan data Analytics.
+- **Menunggu subscriber jutaan baru serius kualitas**: urutannya
+  dibalik — kualitas dan tetap menonton dululah yang membawa subscriber.
+
+Aturan naik volume bila nanti format terbukti: tambah hanya bertahap
+(mis. 2 ke 3 Shorts/hari sebagai satu variabel uji) sesudah beberapa
+video berurutan tetap menonton minimal 60% dan gerbang mutu tetap
+lulus tanpa menurunkan standar; ukur median per video, tetap menonton,
+dan subscriber per 1.000 penayangan — bukan total views harian yang
+naik hanya karena jumlah video bertambah. Kalau median turun, kembali
+ke jumlah sebelumnya.
+
+Kesimpulan: ambil disiplin konsistensi, kesabaran video lama, dan
+fondasi penonton setianya; tolak banjir upload, remix, dan acak jumlah
+demi menghindari bot. Untuk Hozin Wate, 2 video daging semua mengalahkan
+8 video templat.
