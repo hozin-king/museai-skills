@@ -1,5 +1,5 @@
 name: "vriziurus_skil"
 title: "Vriziurus Animasi 3D Kampung"
-description: "Buat video animasi 3D vertikal gaya kampung RT 03 pemeran tetap Raka, Dimas, Kak Sari, Abah, Mamah, Bu Euis (skill Vrizi Official mirip KacaUrus, diterapkan untuk Dosis bukan Claude): 15 ide cerita, naskah per karakter siap voice over, render MP4 1080x1920 mesin 3D bawaan Python/C tanpa GPU dan tanpa generator berbayar; pakai saat Kings minta animasi 3D KacaUrus, Vriziurus, cerita Raka dan kawan-kawan, atau menyebut vriziurus-skil."
+description: "Buat video animasi 3D vertikal gaya kampung dengan pemeran orisinal terkunci Hozin Wate di Kampung Kompas: Bara, Nara, Fajar, Pak Harun, Bu Ratna, Bu Laras, Pak Wirya, Mang Karta, Nek Sumi, Tania (mesin skill Vrizi Official, diterapkan untuk Dosis bukan Claude; karakter bawaan skill tidak dipakai agar bebas hak cipta, lihat references/pemeran-hozin-wate.md): 15 ide cerita, naskah per karakter siap voice over, render MP4 1080x1920 mesin 3D bawaan Python/C tanpa GPU dan tanpa generator berbayar; pakai saat Kings minta animasi 3D KacaUrus, Vriziurus, cerita Bara dan kawan-kawan, atau menyebut vriziurus-skil."
 category: "Work and knowledge"
 include_in_prompt: true
