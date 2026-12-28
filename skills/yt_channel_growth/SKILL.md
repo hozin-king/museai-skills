@@ -391,3 +391,32 @@ python3 ~/workspace/tools/transkrip/transkrip.py --dari-file subtitle.vtt   # be
 ```
 
 Keluaran di `~/workspace/tools/transkrip/hasil/`: `<judul>-bersih.txt` (paragraf rapi di batas kalimat, duplikat subtitle otomatis dibuang) dan `<judul>-struktur.md` (peta beat hook/taruhan/eskalasi/payoff/loop perkiraan dari posisi teks + cara memakai yang aman). Uji nyata 28 Des 2026 pada video Isaac `QXfugR3ZIAs`: 2.510 kata, 26 paragraf, nol penanda menit, nol spasi ganda. Pakai tool ini untuk langkah 1–2 prosedur trik struktur di atas; transkripnya bahan bedah kerangka, bukan naskah untuk dipakai ulang.
+
+### Audit cerita POV viral Kisah Investor (28 Des 2026, atas kiriman Kings)
+
+Video: Kisah Investor, "POV: 14 Tahun Kerja, Kamu Dipecat Anak Bos… Dia Nggak Tahu Tanah Pabriknya Punya Kamu" (`lIvVnbfpjJI`, sekitar 1,27 juta penayangan saat dikirim Kings). Dibedah dengan tool transkrip: 3.820 kata, 41 paragraf, bahasa Indonesia. Ini video cerita panjang, bukan Shorts; yang diambil kerangka retensinya, bukan plot, tokoh, atau kalimatnya.
+
+**Kenapa meledak:**
+
+1. **Judul = POV + angka + ketidakadilan + twist.** "14 tahun kerja" memberi bobot pengorbanan, "dipecat anak bos" memicu emosi tidak adil yang sangat relatable bagi pekerja, dan ekor judul menjanjikan pembalikan status. Penonton sudah tahu ada payoff, tapi belum tahu caranya — celah penasaran itu yang diklik.
+2. **Dibuka dari adegan payoff, bukan dari awal kronologi.** Adegan pertama justru momen pembalikan: pihak yang memecat datang memohon, ada tenggat 7 hari, identitas pemilik terungkap di detik-detik awal. Lalu cerita mundur 20 tahun dengan satu pertanyaan menggantung: bagaimana bisa pemilik tanah jadi karyawan lalu dipecat di tanahnya sendiri. Penonton diberi bukti payoff itu nyata, lalu ditahan untuk tahu jalannya.
+3. **POV orang kedua sepanjang cerita.** Penonton adalah tokohnya ("kamu"), persis pelajaran Isaac: penonton dijadikan tokoh sejak kalimat pertama, dengan taruhan pribadi. Emosi ketidakadilan dan kepuasan pembalikannya terasa milik penonton sendiri.
+4. **Angka spesifik di semua titik penting.** Harga sewa, utang, gaji tokoh vs gaji penggantinya, tawaran pesangon vs hak sebenarnya, harga jual tanah, tenggat tanggal kalender. Angka membuat taruhan terukur dan cerita terasa nyata; tiap angka baru menaikkan taruhan. Ini versi cerita dari hook berangka Kings.
+5. **Benda ditanam, diingatkan, lalu dibayar lunas.** Kursi kecil, map kontrak, bubuk kumbang, pasal tenggat perpanjangan, deposito berlabel tahun, kata tunggal ayah yang kena stroke, sarung tangan bekas — semuanya muncul awal, beberapa sengaja ditandai "ingat ini", lalu semuanya kembali di paruh akhir sebagai penyebab atau simbol. Tiap benda yang belum dibayar adalah loop terbuka yang menahan penonton.
+6. **Eskalasi ketidakadilan bertangga, tanpa jeda kosong.** Ayah baik kena stroke, anak sombong datang, dana sewa dicairkan untuk kantor kaca, konsultan teman sendiri masuk, pemecatan dengan surat pengunduran diri, gaji karyawan telat, kontainer ditolak pembeli, bank menolak kredit. Tiap babak memperburuk keadaan dan membuka pertanyaan baru; kalimat pendek, banyak dialog, lompatan waktu selalu bertanggal.
+7. **Payoff memuaskan tapi berkelas.** Tokoh tidak membalas dendam membabi buta: ia menuntut haknya penuh lewat kertas, lalu memilih menyelamatkan 60 pekerja dengan syarat yang mendidik pihak lawan. Kepuasan penonton dapat, tokoh tetap terhormat — aman dibagikan ke keluarga dan tidak terasa murahan.
+8. **Daging edukasi menyatu di cerita.** Perhitungan pesangon masa kerja, mediasi dinas tenaga kerja, tunjangan kehilangan pekerjaan, pajak sewa, pentingnya membaca kontrak — penonton merasa lebih pintar setelah menonton, bukan cuma terhibur. Pelajaran dirangkum eksplisit di akhir.
+9. **Pancingan komentar dua kali.** Di tengah ada ajakan menulis kata kunci bila pernah hampir tanda tangan tanpa membaca; di akhir ada dilema biner: jual tanah miliaran atau sewakan lagi ke orang yang memecatmu. Pilihan dua kubu seperti ini memancing komentar beralasan, bukan sekadar emoji.
+
+**Yang tidak boleh ditiru:**
+
+- Plot, tokoh, nama, dan kalimatnya. Kerangkanya saja yang dipakai (prosedur trik struktur Isaac di atas), isi selalu karangan/riset sendiri.
+- Menyajikan cerita karangan seolah kisah nyata. Bila membuat tipe cerita POV, beri label cerita/fiksi yang jujur di deskripsi; judul hook tetap boleh kuat asal tidak mengklaim fakta palsu.
+- Mengulang formula pembalasan POV yang sama persis tiap video. Itu pola templat yang dihukum konten tidak autentik; tipe boleh diulang, isi dan sudut wajib beda nyata.
+
+**Penerapan ke Hozin Wate:**
+
+- **Geography:** buka dari adegan payoff POV orang kedua plus angka hook ("kamu terdampar di titik ini…"), beri satu pertanyaan bagaimana, eskalasi tiga fakta makin aneh dengan angka terverifikasi, tanam satu detail awal yang dibayar di akhir, tutup dengan dilema biner untuk komentar dan kalimat yang loop ke awal.
+- **Tipe cerita (bloques 3D, Sen Yapardın, horor):** pakai tangga ketidakadilan/twist identitas, tanam 2–3 benda sejak awal dan bayar semuanya, payoff berkelas, satu pelajaran daging di akhir.
+- **Versi Shorts dari kerangka ini:** 0–2 detik pratinjau payoff + angka, 2–5 detik pertanyaan bagaimana, eskalasi tiga beat, twist, pertanyaan biner penutup. Uji satu video, bandingkan tetap menontonnya dengan patokan Kings minimal 60%; Geography tetap format utama, ini bahan penguat struktur, bukan ganti niche.
+- **Judul/thumbnail:** pola POV + angka + kontras status boleh dipakai bila isinya memang begitu; hook jujur sesuai isi, sesuai aturan Kings.
