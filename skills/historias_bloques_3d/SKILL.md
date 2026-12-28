@@ -9,6 +9,7 @@ Aturan Kings yang mengikat di atas isi paket:
 - Uji gerak 5 detik wajib disetujui Kings sebelum video penuh, persis seperti aturan paket. Dilarang menyerahkan 2.5D karton/parallax sebagai 3D asli; bila 3D asli tidak bisa di sesi ini, katakan jujur di depan dan tawarkan paket produksi.
 - Upload pertama private kecuali Kings memerintahkan publik/jadwal; penanda AI diurus Kings sendiri, jangan disentuh.
 - Layanan berbayar wajib izin Kings.
+- **Render hanya yang masuk kamera** (keputusan Kings, 28 Des 2026): di Blender, objek mesh di luar frustum kamera disembunyikan dari render per frame (frustum culling dengan margin aman untuk bayangan tepi layar; lampu/kamera tidak pernah disembunyikan), simplify subdivisi/partikel render dimatikan, persistent data aktif, resolusi efisien 720×1280, render border/crop bila hanya sebagian frame yang perlu dirender ulang. Implementasi siap pakai di `~/workspace/aset-bersama/bloques-3d/scene.py` (`CAMERA_CULLING=0 SIMPLIFY=0` untuk mematikan, `RENDER_BORDER="minx,miny,maxx,maxy"` untuk border). Teruji 28 Des 2026: hasil piksel identik, 24 frame 9,062 → 8,647 detik pada adegan contoh ringkas; adegan besar hematnya lebih besar. Jangan menurunkan margin culling tanpa memeriksa beda piksel, karena bayangan dari objek luar kamera bisa hilang.
 
 ---
 
