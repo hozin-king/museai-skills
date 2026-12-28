@@ -647,3 +647,49 @@ tabel di skill itu (gagal frame/hook vs gagal tengah vs gagal topik vs berhenti 
 janji seri lemah), dicatat di log eksperimen paket hook tiap video. Patokan awal channel: Danau
 Nyos tetap menonton 56,4%, Danau Ranau 48,3% sampel awal kecil — pekerjaan berikutnya frame
 pertama dan hook, bukan membuang format Geography.
+
+### Audit radeo / Owen Radde "Cara MEMAKSA YouTube Mempromosikan Video Anda" (28 Des 2026)
+
+Video: radeo (Owen Radde), "How to FORCE YouTube to Push Your Videos (Change These Settings NOW)" (`jUoywEFYz74`). Dibedah tool transkrip `--bahasa en-orig`: 2.663 kata, 26 paragraf; teks bersih dan bedah struktur di `~/workspace/tools/transkrip/hasil/how-to-force-youtube-to-push-your-videos-change-these-settin-bersih.txt` dan `-struktur.md`. **Baca dengan saringan jualan:** klaim hampir $200 ribu dari YouTube tidak bisa diaudit penonton, dan ujung video memancing komunitas Discord gratis plus komunitas Skool berbayar berisi review channel dan "blueprint" dia. Judul "memaksa" lebih berani dari isinya: isinya daftar pengaturan dasar channel baru plus nasihat umum.
+
+**Klaim trust score-nya, diringkas jujur:**
+
+1. Penyebab nomor satu nol penayangan menurut dia: YouTube/Google belum yakin kamu orang asli, bukan bot, jadi videomu tidak didorong ke orang asli. Istilah populernya "trust score", dianalogikan skor kredit: channel baru tanpa riwayat tidak langsung dipercaya memegang penonton.
+2. Dia sendiri mengakui di awal: **trust score bukan istilah resmi YouTube**, YouTube/Google tidak pernah mengumumkan skor semacam itu, dan tidak ada orang di luar YouTube yang tahu persis cara kerjanya. Pengakuan ini yang membuat videonya lebih jujur dari kebanyakan video sejenis.
+3. Dua jalannya: pakai **channel lama milik sendiri** yang sudah bertahun-tahun (contoh channel radeo dibuat Juli 2017, baru diisi konten tahun ini, langsung dapat rekomendasi kecil lalu naik dalam 1–2 minggu), atau channel yang benar-benar baru tapi pengaturannya dibereskan sebelum upload pertama (contoh channel dokumenter aviasinya dibuat 8 Apr 2026, video ketiga ±2 minggu kemudian 74 ribu penayangan dan melewati 4.000 jam dari satu video 11 menit).
+4. Pengaturan yang dia suruh bereskan di Studio → Setelan → Channel, tiga tab: **Info dasar** (negara tempat tinggal diisi, kata kunci channel spesifik sesuai niche supaya YouTube tahu kontenmu untuk siapa sebelum ada video), **Setelan lanjutan** (channel ditetapkan **bukan untuk anak-anak** kecuali memang konten anak; **izinkan sulih suara otomatis** agar penonton negara lain bisa menonton), dan **Kelayakan fitur** — yang dia sebut paling penting: tiga tingkat (standar, menengah, lanjutan) harus hijau semua; menengah dibuka verifikasi nomor HP, lanjutan dibuka verifikasi identitas (foto KTP/paspor), verifikasi video, atau riwayat channel lebih dari dua bulan.
+5. Sesudah itu **"pemanasan" channel**: pakai akun seperti penonton normal (menonton, suka, komentar, subscribe), jangan spam upload (maksimal sekali sehari menurut dia), perbaiki satu hal tiap video, dan riset apa yang penonton niche-mu benar-benar mau, bukan membuat video untuk diri sendiri.
+
+**Mana yang masuk akal / sejalan sumber resmi:**
+
+- **Verifikasi itu nyata dan memang membuka fitur.** Kelayakan fitur tiga tingkat adalah sistem resmi YouTube: verifikasi HP membuka fitur menengah (video >15 menit, thumbnail kustom, live), verifikasi identitas/video/riwayat membuka fitur lanjutan (termasuk bisa mengajukan monetisasi, komentar tersemat, tautan eksternal di deskripsi). Channel yang belum terverifikasi memang terbatas secara fungsi, dan sistem anti-spam/penyalahgunaan YouTube memang menilai riwayat dan sinyal akun. Bagian ini bukan teori.
+- **Channel lama milik sendiri yang di-rebrand itu sah** dan masuk akal sebagai sinyal riwayat, selama akunnya memang milikmu dan tidak dipakai menghindari teguran/penolakan. Beda total dengan **membeli** channel tua/pre-monetisasi, yang melanggar ketentuan dan sudah ditandai berbahaya di audit Marcus.
+- **Kata kunci channel dan negara tempat tinggal** memang kolom resmi yang layak diisi benar; membantu klasifikasi awal saat channel belum punya riwayat tontonan. Pengaruhnya kecil dibanding sinyal isi video sendiri (judul, thumbnail, retensi, kepuasan penonton), jadi jangan dijejali kata kunci.
+- **Bukan untuk anak-anak** adalah penetapan resmi yang berdampak besar: konten untuk anak-anak kehilangan iklan personal, komentar, notifikasi, dan fitur lain sehingga RPM turun. Tapi penetapannya wajib jujur sesuai penonton sasaran sebenarnya (kewajiban hukum), bukan dipilih demi RPM; klaim dia "tidak akan direkomendasikan ke penonton di atas 18 tahun" adalah penyederhanaan berlebihan.
+- **Sulih suara otomatis** memang fitur resmi yang memperluas jangkauan bahasa tanpa kerja tambahan.
+- **Nasihat prosesnya sehat** dan sejalan audit Make Money Matt: jangan spam, perbaiki satu hal tiap video, riset penonton niche, konsisten belasan video sebelum menilai.
+
+**Mana teori / jangan ditelan mentah:**
+
+- **"Trust score" sebagai skor tunggal penyebab nol penayangan adalah teori**, diakui pembuatnya sendiri. Yang resmi ada adalah kelayakan fitur, sistem spam/penyalahgunaan, teguran, dan peninjauan monetisasi; tidak ada bukti satu skor kepercayaan menentukan rekomendasi. Nol/kecil penayangan jauh lebih sering soal uji sampel kecil yang gagal (hook, tetap menonton, topik), penonton tidak cocok, atau format campur — persis diagnosis channel Kings sendiri — bukan semata-mata belum dipercaya.
+- **Verifikasi tidak "memaksa" promosi.** Ia membuka fitur dan mengurangi gesekan anti-bot; tidak ada jaminan kesan/penayangan naik. Jaminan dia ("pasti dapat kesan dan penayangan") berlebihan.
+- **Contoh channel barunya anekdot pilihan:** kreator berpengalaman dengan niche dokumenter aviasi persaingan rendah, video panjang 11 menit, dan keahlian riset/judul dari channel sebelumnya; video ketiga 74 ribu adalah hasil yang dia pilih untuk ditampilkan, bukan rata-rata channel baru yang pengaturannya rapi. Channel gagal dengan pengaturan sama tidak ditampilkan.
+- **"Pemanasan"** dengan suka/komentar/subscribe demi terlihat manusia tidak terbukti menaikkan rekomendasi, dan bila dilakukan sebagai engagement buatan justru mendekati praktik menyesatkan. Memakai akun secara wajar sebagai penonton itu normal; mengarang aktivitas demi skor itu tidak.
+- **Maksimal sekali sehari** adalah aturan praktis dia, bukan aturan YouTube; yang resmi dihukum adalah spam/produksi massal berulang, bukan angka upload tertentu.
+
+**Yang sudah kita terapkan di Hozin Wate:**
+
+- Kata kunci channel sudah diganti 28 Des 2026 menjadi geografi di depan plus gaming tipis di belakang, dan setelan upload default (deskripsi templat + Saweria, tag, kategori Pendidikan, visibilitas tidak publik) sudah dipasang — persis tab Info dasar yang dia maksud, bahkan lebih jauh.
+- Channel Hozin Wate bukan channel baru nol riwayat: ±700 subscriber, live berjalan, komentar tersemat dan postingan Komunitas bisa dipasang, video terjadwal publik — tanda-tanda fitur menengah/lanjutan praktis sudah terbuka. Masalah kita bukan nol penayangan karena belum dipercaya, melainkan penjara penayangan dan tetap menonton di bawah 60%; obatnya kualitas hook/retensi (skill `shorts_berhenti_scroll`), bukan pengaturan kepercayaan.
+- Sulih suara: keputusan Kings sudah jelas — versi bahasa lain tidak dibuat, sulih suara Inggris otomatis YouTube dibiarkan jalan sendiri. Itu sejalan saran dia untuk mengizinkannya, tanpa pekerjaan tambahan.
+- Prosesnya sudah jalan: riset tren dan audit menyeluruh pra-produksi, satu variabel diperbaiki tiap putaran, tipe yang menang diulangi topik baru, bukan spam upload dan bukan kloning.
+- Tidak membeli channel tua, tidak proxy, tidak engagement buatan — pagar yang sama dari audit-audit sebelumnya.
+
+**Yang perlu dicek di Studio pada audit pra-produksi berikutnya (baca saja, jangan diubah tanpa perintah Kings):**
+
+1. **Kelayakan fitur:** pastikan tiga tingkat hijau semua (standar, menengah, lanjutan). Bila fitur lanjutan belum hijau, itu yang dibereskan lebih dulu karena menyangkut pengajuan monetisasi nanti; verifikasi identitas hanya dilakukan Kings sendiri, Dosis tidak mengunggah dokumen apa pun.
+2. **Info dasar:** negara tempat tinggal terisi Indonesia, kata kunci channel masih yang dipasang 28 Des 2026 dan tidak berubah.
+3. **Setelan lanjutan:** penetapan penonton channel "bukan untuk anak-anak" dan setelan upload default per video konsisten; sulih suara otomatis dalam keadaan diizinkan sesuai keputusan Kings.
+4. **Kesehatan channel** sekalian: teguran, klaim, dan status live — dibaca saja, live tidak pernah dihentikan, penanda AI tidak disentuh (diurus Kings).
+
+**Kesimpulan:** ambil daftar periksa pengaturannya (verifikasi tiga tingkat, negara, kata kunci, penetapan penonton, sulih suara) sebagai cek sekali jalan di audit berikutnya, dan nasihat prosesnya yang memang sudah kita jalankan. Buang kepastian "trust score memaksa promosi" dan jualan komunitasnya. Untuk Hozin Wate video ini tidak mengubah jalan: pengaturan dibereskan sekali, sesudah itu yang menentukan tetap hook berhenti scroll dan tetap menonton ≥60%.
