@@ -1195,3 +1195,79 @@ Catatan kejujuran audit: tutorial pengaturannya berguna dan datanya nyata
 (antrean komentar ditahan), tapi lompatan sebab-akibatnya — komentar spam
 orang lain menghentikan rekomendasi tanpa pemberitahuan — tidak dibuktikan di
 videonya dan tidak didukung kebijakan resmi. Ambil filternya, buang mitosnya.
+
+## Audit Andree Tani "Bagiku HARAM HUKUMNYA Membuat Konten Youtube Yang Seperti Ini !!" (28 Des 2026)
+
+Sumber: https://www.youtube.com/watch?v=kWWC9kTzmLQ — ditranskrip tool sendiri
+bahasa Indonesia, 2.100 kata, 20 paragraf. Tiga tipe konten yang ia haramkan
+untuk dirinya: (1) konten gado-gado (channel campur semua topik), (2) faceless
+AI, (3) reupload konten kreator lain. Judul "HARAM" adalah gaya hook pribadinya,
+bukan istilah kebijakan YouTube. Dinilai satu-satu terhadap praktik Hozin Wate:
+
+**1. Gado-gado — arahnya benar, ini risiko nyata kita, tapi obatnya bukan hapus semua.**
+
+- Benar: niche terlalu luas (pertanian/kesehatan/olahraga umum) sulit dibaca
+  penonton dan rekomendasi; turunkan ke sub-niche spesifik. Sarannya yang kokoh:
+  kalau sudah terlanjur campur, lihat video paling populer, format yang terbukti
+  itu yang diteruskan, jangan lompat topik tiap upload.
+- Hozin Wate memang punya riwayat campur: live bakso/gaming, Shorts kotak oranye,
+  lalu Geography. Mitigasi yang sudah jalan: satu janji channel "Tempat Paling
+  Aneh di Bumi", Geography format utama, kata kunci geografi di depan dan gaming
+  tipis di belakang, tipe lain diuji satu video dan dibandingkan tetap
+  menontonnya dengan patokan 60% sebelum diteruskan. Uji tipe (Horor, bloques,
+  Paperwork, Kampung Kompas) harus tetap di bawah janji yang sama atau berhenti
+  di satu video uji — kalau semuanya diteruskan sekaligus, grid terbaca gado-gado.
+- Yang tidak diadopsi: menghapus/menyembunyikan semua video lama seperti dia.
+  Itu bertabrakan dengan audit Arnas St (jam tonton publik hilang dari hitungan
+  monetisasi) dan data kita (live bakso penyumbang trafik dan jam tonton nyata).
+  Video lama hanya di-private bila benar-benar mengaburkan topik dan atas
+  persetujuan Kings, bukan bersih-bersih massal.
+
+**2. Faceless AI — paling kena ke kita, tapi klaim mutlaknya tidak didukung kebijakan resmi.**
+
+- Kita memang faceless dan dibantu AI (narasi Gadis, visual kode/satelit), jadi
+  bagian ini wajib dibaca serius. Yang benar: konten AI templat massal tanpa
+  nilai tambah ditolak/demonetisasi. Kebijakan resmi monetisasi YouTube
+  (support.google.com/youtube/answer/1311392): konten tidak boleh
+  mass-produced, generic, repetitive, atau manipulative; yang dilarang adalah
+  generik/berulang, tidak memuaskan/tertukar-tukar, dan persona AI topik
+  sensitif. YouTube menyatakan kreator yang memakai AI tetap layak monetisasi.
+- Yang dilebih-lebihkan: tidak ada aturan "100% AI pasti ditolak", tidak ada
+  persentase AI, dan faceless sendiri tidak dilarang — ia sendiri mengakui
+  faceless orisinal (walking tour, vlog tanpa wajah) boleh dan ramai. Contoh
+  yang resmi diizinkan justru mirip kita: AI untuk memvisualkan narasi unik
+  buatan sendiri, AI membantu naskah/visual latar untuk narasi yang diteliti
+  dengan baik. Klaim "2026 YouTube bersih-bersih faceless AI" tidak ia buktikan.
+- Risiko kita yang sebenarnya bukan faceless-nya, tapi kesan templat: zoom
+  satelit + suara yang sama + countdown berulang bisa terbaca produksi massal
+  bila judul/hook/frame pertama bisa ditukar-tukar antarvideo. Penawarnya yang
+  sudah dan harus terus jalan: riset dan verifikasi fakta sendiri, storytelling
+  dan gerbang mutu ganda, rangka hook digilir anti-templat, visual dibedakan
+  nyata antarvideo (kamera bergerak/berputar 3D, intro, subjek besar — koreksi
+  Kings 28 Des 2026), kualitas di atas kuantitas di channel utama, dan jejak
+  produksi disimpan untuk peninjauan. Penanda AI tetap diurus Kings sendiri.
+- Tidak diadopsi: pindah tampil wajah. Brand Kings memang faceless; jawabannya
+  menaikkan orisinalitas, bukan mengubah identitas channel.
+
+**3. Reupload — benar dan paling keras, kita sudah lulus.**
+
+- Pengalamannya nyata: download video pertanian kreator lain, tambah narasi/
+  subtitle/musik/efek, awalnya jalan lalu kena dua strike, vakum 6 bulan, kena
+  dua strike lagi. Itu persis pola reused content: materi orang lain tanpa
+  komentar orisinal signifikan, modifikasi substantif, atau nilai edukasi/
+  hiburan tambahan. Kebijakan ini berlaku se-channel dan tetap berlaku meski
+  ada izin pemilik aslinya; terpisah dari strike hak cipta.
+- Yang dikarang: angka "harus 40% unsur tambahan" tidak ada di kebijakan resmi.
+  Tidak ada ambang persentase; ukurannya perbedaan bermakna yang terlihat
+  penonton. Menambah narasi sendiri di atas 100% footage orang tetap berisiko.
+- Kita: tidak ada reupload di channel utama, clipper podcast ditolak untuk
+  Hozin Wate (audit Johansa/Panji), transkrip video viral hanya diambil
+  rangkanya bukan kalimatnya, citra satelit Esri dengan atribusi di deskripsi,
+  aset berlisensi jelas dengan kredit wajibnya dipatuhi. Aturan ini tidak berubah.
+
+Kesimpulan untuk Hozin Wate: ambil disiplinnya (satu janji spesifik, ikuti
+format terbukti, jangan reupload), tolak kemutlakannya (faceless AI tidak
+otomatis haram; yang dihukum templat massal tanpa orisinalitas). Tiga uji
+sebelum produksi berikutnya: grid channel terbaca satu janji? video ini bisa
+ditukar judulnya dengan video kemarin tanpa terasa beda? ada materi orang lain
+yang jadi tulang punggungnya? Satu saja ya = perbaiki dulu.
