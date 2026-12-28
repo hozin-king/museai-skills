@@ -35,3 +35,24 @@ is packaging - send them to `/yt-package`.
 
 Nothing here publishes. This skill writes and you publish. Every output ends in a block the user
 copies, and the last line of every run is the question: **ship it, or change it?**
+
+## Upgrade Kings — retensi Shorts Hozin Wate (28 Des 2026)
+
+Untuk Shorts channel Kings, baca retensi bersama `shorts_berhenti_scroll` dengan dua metrik utama
+Studio, bukan grafik video panjang saja:
+
+- **Tetap menonton** (viewed vs. swiped away) = berhasil menghentikan scroll. Target Kings
+  minimal 60% baru lumayan, 70% kuat, 80% kelas viral mapan. Patokan channel: Danau Nyos naik
+  45,8% → 56,4%; Danau Ranau 48,3% sampel awal kecil. Sampel kecil jangan dijadikan vonis dan
+  selalu bandingkan pada umur video yang sama.
+- **Rata-rata durasi tonton vs durasi (APV)** = berhasil menahan sampai habis. Target internal
+  ≥85% untuk Shorts 25–35 detik; di atas 100% berarti loop bekerja.
+- **Subscribe per 1.000 penayangan** dicatat sebagai bonus sesudah dua metrik di atas; ajakan
+  subscribe yang menurunkan APV dipindah ke titik puas atau dihapus.
+
+Diagnosis baku (satu variabel diubah tiap video, dicatat di log eksperimen paket hook):
+tetap menonton rendah + APV tinggi = perbaiki frame pertama/hook; tetap menonton tinggi + APV
+rendah = potong tengah dan rapatkan re-hook 5–7 detik; keduanya rendah = ganti sudut/topik;
+keduanya tinggi tapi penayangan berhenti = ulangi tipenya dengan topik baru dan uji jam lain,
+jangan buang format; penayangan tinggi + subscribe rendah = perbaiki janji seri dan ajakan
+menyatu cerita, bukan hook-nya. Penanda AI tidak disentuh, live tidak pernah dihentikan.

@@ -176,3 +176,27 @@ Kings menegaskan: **setiap mau membuat konten, audit menyeluruh dulu** — video
 **Keluaran audit wajib sebelum produksi:** kesimpulan singkat tertulis — format dan topik berikutnya dipilih karena apa, hook dan angka andalannya, jam publik yang diuji, yang diulang dari yang menang, yang dihindari dari yang datar, dan perkiraan kebutuhan produksi menuju ambang monetisasi dari laju nyata. Potret bertanggal ditambah ke `~/workspace/youtube-analisis/kelayakan-monetisasi.md` dan catatan audit putaran disimpan bersama paket hook video berikutnya, supaya putaran sesudahnya bisa membandingkan.
 
 **Bila data tidak terbaca** (Studio minta verifikasi login, Analytics tertinggal): laporkan apa adanya ke Kings, pakai potret terakhir beserta tanggal datanya, dan tetap jalan dengan kesimpulan yang jujur soal keterbatasannya — jangan mengarang angka. Publikasi tetap hanya atas persetujuan Kings per video; audit ini tidak mengubah aturan itu.
+
+## Gerbang mutu berhenti scroll (upgrade Kings 28 Des 2026)
+
+Kings memerintahkan fokus kualitas konten: membuat orang **berhenti scroll** dan **tetap
+menonton**; subscribe bonus bila penonton tertarik, skill-nya tetap dikembangkan menyatu cerita.
+Skill intinya `shorts_berhenti_scroll`, wajib dibaca di tahap naskah untuk semua tipe Shorts.
+
+- **Tahap 4.5 — gerbang mutu sebelum render:** sesudah naskah tahap 4, buat tiga varian hook dari
+  rumus yang digilir, rancang frame pertama tes mute (sudah bergerak, subjek aneh 40–60% frame,
+  teks 3–5 kata), peta re-hook 5–7 detik, perubahan visual 1,5–3 detik, payoff + loop tanpa
+  outro. Nilai dengan rubrik `shorts_berhenti_scroll`; **minimum 85/100 dan tidak ada kategori
+  nol**, di bawah itu perbaiki naskah/visual dulu, jangan render.
+- Target berurutan: tetap menonton ≥60% (70% kuat), APV ≥85% durasi dan loop, komentar/bagikan,
+  lalu subscribe per 1.000 penayangan sebagai bonus. Ajakan subscribe satu kali menyatu cerita
+  di titik puas, tidak sebelum daging pertama, tidak mengarang jadwal seri.
+- Paket hook tahap 6 ditambah: rumus hook terpilih, komposisi frame pertama, skor gerbang mutu,
+  dan log eksperimen kosong yang diisi sesudah tayang (tetap menonton, APV, penayangan jam
+  pertama, subscriber/1.000, satu variabel diubah berikutnya).
+- Bedah tahap 9 memakai tabel diagnosis `shorts_berhenti_scroll`: pisahkan gagal berhenti scroll
+  (frame/hook), gagal menahan (tengah/re-hook), gagal topik, berhenti distribusi, dan subscribe
+  rendah (janji seri) — perbaikannya beda-beda, jangan semua diselesaikan dengan ganti thumbnail.
+- Aturan lain tidak berubah: audit menyeluruh pra-produksi dulu, publikasi atas persetujuan Kings,
+  upload pertama private, penanda AI diurus Kings, live tidak pernah dihentikan, konten tayang
+  tidak didaur ulang, hook jujur sesuai isi.

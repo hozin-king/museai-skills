@@ -133,3 +133,24 @@ Bila Kings minta video dibuatkan sekalian (bukan hanya prompt), pakai jalur rend
 - Hanya batas yang dibutuhkan sesuai pembahasan video itu saja yang digambar, jangan semua batas digambar. Batas yang tidak dibahas tidak ditampilkan, agar peta tidak ramai dan fokus penonton tidak pecah. Aturan ini berlaku untuk semua video berikutnya.
 - Warna garis batas berlawanan/kontras terhadap latar (bukan senada), tanpa tepian hitam-putih/outline tambahan; bentuk dan ketebalan garis tetap, hanya warna yang menyesuaikan latar. Label wilayah tetap terbaca, tidak menutupi garis batas, dan tidak saling tumpang tindih dengan label lain; atur label tampil per scene sesuai yang sedang dibahas.
 - Kamera harus cukup dekat pada scene pembahasan wilayah sehingga garis batas dan labelnya benar-benar terlihat besar, bukan titik kecil di tengah peta lebar. Periksa montase frame hasil render sebelum dinyatakan selesai.
+
+**Berhenti scroll & tetap menonton (upgrade Kings 28 Des 2026, skill `shorts_berhenti_scroll`):**
+- Prioritas berurutan: berhenti scroll (target tetap menonton ≥60%), tetap menonton sampai habis
+  dan loop (APV ≥85% durasi), kepuasan komentar/bagikan, subscribe bonus menyatu cerita.
+  Gerbang mutu `shorts_berhenti_scroll` minimum 85/100 wajib lulus sebelum render; tiga varian
+  hook dibuat dan dipilih, rumus hook digilir anti-templat.
+- **Frame pertama peta:** kamera sudah bergerak sejak detik 0 dan wilayah/keanehan yang dibahas
+  tampil besar mengisi kira-kira 40–60% frame, garis batas wilayahnya terlihat jelas, satu teks
+  hook 3–5 kata kontras berlawanan latar. Dilarang membuka dari peta benua/negara terlalu lebar
+  sampai targetnya cuma titik/pin kecil; konteks lebar ditunjukkan sesudah hook lewat zoom-out
+  sebentar, lalu kembali dekat ke wilayahnya. Ini mengoreksi kebiasaan zoom-in jauh di scene 1:
+  zoom kinetik tetap dipakai, titik berangkatnya dekat dan aneh, bukan jauh dan kecil.
+- Re-hook tiap 5–7 detik berupa angka/fakta baru, visual peta berubah bermakna tiap 1,5–3 detik
+  (zoom, pan, garis batas menyala, chip fakta) sinkron kata narasi; layar peta diam >2 detik
+  saat narasi pindah topik gagal QC. Takarir satu baris, Gadis ekspresif, -14 LUFS.
+- Payoff membayar janji hook, dilema biner penutup, frame/kalimat terakhir loop ke frame pertama;
+  tanpa outro dan tanpa ajakan subscribe sebelum daging pertama. Ajakan subscribe bila ada
+  menyatu cerita di titik puas dan digilir kalimatnya.
+- Catat di paket hook: rumus hook, komposisi frame pertama, skor gerbang mutu, lalu sesudah tayang
+  tetap menonton, APV, penayangan jam pertama, subscriber/1.000 penayangan, dan satu variabel
+  yang diubah video berikutnya. Patokan awal: Danau Nyos 56,4%, Danau Ranau 48,3% sampel awal.

@@ -31,3 +31,23 @@ reject one without reading the whole transcript.
 
 Nothing here publishes. This skill writes and you publish. Every output ends in a block the user
 copies, and the last line of every run is the question: **ship it, or change it?**
+
+## Upgrade Kings — berhenti scroll & tetap menonton (28 Des 2026)
+
+Untuk channel Hozin Wate Kings, skill ini wajib dibaca bersama `shorts_berhenti_scroll`.
+Prioritasnya berurutan dan tidak boleh dibalik: (1) berhenti scroll lewat frame pertama tes mute
+dan hook 0–2 detik, target tetap menonton minimal 60%; (2) tetap menonton sampai habis dan loop,
+target APV ≥85% durasi; (3) kepuasan komentar/bagikan; (4) subscribe sebagai bonus yang menyatu
+cerita, diukur per 1.000 penayangan, tidak pernah sebelum daging pertama dan tidak jadi outro.
+
+- Tiap Shorts dibuatkan **tiga varian hook** dari rumus yang digilir (taruhan POV + angka,
+  kontradiksi, skala mustahil, kepemilikan aneh, perbandingan benda dikenal, pertanyaan bagaimana,
+  peringkat, detail ditanam), dinilai gerbang mutu `shorts_berhenti_scroll` (minimum 85/100,
+  tidak ada kategori nol) sebelum render.
+- Frame pertama sudah bergerak, subjek aneh besar 40–60% frame, satu teks 3–5 kata beda dari
+  narasi; konteks lebar sesudah hook. Komposisi dan kalimat judul digilir anti-templat.
+- Re-hook tiap 5–7 detik, visual berubah tiap 1,5–3 detik sinkron narasi, payoff dibayar lunas,
+  kalimat/frame terakhir loop ke awal, tanpa outro.
+- Potongan dari video panjang pun tunduk aturan yang sama: momen yang dipilih harus bisa dibuka
+  ulang dengan frame pertama dan hook baru yang lulus gerbang mutu, bukan sekadar klip terbaik.
+- Publikasi tetap atas persetujuan Kings, upload pertama private, penanda AI diurus Kings sendiri.

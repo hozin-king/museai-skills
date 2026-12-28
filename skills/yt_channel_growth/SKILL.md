@@ -635,3 +635,15 @@ Kings menegaskan: **setiap mau membuat konten, audit menyeluruh dulu** — video
 3. **Channel keseluruhan**: penayangan/waktu tonton 28 hari, laju subscriber harian, audiens dan perangkat, sumber trafik, jam penonton bila data cukup, video terjadwal belum publik, kelayakan monetisasi dan sisa menuju ambang sebelum syarat naik 1 Feb 2027, Notifikasi Studio semua tab, komentar terakhir untuk dibalas sesuai konteks dan digali jadi topik, teguran/klaim/kesehatan channel, dan uji grid anti-templat sebagai orang asing.
 4. **Kesimpulan tertulis sebelum render**: format/topik berikutnya dan alasannya, hook/angka andalan, jam publik yang diuji, yang diulang dari yang menang, yang dihindari dari yang datar, perkiraan produksi menuju ambang dari laju nyata. Potret bertanggal ditambah ke `~/workspace/youtube-analisis/kelayakan-monetisasi.md`; catatan audit disimpan bersama paket hook video berikutnya.
 5. **Batasan tetap**: audit baca saja lewat Studio yang sudah login, lewati iklan otomatis bila membuka video, penanda AI tidak disentuh (diurus Kings), live tidak pernah dihentikan, pengaturan dan publikasi tidak diubah tanpa perintah Kings. Bila Studio minta verifikasi atau data tertinggal, laporkan apa adanya dan pakai potret terakhir beserta tanggalnya; jangan mengarang angka terkini.
+
+### Fokus kualitas: berhenti scroll, tetap menonton, subscribe bonus (Kings, 28 Des 2026 malam)
+
+Kings memerintahkan fokus menciptakan/meng-upgrade skill kualitas konten agar orang berhenti
+scroll dan tetap menonton; subscribe bonus bila tertarik, skill-nya tetap dikembangkan. Skill
+intinya `shorts_berhenti_scroll` dan mengikat audit ini: nilai tiap video berurutan dari tetap
+menonton (target ≥60%), APV vs durasi (target ≥85%, >100% berarti loop), komentar/bagikan, lalu
+subscriber per 1.000 penayangan sebagai bonus. Diagnosis dan perbaikan satu variabel mengikuti
+tabel di skill itu (gagal frame/hook vs gagal tengah vs gagal topik vs berhenti distribusi vs
+janji seri lemah), dicatat di log eksperimen paket hook tiap video. Patokan awal channel: Danau
+Nyos tetap menonton 56,4%, Danau Ranau 48,3% sampel awal kecil — pekerjaan berikutnya frame
+pertama dan hook, bukan membuang format Geography.
