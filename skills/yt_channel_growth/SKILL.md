@@ -949,3 +949,83 @@ Kalau Kings tetap mau menguji model clipper, syaratnya: akun/channel terpisah
 dari Hozin Wate, hanya campaign yang memberi izin tertulis, tanpa VPN
 multi-akun/proxy spam, ekspektasi realistis puluhan dolar, dan tidak mengganggu
 jadwal Geography. Keputusan uji itu di tangan Kings; belum dijalankan.
+
+## Audit Panji Nurfauzan "Scam YouTube Short US" (28 Des 2026)
+
+Sumber: https://www.youtube.com/watch?v=6ju2B_KDdTs — ditranskrip tool sendiri
+(3.084 kata, 31 paragraf). Kings minta audit ini sesudah audit Johansa, untuk
+keputusan mencoba clipper di akun terpisah. Isinya membongkar "suhu" penjual
+kelas Shorts target US yang dikuliti Ferry Irwandi di Threads.
+
+**Klaim yang dibongkar:**
+
+- Narasi penjual kelas: upload Shorts target luar negeri seminggu sekali, tanpa
+  muka, ternak 20–30 akun + proxy/VPN, comot/reupload video orang atau generate
+  AI, hasilnya ratusan juta sampai miliaran — "sehari tiga kali lipat UMR
+  Jakarta" (±Rp15 juta/hari, ±Rp450 juta/bulan). Ujungnya jualan kelas ratusan
+  ribu sampai jutaan rupiah, garansi uang kembali bersyarat mustahil (upload
+  tiap hari 90 hari berturut-turut dan gagal 10.000 views kumulatif).
+- Bukti dashboard Panji sendiri: Short 2,1 juta views (penonton Indonesia)
+  pendapatannya cuma **Rp367 ribu**, RPM sekitar **Rp300 per 1.000 views**.
+- Matematika RPM US: RPM Shorts AS umumnya **$0,05–0,35**, niche termahal
+  (keuangan/teknologi) mentok ±**$0,50** (±Rp8.900/1.000 views). 2,1 juta views
+  yang 100% penonton AS di RPM tertinggi pun cuma ±**Rp18,7 juta**. Untuk
+  Rp100 juta/bulan perlu **11,2 juta views/bulan konstan** di RPM tertinggi,
+  atau **37 juta+** di RPM rata-rata — bukan satu video seminggu.
+- Alasan suhu tidak mau menunjukkan channel ("nanti orang Indo masuk, RPM
+  anjlok") itu basi: algoritma tidak rusak karena orang mampir melihat views.
+  Menurut Panji/Ferry, screenshot pendapatan mereka diduga palsu (angka diubah
+  di layar), channelnya kosong, dan saat Ferry menantang terbuka berhadiah
+  Rp500 juta untuk membuktikan klaim (kalau bohong cukup kembalikan Rp40 juta),
+  mereka kabur, menghapus postingan, menutup akun.
+- Modus di balik layar menurut korban yang speak up: **botting/click fraud** —
+  puluhan HP + proxy menonton/mengklik video sendiri. YouTube mendeteksinya;
+  channel kena dismonet/suspend massal **sebelum uang cair**.
+- Target luar negeri yang berhasil memang ada, tapi rasio kecil, modal besar,
+  risiko tinggi, butuh banyak akun dan unsur hoki besar; banyak yang kena
+  dismonet/banned sebelum payout. Bisnis utama suhu adalah jualan harapan,
+  bukan kontennya.
+- Perbandingan video panjang Panji: 160 ribu views menghasilkan **Rp2,3 juta**
+  (rata-rata tonton 8 menit dari 20+ menit) — views seujung kuku Shorts-nya,
+  duitnya berkali lipat. Shorts baginya corong/pancingan ke video panjang;
+  metrik inti YouTube adalah watch time/retensi (pelajaran Ferry Irwandi:
+  storytelling, skrip berstruktur, take berulang berjam-jam).
+
+**Penilaian audit:**
+
+- **Matematika RPM-nya masuk akal dan bisa dicek**: aritmetika 2,1 juta views
+  → Rp18,7 juta di RPM $0,50 benar, dan kebutuhan 11–37 juta views/bulan untuk
+  Rp100 juta mengikuti langsung. RPM Shorts memang jauh di bawah video panjang.
+  Ini patokan perencanaan kita: bahkan menembus ambang 10 juta views Shorts,
+  pendapatan iklannya kecil; monetisasi Shorts bukan jalan kaya cepat.
+- Bukti dashboard-nya anekdot satu channel satu video, tapi konkret dan
+  searah kisaran umum RPM Shorts Indonesia. Klaim screenshot palsu, botting,
+  dan tantangan Rp500 juta adalah laporan dari Threads Ferry yang dikutip
+  Panji, **tidak diverifikasi independen** di video ini — perlakukan sebagai
+  dugaan yang dilaporkan, bukan fakta terverifikasi kita.
+- Video ini juga membangun otoritas channelnya sendiri (narasi kreator sejati
+  vs suhu, contoh Ferry yang survivorship), tapi tidak jualan kelas di video
+  ini dan angkanya tidak dibesar-besarkan.
+
+**Kaitannya dengan model clipper Johansa dan keputusan Kings:**
+
+- Video ini **tidak membantah data Johansa, justru menguatkannya**: hasil nyata
+  clipper $41,39/bulan dari ±67.000 views itu konsisten dengan matematika RPM
+  Panji — uang ratusan juta dari Shorts US adalah mitos penjual kelas. Yang
+  dibongkar Panji adalah janji suhu, bukan campaign clipper berizin.
+- Bedanya tetap penting: scam suhu = jualan kelas + ternak akun + reupload +
+  botting + janji RPM. Clipper campaign = dibayar per views oleh agensi dengan
+  izin campaign, hasil jujur puluhan dolar. Tapi keduanya **berbagi elemen
+  berisiko yang sama**: VPN/proxy menarget AS, banyak akun, konten orang lain —
+  persis pola yang menurut Panji kena dismonet/banned sebelum payout cair.
+- Jadi syarat uji clipper kemarin tidak berubah dan makin beralasan: **akun
+  terpisah dari Hozin Wate** (melindungi penilaian se-channel menjelang
+  monetisasi), hanya campaign berizin tertulis, **tanpa VPN multi-akun/proxy
+  dan tanpa botting**, ekspektasi realistis puluhan dolar/bulan, tidak
+  mengganggu jadwal Geography. Akun clipper sendiri tetap bisa kena reused
+  content — izin campaign mengurangi risiko hak cipta, tidak mengubah
+  penilaian YouTube. Jangan pernah membeli kelas suhu Shorts US.
+- Pelajaran untuk Hozin Wate: nilai per view video panjang jauh di atas Shorts
+  (160 ribu views = Rp2,3 juta vs 2,1 juta Shorts = Rp367 ribu), mendukung uji
+  video panjang Geography yang sedang berjalan dengan Shorts sebagai corong;
+  retensi/watch time adalah metrik inti, sejalan target tetap menonton ≥60%.
