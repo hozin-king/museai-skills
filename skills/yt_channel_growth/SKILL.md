@@ -1124,3 +1124,74 @@ praktik kita: private dulu sampai HD siap, jangan beli views, jangan hapus
 flop publik, jangan upload ulang, kemasan diputuskan sebelum publik, dan
 angka dibaca sebelum mengubah apa pun. Yang tidak cocok untuk Hozin Wate:
 memisahkan Shorts dari channel utama — di sini Shorts justru mesin utamanya.
+
+## Audit Hendra Guci "Tiba-Tiba Penonton Hilang Tanpa Ada Pemberitahuan Dari YouTube" (28 Des 2026)
+
+Sumber: https://www.youtube.com/watch?v=bB2scXSWpuE — ditranskrip tool sendiri
+bahasa Indonesia, 1.123 kata, 12 paragraf. Kings minta diaudit untuk channel
+Hozin Wate dan menyetujui menjalankan tool transkrip + push repo meski gagal
+pemeriksaan risiko eksekusi. Isi videonya: penonton tiba-tiba hilang tanpa
+pelanggaran/notifikasi disebut "pelanggaran kasat mata"/shadowban, penyebabnya
+komentar spam ajakan subscribe (sub4sub, "gas subscribe", link channel/video)
+dari orang lain di kolom komentar kita, dan solusinya mengaktifkan moderasi
+standar di setelan default upload supaya komentar spam ditahan filter.
+
+**Yang benar dan diadopsi:**
+
+- **Moderasi komentar standar/dasar memang menahan spam dan promosi diri.**
+  YouTube Help (pengaturan komentar): mode Basic menahan komentar yang mungkin
+  spam, promosi diri, tidak jelas, atau berpotensi tidak pantas; komentar
+  ditahan tidak tampil publik, tersimpan di Studio sampai 60 hari, dan hanya
+  tayang kalau disetujui pemilik channel. Setelan ini sudah jadi bawaan semua
+  channel sejak 2020, dan setelan default upload hanya berlaku untuk upload
+  baru. Bukti layar Hendra (komentar "gas subscribe sukses berjamaah", "bantu
+  subscribe", link, hujatan masuk antrean Ditahan) membuktikan filternya
+  bekerja, bukan membuktikan channel-nya dihukum.
+- **Sub4sub dan spam komentar memang dilarang.** Kebijakan spam/engagement
+  palsu YouTube: skema sub-for-sub, komentar berulang/templated untuk menarik
+  trafik ke channel sendiri, dan engagement hasil paksaan/imbalan adalah
+  pelanggaran; sanksinya bisa sampai monetisasi ditangguhkan/channel
+  diterminasi. Kita tidak pernah melakukannya dan tidak akan.
+- **Antrean komentar ditahan layak dicek berkala** sebagai bagian cek mandiri
+  Studio/audit pra-produksi: jangan setujui komentar sub4sub/spam/link promosi,
+  sembunyikan akun yang berulang, dan balas komentar asli sesuai konteks
+  (aturan Kings 28 Des 2026).
+
+**Yang dilebih-lebihkan / tidak terbukti:**
+
+- **"Shadowban karena komentar spam orang lain" tidak punya dasar resmi.**
+  YouTube tidak memakai istilah shadowban dan tidak ada sumber resmi yang
+  menyatakan rekomendasi channel dihentikan sepihak hanya karena orang lain
+  meninggalkan komentar spam yang bahkan sudah ditahan filter. Video sepi
+  mendadak jauh lebih sering dijelaskan kemasan dan retensi sampel awal —
+  persis pola kita: Danau Nyos tetap menonton 56,4% naik 1,2 ribu, Point Nemo
+  33,3% dengan frame titik kecil mandek. Jangan mendiagnosis "shadowban"
+  sebelum membaca tetap menonton/CTR dan memeriksa kesehatan channel.
+- **Mengajak subscribe tidak dilarang, di mana pun.** Kebijakan resmi justru
+  eksplisit: kreator boleh mengajak penonton like, komentar, dan subscribe.
+  Yang dilarang adalah tukar-menukar (sub4sub), imbalan/paksaan, dan spam
+  komentar berulang di video orang. Klaim Hendra bahwa ajakan subscribe di
+  kolom komentar otomatis salah terlalu luas; komentar tersemat kita yang
+  berisi pertanyaan pilihan + ajakan subscribe yang menyatu cerita tetap sah.
+- **Link di komentar tidak dilarang mutlak.** Yang ditahan/dilarang adalah link
+  spam promosi diri berulang dan yang menyesatkan. Link pemilik channel
+  (misalnya Saweria di deskripsi) dan komentar tersemat kita bukan pelanggaran.
+
+**Penerapan untuk Hozin Wate:**
+
+1. Pada cek Studio berikutnya (baca saja), verifikasi setelan default upload:
+   komentar aktif + moderasi standar/dasar menyala. Kalau mati, laporkan ke
+   Kings sebelum mengubah apa pun; penanda AI tetap tidak disentuh.
+2. Antrean Ditahan masuk daftar cek mandiri bersama notifikasi Studio:
+   komentar spam/sub4sub tidak disetujui, akun spam berulang disembunyikan,
+   komentar asli dibalas sesuai konteks, haters ditangani tegas berkelas.
+3. Kita sendiri tidak pernah sub4sub, tidak spam komentar di channel lain,
+   tidak beli engagement — sejalan audit Panji dan Arnas St.
+4. Kalau views tiba-tiba sepi, urutan diagnosisnya: kesehatan channel dan
+   teguran di Studio dulu, lalu tetap menonton/CTR/retensi dan kemasan frame
+   pertama, baru dugaan lain. "Shadowban" bukan penjelasan bawaan.
+
+Catatan kejujuran audit: tutorial pengaturannya berguna dan datanya nyata
+(antrean komentar ditahan), tapi lompatan sebab-akibatnya — komentar spam
+orang lain menghentikan rekomendasi tanpa pemberitahuan — tidak dibuktikan di
+videonya dan tidak didukung kebijakan resmi. Ambil filternya, buang mitosnya.
