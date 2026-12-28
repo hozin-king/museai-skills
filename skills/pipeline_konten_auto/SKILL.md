@@ -118,3 +118,14 @@ Keluaran: `~/workspace/pipeline-konten/<slug-topik>/rencana.md` dan `rencana.jso
 - Satu putaran pipeline menghasilkan satu video. Jadwal tayang mengikuti jam yang sedang diuji Kings (tes tiga jam tayang Geography) sampai ada jam patokan dari data.
 - Kecepatan penting untuk topik tren sebelum basi, tanpa mengorbankan verifikasi fakta dan hook.
 - Jangan membanjiri channel dengan video mirip: itu pola konten tidak autentik yang didemonetisasi meski tanpa strike.
+
+## Tool transkrip untuk tahap naskah (trik Isaac)
+
+Tahap 4 memakai tool transkrip Kings: `~/workspace/tools/transkrip/transkrip.py` (salinan di `tools/transkrip.py` skill ini). Ambil transkrip video pembanding viral jadi teks bersih tanpa penanda menit/spasi berlebihan, sekalian peta beat-nya:
+
+```bash
+python3 ~/workspace/tools/transkrip/transkrip.py "URL_PEMBANDING" --bahasa id,en
+python3 ~/workspace/tools/transkrip/transkrip.py "URL" --mode struktur
+```
+
+Keluaran `<judul>-bersih.txt` dan `<judul>-struktur.md` di `~/workspace/tools/transkrip/hasil/`. Kerangkanya yang dipakai, isinya dibuang; naskah Kings selalu topik baru hasil riset sendiri, lalu uji anti-templat sebelum render.

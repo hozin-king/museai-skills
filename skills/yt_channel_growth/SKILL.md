@@ -377,3 +377,17 @@ Kings meminta dicari hal-hal berbahaya lain untuk channel-nya dari sumber resmi.
 - Pemicu: menjual/menautkan judi tidak bersertifikat, narkoba, dokumen palsu, data keuangan curian, skema cepat kaya, lowongan palsu.
 - Akibat: konten dihapus, teguran, channel dapat dihentikan untuk tautan kontak barang terlarang.
 - Hindari: tidak ada promosi judi/slot, investasi bodong, atau jual beli akun di video, live, deskripsi, dan komentar tersemat; komentar penonton berisi itu disembunyikan.
+
+### Tool transkrip bersih + bedah struktur (dibuat 28 Des 2026 atas permintaan Kings)
+
+Kings meminta tool transkrip yang hasilnya teks penuh rapi tanpa penanda menit seperti `[5:12]`, tanpa spasi berlebihan, otomatis ditata sesuai kebutuhan. Tool Python-nya di `~/workspace/tools/transkrip/transkrip.py` (library bawaan + yt-dlp; salinan juga di skill `pipeline_konten_auto/tools/transkrip.py` agar ikut repo):
+
+```bash
+python3 ~/workspace/tools/transkrip/transkrip.py "URL_YOUTUBE"              # teks bersih + bedah struktur
+python3 ~/workspace/tools/transkrip/transkrip.py "URL" --bahasa id,en       # prioritas bahasa subtitle
+python3 ~/workspace/tools/transkrip/transkrip.py "URL" --mode bersih        # teks rapi saja
+python3 ~/workspace/tools/transkrip/transkrip.py "URL" --mode struktur      # peta beat saja
+python3 ~/workspace/tools/transkrip/transkrip.py --dari-file subtitle.vtt   # berkas lokal .vtt/.srt/.json3
+```
+
+Keluaran di `~/workspace/tools/transkrip/hasil/`: `<judul>-bersih.txt` (paragraf rapi di batas kalimat, duplikat subtitle otomatis dibuang) dan `<judul>-struktur.md` (peta beat hook/taruhan/eskalasi/payoff/loop perkiraan dari posisi teks + cara memakai yang aman). Uji nyata 28 Des 2026 pada video Isaac `QXfugR3ZIAs`: 2.510 kata, 26 paragraf, nol penanda menit, nol spasi ganda. Pakai tool ini untuk langkah 1–2 prosedur trik struktur di atas; transkripnya bahan bedah kerangka, bukan naskah untuk dipakai ulang.
