@@ -475,3 +475,27 @@ Video: `QlmEhlADiG8`, dibedah tool transkrip `--bahasa en-orig`: 2.942 kata, 30 
 - Tiga aturan viralnya sudah sejalan standar Kings: twist/payoff ditunggu (kerangka Kisah Investor), tes mute (takarir besar, visual sinkron kata), dan yang menang diulang tipenya dengan topik baru — bukan videonya didaur ulang.
 - Visual sinkron narasi: tiap kalimat baru, gambar di layar harus sudah menunjukkan hal itu; layar diam lebih dari sekitar 2 detik saat narasi pindah topik = gagal QC.
 - EveryGen/Claude berbayar tidak dipakai tanpa izin Kings; suara Gadis, musik sintetis, dan renderer sendiri sudah menggantikan peran plugin itu.
+
+### Audit Marcus YT Shorts "Cara Saya Membuat Video Pendek VIRAL Peringkat Tinggi Hanya Menggunakan AI" (28 Des 2026)
+
+Video: `g_sGPdnzSQ8`, 11:33, terbit 10 Des 2026, ±89 ribu penayangan saat diaudit. Dibedah tool transkrip dari subtitle `en-orig`: 2.182 kata, 22 paragraf. **Ini video jualan tiga lapis**, dan itu harus dibaca sebelum pelajarannya: (1) tool GoMotion AI (tautan deskripsi), (2) situs jual channel tua/pre-monetisasi ytachannels.com, (3) program privat/kursus ytaempire.com dengan tekanan "sisa 7 kursi". Hampir semua klaim besar di video menopang tiga jualan itu.
+
+**Alur kerja ranking yang diajarkan:**
+1. Mulai dari channel tua 2006–2009 demi "trust score" dan jangkauan, idealnya channel pre-monetisasi yang dibeli, supaya penghasilan jalan sejak hari pertama dan tidak risiko ditolak YPP.
+2. Buka GoMotion, pilih fitur "top 5", nyalakan agen AI, topik dikosongkan agar AI memilih sendiri, klik generate. Agen mencari klip paling viral di internet, menyusunnya peringkat 5 ke 1, memberi judul tiap nomor, format seragam.
+3. Upload 2–3 video sehari. Channel contohnya: momen lucu/viral umum; channel pembanding yang ditunjukkan: ranking umum, komentar, meme.
+4. Ulangi di banyak niche/channel sekaligus dengan tool yang sama.
+
+**Klaim penghasilan — bahan promosi, bukan bukti:** $30 ribu bulan lalu, $1.000–1.500/hari, ±300 juta penayangan, satu video 62 juta, beberapa 30–35 juta, dan channel orang lain "kemungkinan sejuta dolar" dari hitungan penayangan × RPM andaian 12 sen. Layar pendapatan memang ditunjukkan sekilas, tapi tidak bisa diaudit penonton, dan angka channel orang lain murni perkiraan penayangan publik dikali tarif diasumsikan. Tarif Shorts Indonesia jauh di bawah andaian itu. Yang terbukti dari video cuma: format ranking klip bisa dapat penayangan besar; uangnya tidak terbukti untuk siapa pun yang meniru.
+
+**Risiko format ranking persis seperti diajarkan — tinggi, dan ini inti auditnya:**
+- **Konten digunakan ulang:** klip viral orang lain yang dicari dan disusun AI, tanpa komentar, narasi, atau nilai tambah berarti dari kreator. Ini contoh persis yang tidak layak monetisasi menurut kebijakan konten digunakan ulang; peringkat dan judul nomor bukan modifikasi berarti. Pemilik klip juga bisa klaim hak cipta/takedown kapan pun.
+- **Konten tidak autentik/templat:** format sama persis, judul pola sama, topik dikosongkan dan dipilih AI, 2–3x sehari di banyak channel. Ini pola produksi massal generik yang dihukum se-channel (lihat audit Nizerpedia, One Person Business, Everygen). Ranking adalah salah satu format paling mudah terbaca templat oleh reviewer.
+- **Beli channel tua/pre-monetisasi:** jual beli channel melanggar ketentuan YouTube; channel bisa dihentikan, monetisasi dicabut, dan riwayat channel lama (teguran, konten lama) ikut terbawa. "Trust score channel tua" bukan istilah atau jaminan resmi YouTube. Untuk Kings ini garis merah: channel Hozin Wate dibangun sendiri, tidak beli akun.
+- **Tool agen pencari klip:** menyerahkan pilihan topik dan klip ke AI berarti tidak ada riset, verifikasi, atau kendali hak cipta; GoMotion berbayar dan tidak dipakai tanpa izin Kings.
+
+**Yang bisa diterapkan ke Hozin Wate secara gratis — formatnya, bukan klipnya:**
+- **Struktur peringkat 5→1 itu sendiri kuat untuk retensi:** penonton menunggu nomor 1, tiap nomor loop terbuka kecil, urutan naik ketegangannya. Ini sejalan kerangka Kisah Investor (payoff ditunggu, eskalasi bertangga). Versi aman Kings: ranking fakta Geography hasil riset sendiri, misalnya 5 tempat paling aneh/terpencil/berbahaya, visual peta satelit asli dan render sendiri, narasi Gadis, angka terverifikasi tiap nomor, nomor 1 yang paling mengejutkan disimpan terakhir dan di-hook sejak detik pertama ("nomor 1 tetangga terdekatnya astronot" — tapi topik yang sudah tayang tidak didaur ulang, cari daftar baru).
+- **Satu topik ranking = satu video padat**, bukan 2–3 video klip sehari. Judul hook berangka tetap, kalimatnya bergiliran format agar tidak templat.
+- **Produksi gratisnya sudah ada:** riset tren + verifikasi fakta + renderer Geography/aset bersama + narator Gadis menggantikan GoMotion; tidak perlu tool berbayar, tidak perlu klip orang lain.
+- Uji satu video ranking fakta lawan patokan tetap menonton minimal 60% sebelum diteruskan, sama seperti tipe baru lain; Geography tetap format utama.
