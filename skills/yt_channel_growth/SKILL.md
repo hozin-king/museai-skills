@@ -1325,3 +1325,88 @@ biasanya lebih rendah). Dua data itu yang selalu dia pakai.
    (kemasan bagus, retensi rendah) = perbaiki storytelling dan kepadatan.
 3. Jangan menambah metrik pegangan baru tanpa alasan data; dua angka ini
    cukup untuk memutuskan perbaikan berikutnya, satu variabel sekali ubah.
+
+## Audit Hendra Guci "YouTube Tidak Rekomendasikan Video Kamu? Lakukan Cara Ini" (28 Des 2026)
+
+Video https://www.youtube.com/watch?v=Q4pEjY15ArY, ditranskrip pakai tool
+sendiri: 1.560 kata, 16 paragraf, bahasa Indonesia. Ini video Hendra Guci
+kedua yang diaudit malam ini; yang pertama soal penonton hilang/shadowban.
+Tiga cara yang dia ajarkan supaya video "lebih cepat ditemukan rekomendasi":
+(1) salin judul video channel besar setema (contohnya Devina Hermawan,
+4,32 juta subscriber) supaya video kita ikut terseret di bawahnya di
+pencarian; (2) salin kata kunci channel besar itu lewat situs metadata
+pihak ketiga (met tio io), lalu tempel ke kata kunci channel kita di
+Studio; (3) tanya fitur "Minta Studio" di YouTube Studio kenapa video
+sepi — jawaban yang dia tunjukkan menunjuk CTR channel-nya rata-rata 6,8,
+video terbaiknya CTR 8, dan thumbnail/judul kurang memicu penasaran
+sebagai penyebab sepi. Pembukanya: kalau konsisten upload tapi sepi,
+berhenti upload dulu; durasi secukupnya saja, video pendek ditonton habis
+lebih baik daripada panjang ditonton 1–2 menit. Penutupnya: terapkan lalu
+lihat perkembangan retensi 10 hari ke depan. Dia juga membela judul/
+thumbnail yang terasa clickbait sebagai "trik daya tarik" selama temanya
+sesuai isi, contohnya judul "cara cepat 1–2 menit tembus 4.000 jam
+tayang".
+
+**Yang benar dan sudah kita jalankan:**
+
+- **Durasi padat secukupnya.** Video yang ditonton sampai habis mengalahkan
+  video panjang yang ditinggal di awal — persis standar Kings daging sejak
+  detik pertama, Shorts 25–40 detik, video panjang kita 5–6 menit padat
+  (7 Tempat 5:36, 10 Raksasa 5:53), bukan dipanjangkan demi durasi.
+  Nuansanya: yang dijaga bukan pendeknya, tapi kepadatan dan APV/retensi;
+  menit tonton mutlak tetap berarti untuk jam tayang video panjang, jadi
+  jangan memotong daging hanya demi terlihat pendek.
+- **CTR dan thumbnail penentu pintu masuk video panjang.** Sejalan dasbor
+  dua angka audit Raditya Dika dan audit Arnas St: kemasan (judul +
+  thumbnail) membuat orang masuk, isi membuat bertahan. Angka CTR 6,8/8
+  itu data channel Hendra sendiri, bukan patokan Hozin Wate; CTR kita
+  dibaca dari Studio kita dan dibandingkan antarvideo panjang kita.
+- **Uji perubahan dalam jendela hari, bukan panik jam pertama.**
+  "Lihat 10 hari ke depan" sejalan aturan Arnas St: cek jam pertama hanya
+  kesehatan tayang, keputusan sesudah 3–4 hari, tren dibaca sampai ±10
+  hari, satu variabel sekali ubah.
+
+**Yang ditolak untuk Hozin Wate:**
+
+- **Menyalin judul channel besar apa adanya.** Judul yang sama persis
+  membuat kita bersaing langsung dengan channel 4 juta subscriber di
+  pencarian yang sama — penonton mengklik yang besar duluan — dan itu
+  pola templat tukar-topik yang dihukum inauthentic content serta
+  mengaburkan grid channel (audit Romayroh/Andree Tani). Yang boleh
+  diambil: riset permintaan pencarian dan pola struktur judul yang
+  terbukti dicari orang, lalu tulis judul hook sendiri yang jujur sesuai
+  isi, seperti prosedur struktur viral Isaac. Lagipula mesin utama kita
+  Feed Shorts, bukan pencarian; di feed yang menentukan frame pertama
+  dan tetap menonton, bukan kesamaan judul.
+- **Menyalin kata kunci channel orang lewat situs metadata.** Kata kunci
+  channel adalah sinyal pendukung kecil untuk memahami topik channel;
+  judul, thumbnail, deskripsi, dan perilaku penonton jauh lebih
+  menentukan (bagian 2 skill ini). Kata kunci kita sudah dirapikan
+  28 Des 2026 (fakta geografi di depan, gaming tipis di belakang);
+  menempel kata kunci channel masak/geografi besar tidak memindahkan
+  rekomendasinya ke kita, malah bisa mengaburkan topik channel sendiri.
+  Tidak ada alasan menempel tautan channel ke situs metadata pihak
+  ketiga untuk itu.
+- **Berhenti upload supaya algoritma "reset".** Tidak ada bukti berhenti
+  upload membuka rekomendasi. Yang bekerja: audit menyeluruh
+  pra-produksi, perbaiki kemasan dan storytelling, ulangi format terbukti
+  dengan sudut baru (Danny Why, Make Money Matt). Jeda hanya untuk
+  memperbaiki mutu, bukan menunggu reset.
+- **Membela clickbait berlebihan.** Hook penasaran yang dibayar lunas di
+  isi itu wajib; janji judul yang tidak ditepati ("1–2 menit tembus
+  4.000 jam") adalah metadata menyesatkan yang berisiko kebijakan spam
+  (bagian 8) dan merusak retensi karena penonton merasa ditipu. Standar
+  Kings tetap: hook kuat, jujur sesuai isi.
+
+**Soal fitur "Minta Studio":** boleh dipakai sebagai bahan cek mandiri
+tambahan yang baca saja — tanya kenapa video terakhir sepi, lalu cocokkan
+jawabannya dengan angka Analytics asli (CTR, retensi, tetap menonton).
+Jawaban AI Studio itu ringkasan generik dari data channel, bukan vonis
+algoritma dan bukan pengganti audit pra-produksi kita; label "Meta AI"
+yang dia sebut juga keliru, itu fitur AI YouTube Studio sendiri. Angka
+yang dipakai mengambil keputusan tetap angka Studio, bukan parafrase AI.
+
+**Kesimpulan:** ambil disiplin durasi padat, CTR/thumbnail, dan jendela
+uji 10 hari; tolak salin judul, salin kata kunci, berhenti upload demi
+reset, dan clickbait tak ditepati. Tidak ada perubahan pengaturan channel
+dari audit ini.
