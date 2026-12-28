@@ -499,3 +499,27 @@ Video: `g_sGPdnzSQ8`, 11:33, terbit 10 Des 2026, ±89 ribu penayangan saat diaud
 - **Satu topik ranking = satu video padat**, bukan 2–3 video klip sehari. Judul hook berangka tetap, kalimatnya bergiliran format agar tidak templat.
 - **Produksi gratisnya sudah ada:** riset tren + verifikasi fakta + renderer Geography/aset bersama + narator Gadis menggantikan GoMotion; tidak perlu tool berbayar, tidak perlu klip orang lain.
 - Uji satu video ranking fakta lawan patokan tetap menonton minimal 60% sebelum diteruskan, sama seperti tipe baru lain; Geography tetap format utama.
+
+### Audit Marcus YT Shorts "Cara Saya Membuat Shorts Komentar VIRAL Hanya Menggunakan AI" (28 Des 2026)
+
+Video: `YYnLgnO359A`, 10:20, terbit 27 Des 2026, ±2,1 ribu penayangan saat diaudit. Dibedah tool transkrip `--bahasa en-orig`: 1.881 kata, 19 paragraf. **Video jualan yang sama dengan audit ranking Marcus sebelumnya**, tiga lapis: (1) tool GoMotion AI, (2) situs jual channel tua/pre-monetisasi ytachannels.com, (3) program privat ytaempire.com "sisa 7 kursi", ditambah tautan proxy di deskripsi. Penting: "commentary Shorts" di sini bukan tangkapan layar komentar penonton, melainkan narasi komentar di atas klip viral orang lain (contohnya klip iShowSpeed dan cuplikan pertandingan NBA).
+
+**Format dan alur kerja yang diajarkan:**
+1. Beli channel tua 2006–2009, idealnya pre-monetisasi, demi "trust" 50% dan lolos penjara 0 penayangan; klaimnya channel tua 20 tahun lebih dipercaya algoritma dan sudah lolos review manusia.
+2. Buka GoMotion niche commentary, topik boleh dikosongkan agar AI memilih topik viral sendiri, durasi otomatis, pilih suara dan bahasa, satu klik generate.
+3. Agen AI mencari klip viral di internet, menulis naskah komentar, voiceover, mengedit, menambah panah/lingkaran/transisi/takarir/SFX/musik, lalu render. Kreator tidak merekam, tidak memilih klip, tidak menulis apa pun.
+4. Contoh hasil: komentar atas klip streamer dan momen NBA, format seragam, diulang di banyak channel/niche.
+
+**Klaim penghasilan — promosi, bukan bukti:** $12.500/bulan, 100 juta penayangan/28 hari, 8 juta dalam 48 jam, naik 2 juta ke 7 juta penayangan/hari, channel pembanding 8 juta subscriber yang "kemungkinan $5.000–10.000 per Short", program privat mengklaim $60.000/bulan. Layar statistik ditunjukkan sekilas dan tidak bisa diaudit; angka channel orang lain perkiraan penayangan publik × tarif andaian. Tarif Shorts Indonesia jauh di bawah andaian itu. Yang terbukti cuma format komentar atas klip viral bisa berpenayangan besar di channel yang sudah besar.
+
+**Risiko — ini inti auditnya, lebih berbahaya dari ranking:**
+- **Hak cipta klip:** klip streamer, cuplikan NBA, dan klip viral lain adalah karya pemiliknya. Narasi AI + panah/lingkaran tidak otomatis jadi penggunaan wajar, apalagi klipnya inti tontonan dan diproduksi massal untuk uang. Pemilik bisa klaim Content ID, membagi/mengambil pendapatan, atau takedown; tiga teguran hak cipta bisa menghapus channel. Tangkapan layar komentar penonton pun sama: teks dan avatar orang lain, jangan dipakai tanpa izin/konteks komentar asli.
+- **Konten digunakan ulang + tidak autentik:** kebijakan resmi menilai apakah kreator menambah nilai berarti dan apakah channel produksi massal generik. Satu klik AI yang memilih klip, naskah, dan edit sendiri, diulang format sama di banyak channel, adalah pola persis yang didemonetisasi se-channel (audit Nizerpedia, One Person Business, Everygen, Marcus ranking). "Sudah ada komentarnya" bukan jaminan lolos; komentar generik AI atas klip orang lain tetap bisa dinilai tidak autentik.
+- **Beli channel tua/pre-monetisasi + proxy:** jual beli channel melanggar ketentuan YouTube, monetisasi bisa dicabut dan channel dihentikan; riwayat teguran channel lama ikut terbawa. "Trust score" bukan istilah resmi. Proxy untuk menyamarkan lokasi/akun menambah risiko. Untuk Kings garis merah sama seperti audit ranking: Hozin Wate dibangun sendiri, tidak beli akun, tidak proxy.
+- **Klaim ambang 2027 dipakai menekan beli:** benar syarat YPP naik 1 Feb 2027 (terverifikasi audit One Person Business), tapi itu bukan alasan membeli channel; kejar ambang dengan channel sendiri sebelum tanggal itu.
+
+**Yang bisa diterapkan ke Hozin Wate secara aman dan gratis — teknik komentarnya, bukan klipnya:**
+- **Komentar atas visual sendiri:** narasi Gadis mengomentari peta satelit, render balok/kartun, dan aset bersama buatan sendiri, dengan panah/lingkaran penunjuk detail yang ditanam lalu dibayar (kerangka Kisah Investor). Ini commentary sah karena visual dan naskahnya asli.
+- **Penunjuk visual sinkron kata:** panah/lingkaran menyorot detail persis saat narasi menyebutnya; sejalan aturan visual sinkron dari audit Everygen dan tes mute.
+- **Satu klik versi Kings sudah ada gratis:** pipeline_konten_auto + riset tren + verifikasi fakta + renderer sendiri + narator Gadis menggantikan GoMotion, bedanya topik dan fakta dipilih serta diverifikasi, bukan diserahkan ke agen pencari klip.
+- **Format komentar atas momen sendiri** (live bakso/gameplay Kings sendiri, dengan izin bila ada orang lain) boleh diuji satu video lawan patokan tetap menonton 60%; klip orang lain dan tangkapan layar komentar orang lain tidak dipakai.
