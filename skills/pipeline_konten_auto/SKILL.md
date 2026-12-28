@@ -130,3 +130,14 @@ python3 ~/workspace/tools/transkrip/transkrip.py "URL" --mode struktur
 ```
 
 Keluaran `<judul>-bersih.txt` dan `<judul>-struktur.md` di `~/workspace/tools/transkrip/hasil/`. Kerangkanya yang dipakai, isinya dibuang; naskah Kings selalu topik baru hasil riset sendiri, lalu uji anti-templat sebelum render.
+
+## Pelajaran swarm Everygen AI (28 Des 2026)
+
+Dari audit video `QlmEhlADiG8` (iklan plugin EveryGen; angka $1.700/hari perkiraan pihak ketiga, bukan bukti penghasilan channel yang dibangun): pola swarm-nya ditiru gratis dengan subagent paralel yang sudah ada, tanpa layanan berbayar.
+
+- **Peran paralel wajib**: riset topik, verifikasi fakta, naskah, render/visual, suara+takarir, paket hook, dan satu **pemeriksa akhir** yang menonton hasil jadi dan menolak/menyuruh perbaiki sebelum sampai ke Kings. Percobaan swarm tanpa peran-peran ini di video itu gagal total.
+- **QC visual sinkron narasi**: tiap kalimat narasi baru, layar harus sudah menunjukkan hal yang disebut; layar tidak berubah lebih dari sekitar 2 detik saat narasi pindah topik = gagal, perbaiki dulu.
+- **Tes mute**: cerita harus utuh dipahami tanpa suara (takarir besar, hook visual detik pertama).
+- **Twist ditunggu**: payoff di akhir yang membuat penonton bertahan, sesuai kerangka Kisah Investor untuk semua tipe.
+- **Yang menang diulang tipenya, bukan videonya**: dilarang membuat ulang video yang sama dengan variasi kecil dan dilarang memakai klip viral orang lain sebagai bahan utama; isi selalu riset/buatan sendiri agar tidak kena konten digunakan ulang/tidak autentik dan hak cipta.
+- EveryGen, Claude berbayar, atau plugin sejenis tidak dipasang tanpa izin eksplisit Kings; suara Gadis, musik sintetis, dan renderer sendiri menggantikan perannya.

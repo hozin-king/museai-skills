@@ -448,3 +448,30 @@ Video: One Person Business, "YouTube's NEW Rules Are KILLING Faceless Channels (
 - Karena penilaian se-channel, video lama yang templat/campur ikut terbaca reviewer; ini alasan tambahan audit fondasi berkala, tapi penghapusan/private video lama tetap hanya atas perintah Kings.
 - Kejar ambang sebelum 1 Feb 2027 dengan rangkaian yang sudah jalan (Geography terjadwal, format uji, live), bukan panik ganti niche: target masuk YPP jalur jam tayang 4.000 sebelum naik 8.000, atau jalur Shorts 10 juta sebelum naik 20 juta; angka persis kemajuan dibaca dari Studio, bukan dari video mana pun.
 - Penanda AI tetap diurus Kings sendiri; tidak ada persona AI ahli topik sensitif di channel ini; fakta bencana/perang disampaikan edukatif dengan konteks, sesuai pedoman ramah pengiklan bagian 8.
+
+### Audit Everygen AI "AI Swarm Membangun Channel Tanpa Wajah $1.700/Hari dalam 1 Jam" (28 Des 2026)
+
+Video: `QlmEhlADiG8`, dibedah tool transkrip `--bahasa en-orig`: 2.942 kata, 30 paragraf. Isinya tantangan swarm agen Claude membangun channel Shorts klip cerita dalam 1 jam; percobaan pertama gagal, lalu berhasil setelah memasang plugin EveryGen/Avergen. **Ini pada dasarnya iklan produknya**: tautan plugin di deskripsi, rekomendasi paket Pro tahunan $19/bulan, dan seluruh alur dirancang agar alat berbayar itu jadi pahlawannya. Angka penghasilan di bawah bahan promosi, bukan bukti.
+
+**Klaim penghasilan — jangan ditelan mentah:**
+- Channel contoh $50 ribu/bulan ($1.700/hari), Mindova $97 ribu/bulan, 5 PM $16 ribu/bulan, Tail Tale 200 juta penayangan/28 hari, satu Short bayi 300 juta penayangan = $40 ribu lebih. Semua perkiraan pihak ketiga dari penayangan publik dikali tarif diasumsikan sekitar $0,15 per 1.000 penayangan Shorts; tidak ada data Studio/AdSense yang ditunjukkan. Tarif Shorts sangat bervariasi menurut negara penonton dan niche; angka Indonesia jauh di bawah tarif AS. Judul "$1.700/hari" bukan penghasilan channel yang dibangun di video — channel barunya bahkan belum tayang, hanya dijadwalkan. Jadi yang terbukti cuma 5 video selesai dibuat, bukan uangnya.
+- "5 video sehari = $750/hari, monetisasi 4 hari" adalah hitungan andaian bila tiap video 1 juta penayangan; kebanyakan Shorts tidak mencapai itu (channel Kings sendiri patokannya penjara 1 ribu). Syarat monetisasi yang disebut (1.000 subscriber + 20 juta penayangan Shorts 90 hari) adalah ambang baru mulai 1 Feb 2027, bukan ambang berlaku saat video dibuat; lihat audit One Person Business.
+- Biaya "$1,30/hari" menyembunyikan bahwa 94% kuota paket $20 habis dalam 1 jam dan kredit EveryGen terbatas; ritme 5/hari berkelanjutan tidak dibuktikan.
+
+**Cara swarm-nya — bagian yang masuk akal:**
+1. Riset paralel: 10 agen mencari channel sejenis, agen lain memverifikasi, 56 ditemukan 25 lolos. Ini persis pola subagent paralel Kings.
+2. Bedah video viral vs gagal di 8 channel terbaik menghasilkan 3 aturan: twist yang ditunggu sampai akhir, cerita paham dalam keadaan mute, dan video yang meledak dibuat ulang variasinya beberapa minggu kemudian.
+3. Topik dipilih dari data: orang tua vs anak saling mengakali, diklaim 2,5 miliar penayangan setahun; 5 klip yang belum dipakai channel besar.
+4. Editing paralel per peran: satu agen potong klip, satu khusus detik pertama, satu suara, satu takarir, satu anti-bosan, satu pemeriksa akhir yang menyuruh agen lain memperbaiki. Percobaan tanpa peran-peran ini gagal: suara seperti Siri, musik tidak nyambung, 9 detik layar tidak berubah padahal narasi sudah pindah topik.
+5. Hasil akhir: klip 2,5 menit dipadatkan jadi 20 detik terbaik, panah merah detik pertama, takarir besar, visual selalu sinkron dengan kata narasi, cerita utuh tanpa suara.
+
+**Aturan YouTube yang disebut — setengah benar, berbahaya bila ditiru mentah:**
+- Kutipannya benar arahnya: konten unduhan/salinan tanpa modifikasi berarti tidak bisa dimonetisasi; cuplikan orang lain yang diedit dengan alur cerita dan komentar bisa. Tapi video menyimpulkan "YouTube dengan senang hati membayar" — itu lompatan. Kebijakan konten digunakan ulang dan konten tidak autentik menilai se-channel; klip viral orang lain + narasi AI massal 5x sehari adalah pola persis yang didemonetisasi (lihat audit Nizerpedia dan One Person Business). Hak cipta klipnya juga tidak dibahas sama sekali: pemilik klip bisa klaim/takedown kapan pun.
+- Membuat ulang video yang sama dengan variasi kecil (pelayan pacar lalu pacar perempuan) adalah daur ulang yang dilarang aturan Kings sendiri; yang boleh diulang tipe dan strukturnya, bukan isi yang sama.
+- Penanda AI tidak dibahas; untuk Kings tetap ia urus sendiri.
+
+**Yang diterapkan ke pipeline Kings tanpa layanan berbayar:**
+- Swarm = subagent paralel yang sudah ada: riset tren, verifikasi fakta, naskah, render, paket hook, pemeriksa akhir. Peran pemeriksa akhir (QC yang menolak dan menyuruh perbaiki sebelum Kings melihat) wajib ada di pipeline_konten_auto.
+- Tiga aturan viralnya sudah sejalan standar Kings: twist/payoff ditunggu (kerangka Kisah Investor), tes mute (takarir besar, visual sinkron kata), dan yang menang diulang tipenya dengan topik baru — bukan videonya didaur ulang.
+- Visual sinkron narasi: tiap kalimat baru, gambar di layar harus sudah menunjukkan hal itu; layar diam lebih dari sekitar 2 detik saat narasi pindah topik = gagal QC.
+- EveryGen/Claude berbayar tidak dipakai tanpa izin Kings; suara Gadis, musik sintetis, dan renderer sendiri sudah menggantikan peran plugin itu.
