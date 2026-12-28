@@ -1797,3 +1797,108 @@ Kesimpulan: ambil disiplin konsistensi, kesabaran video lama, dan
 fondasi penonton setianya; tolak banjir upload, remix, dan acak jumlah
 demi menghindari bot. Untuk Hozin Wate, 2 video daging semua mengalahkan
 8 video templat.
+
+## Audit Ethan "I Studied 260 Demonetised Niches" (29 Des 2026)
+
+Sumber: https://www.youtube.com/watch?v=bXf_NR0CrLM, channel Ethan,
+8:04, ditranskrip tool sendiri bahasa asli en-orig (1.294 kata,
+13 paragraf). Kings minta dipahami dan dijadikan skill untuk
+Hozin Wate.
+
+Isi videonya: ia membaca 265 balasan publik tim dukungan YouTube
+kepada 260 kreator yang didemonetisasi, 20 Nov–3 Des. Kata yang
+paling sering muncul bukan reused content, melainkan:
+
+- **Repetitive (138 balasan)**: video sendiri yang mirip satu sama
+  lain. Contohnya channel penggemar Star Trek buatan tangan enam
+  tahun tetap ditolak bandingnya dalam dua jam, karena yang dinilai
+  bukan siapa yang membuat, melainkan apa yang didapat penonton di
+  seluruh channel. Substansi tiap video harus berbeda nyata, bukan
+  hanya gambar atau suaranya. Gambar tangan pun bisa templat kalau
+  ceritanya sama tiap minggu.
+- **Unsatisfying / off-putting (109)**: thumbnail menjanjikan sesuatu
+  yang tidak dibayar videonya, atau video hanya ada untuk mengejutkan.
+  Channel bisa sepenuhnya orisinal dan tetap kena label ini.
+- Reused content hanya 14, mass-produced 8. Jadi nasihat umum soal
+  klip orang lain adalah masalah kecil di sampel ini; masalah
+  besarnya video sendiri yang terlihat seperti templat.
+- Tidak satu pun dari 265 balasan menyebut video tertentu. Tinjauan
+  menilai channel: topik utama, video terlaris, video terbaru, judul,
+  thumbnail, halaman tentang. Berhenti mencari satu video yang salah.
+- Format yang disebut YouTube sendiri berisiko apa pun cara
+  membuatnya: cerita sama ganti nama, daftar fakta di atas gambar
+  stok 3x sehari, kutipan di atas satu klip berulang, kompilasi tanpa
+  tambahan, klip orang lain ditempel, suara membacakan artikel/post
+  bukan tulisan sendiri, penyelamatan rekayasa yang sama berulang,
+  bencana palsu ditampilkan sebagai nyata, trailer palsu, karakter AI
+  memberi nasihat medis/keuangan/hukum. Kalau ide masuk daftar itu,
+  ganti idenya; edit yang lebih baik tidak memperbaikinya.
+- 15 kreator dipulihkan di dua minggu yang sama, sekitar 220 ditinjau
+  ulang dan tetap ditolak. Dari 11 channel yang ia cek: tidak satu
+  pun menampilkan wajah, 4 terbuka memakai AI, 10 dari 11 membahas
+  subjek berbeda di tiap upload. Pola judul boleh sama, subjeknya
+  yang berubah. Video ke-11 tentang sesuatu yang bukan video ke-10.
+- Kesimpulan dia: niche bukan risikonya, cara membuatnya yang
+  berisiko — bentuk naskah sama, janji sama, video sama judul baru.
+  Niche penting untuk alasan lain: topik harus punya cukup cerita
+  nyata supaya tidak perlu mengulang satu pun. Waktu yang dihemat
+  alat dipakai untuk memilih topik sendiri, menulis/mengetatkan
+  naskah, membaca komentar; produksi (gambar, suara, edit) boleh
+  diserahkan ke alat, berpikirnya tidak.
+
+Catatan jujur: sampelnya kreator yang bertanya di publik dan dijawab,
+bukan semua channel yang dipotong; angka paten Google yang ia sebut
+adalah tafsirnya, bukan prosedur resmi yang diumumkan. Ujung videonya
+promosi alat riset niche BuildTubber miliknya — tidak dibeli, tidak
+dipakai; riset topik kita alat sendiri (riset_topik_tren).
+
+Yang benar dan sudah kita jalankan:
+- **Substansi berbeda tiap video.** Isi yang sudah tayang tidak
+  didaur ulang (aturan Kings), tipe dan aset boleh dipakai ulang,
+  subjek selalu baru: Danau Nyos, Point Nemo, Danau Ranau, Diomede,
+  Bir Tawil, 7 Tempat, 10 Raksasa — video berikutnya tentang sesuatu
+  yang bukan video sebelumnya. Ini persis garis 10 dari 11 channel
+  yang dipulihkan.
+- **Janji thumbnail dibayar lunas.** Hook bikin penasaran boleh,
+  membingungkan jangan (koreksi Kings soal "10 Raksasa Indonesia");
+  payoff dibayar di gerbang storytelling + berhenti scroll. Itu
+  penawar langsung label unsatisfying.
+- **Bukan daftar format berisiko.** Kita bukan daftar fakta gambar
+  stok, bukan membacakan artikel orang, bukan kompilasi tempel:
+  riset sendiri, fakta terverifikasi, citra satelit Esri asli
+  berlisensi jelas, terrain 3D, narasi tulisan sendiri.
+- **Berpikir tidak diserahkan ke alat.** Topik dipilih dari audit
+  menyeluruh + riset tren + bank referensi ATM, naskah storytelling
+  satu kalimat cerita, gerbang ganda minimum 85/100 sebelum render.
+- **Faceless dan AI bukan vonis.** Sejalan audit Setiap Hari Belajar
+  tipe 3: yang dinilai hasil akhir dan nilai orisinalnya.
+
+Yang ditolak / dijaga untuk Hozin Wate:
+- **Jadwal 2x sehari pagi-sore (video panjang + Shorts) tidak boleh
+  menggerus substansi.** Risiko terdekat kita persis kata terbanyak
+  di data ini: repetitive. Zoom satelit + suara Gadis sama + rangka
+  countdown berulang dengan subjek diganti saja adalah templat di
+  mata peninjau. Penawarnya wajib jalan tiap putaran: hook dan rangka
+  digilir, kamera/visual dibedakan nyata (orbit 3D, intro hook lalu
+  salam), uji tukar judul/thumbnail, dan topik dipilih karena
+  ceritanya beda, bukan karena slot kosong. Kalau gerbang mutu tidak
+  lulus, slot dilewati — kualitas channel utama di atas kuantitas
+  (aturan Kings), dan audit YOUTUBER DESA menunjukkan volume tidak
+  menjamin sebaran.
+- **Mencari satu video penyebab** bila nanti ada masalah monetisasi:
+  yang diaudit seluruh channel (video terlaris, terbaru, judul,
+  thumbnail, tentang), sesuai prosedur cek mandiri yang sudah ada.
+- **Membeli alat riset niche berbayar** dari video promosi: layanan
+  berbayar wajib izin Kings, dan alat riset sendiri sudah jalan.
+
+Aturan baru dicatat dari audit ini — cek repetitive pra-render,
+pasangan uji tukar judul/thumbnail: sebelum render, jawab tertulis
+"satu hal yang hanya ada di video ini dan tidak ada di video
+sebelumnya" (subjek, taruhan, atau payoff-nya). Kalau jawabannya
+hanya nama tempat/angka yang diganti, rombak rangkanya dulu. Cek ini
+masuk gerbang anti-templat di audit pra-produksi pipeline.
+
+Kesimpulan: menguatkan arah Kings — faceless AI tipe 3 dengan
+substansi baru tiap video. Ambil data repetitive/unsatisfying dan
+garis subjek-berubahnya, tolak promosi alatnya, dan jaga jadwal
+2x sehari supaya tidak berubah jadi templat.
