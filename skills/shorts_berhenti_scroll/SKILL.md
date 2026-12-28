@@ -200,3 +200,53 @@ membayar apa pun, melewati dalam sedetik), jadi pelajaran Danny Why tidak pernah
 mengorbankan isi. Target putaran adalah anak tangga berikutnya (tetap menonton ≥60%, lalu
 penayangan naik kelas), bukan speedrun viral; video datar diperbaiki satu variabel di
 topik berikutnya, tidak dihapus-upload ulang.
+
+## Rangka mekanisme + tugas hitung kedua (bedah Dramapendek ekskavator, 28 Des 2026)
+
+Kings menilai bagus Shorts Dramapendek "Kenapa Ekskavator Bisa Berputar 360
+Derajat Tanpa Selangnya Melilit?" (`hAWCVX1pSZY`, transkrip tool sendiri 229
+kata). Dibedah dengan trik Isaac: rangka disimpan, isi dibuang, tidak ada
+kalimat yang disalin. Bedah lengkap + contoh konsep kita di
+`~/workspace/konsep-konten/struktur-ekskavator-dramapendek.md`.
+
+Rangkanya, untuk topik "bagaimana bisa" bermekanisme tersembunyi:
+
+1. **Hook aksi menghitung:** dibuka di tengah aksi tokoh menghitung sesuatu
+   dengan serius, tanpa penjelasan. Perilaku aneh yang belum dijelaskan
+   menghentikan scroll lebih baik daripada pertanyaan pembuka.
+2. **Kesalahpahaman tokoh = intuisi penonton:** tokoh membuat catatan/ritual
+   karena yakin ada masalah. Penonton yang berpikir sama ingin tahu siapa
+   yang benar.
+3. **Konflik dua sisi:** masalah dirumuskan dua bagian berlawanan (atas
+   berputar vs bawah diam). Intuisi penonton divalidasi dulu — kalau
+   disambung langsung, tebakan tokoh memang benar.
+4. **Mekanisme tersembunyi di titik temu:** satu komponen di pusat konflik
+   yang selama ini tidak terlihat, ditunjukkan bergerak, bukan cuma disebut.
+5. **Eskalasi rincian:** satu lapisan lagi sesudah jawaban utama (banyak
+   jalur, masing-masing berperapat) menaikkan "kok bisa" jadi "kok bisa
+   serapi itu".
+6. **Payoff callback benda awal:** catatan/benda hook dicoret atau dibayar
+   visual, tanpa ceramah penutup.
+7. **Loop tugas hitung kedua:** pertanyaan akhir menghitung unsur lain yang
+   dari tadi tampil tapi tidak diperhatikan. Memaksa tonton ulang dan
+   memancing komentar jawaban — loop berupa tugas, bukan kalimat menyambung.
+
+Aturan pakainya:
+
+- Unsur hitung kedua ditanam sejak awal tanpa diumumkan, tampil cukup jelas
+  dan **adil dihitung ulang** dari video sendiri; jawabannya bisa dicek
+  penonton. Pertanyaan hitung digilir, tidak sama persis antar-video.
+- Tokoh orang ketiga bernama yang salah kaprah kecil adalah variasi sehat
+  dari POV orang kedua kita dan anti-templat; penjelasan mekanisme terasa
+  cerita, bukan kuliah.
+- Judul rumus "Kenapa X bisa Y tanpa Z?" hanya bila isi benar-benar membayar
+  mekanisme yang dijanjikan; rumus judul tetap digilir.
+- Rangka ini boleh lebih panjang dari 25–35 detik bila tiap beat membuka
+  pertanyaan baru; beat tanpa pertanyaan baru tetap dipotong.
+- Digilir dengan rangka lain (Kisah Investor, Last Soul 1 menit, peringkat
+  fakta); tidak dua video berturut-turut rangka dan pertanyaan hitung sama.
+- Contoh konsep kita struktur sama topik beda sudah disiapkan: Kelimutu tiga
+  warna (Geography), kereta belok tanpa setir (Mi Short), pulau di dalam
+  danau di dalam pulau (Geography), sepeda tegak saat jalan (Kampung
+  Kompas). Fakta tiap konsep diverifikasi ulang sebelum produksi, dan
+  produksi tetap lewat audit menyeluruh pra-produksi + gerbang mutu di atas.
