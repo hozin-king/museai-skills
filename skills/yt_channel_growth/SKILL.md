@@ -212,3 +212,82 @@ Kings meminta hasil audit beberapa video YouTube pada 28 Des 2026 dijadikan atur
   - **Siap diaudit reviewer**: simpan jejak riset tiap video (sumber fakta, paket hook, berkas produksi) supaya orisinalitasnya bisa ditunjukkan bila channel ditinjau untuk monetisasi.
   - **Syarat YPP dikejar dengan rangkaian konsisten**: format terbukti diulang dengan sudut baru dan live terjadwal, bukan jalan pintas; angka syarat yang berlaku dibaca dari Studio, bukan dari video audit.
   - Penanda AI tetap diurus Kings sendiri dan tidak disentuh, sesuai aturan Kings di atas.
+
+## 8. Daftar risiko resmi untuk channel Hozin Wate (sumber YouTube Help, dicek 28 Des 2026)
+
+Kings meminta dicari hal-hal berbahaya lain untuk channel-nya dari sumber resmi. Daftar ini dari halaman resmi YouTube Help, bukan klaim video. Aturan Kings tetap berlaku di atasnya: semua hook tapi jujur, upload private dulu, penanda AI diurus Kings sendiri, jangan pernah menghentikan live.
+
+### Teguran Pedoman Komunitas
+- Pemicu: konten, komentar, tautan, postingan, atau thumbnail melanggar Pedoman Komunitas (berlaku juga untuk konten private/tidak publik).
+- Akibat: pelanggaran pertama biasanya peringatan (pelatihan kebijakan opsional membuat peringatan berakhir setelah 90 hari); teguran pertama membekukan upload, live, jadwal publik, Premiere, dan thumbnail kustom selama 1 minggu; teguran kedua 2 minggu; 3 teguran dalam 90 hari channel dapat dihapus permanen. Menghapus konten tidak menghapus teguran.
+- Hindari: cek tiap video, thumbnail, deskripsi, dan komentar tersemat sebelum publik; balasan komentar ke haters tetap tegas berkelas, tidak kasar, karena komentar channel sendiri juga kena aturan.
+
+### Teguran hak cipta
+- Pemicu: memakai musik, klip, gambar, atau aset orang lain tanpa hak; pemilik mengajukan permintaan penghapusan sah. Klaim Content ID berbeda dari teguran, tapi klaim bisa memblokir atau mengambil pendapatan video.
+- Akibat: konten dihapus; teguran berakhir 90 hari bila Kursus Hak Cipta selesai; 3 teguran hak cipta dalam 90 hari akun dan channel terkait dapat dihentikan dan tidak bisa membuat channel baru.
+- Hindari: musik hanya buatan sendiri, bebas lisensi jelas, atau dari pustaka YouTube; peta satelit pakai sumber berlisensi dengan atribusi (Esri seperti sekarang); jangan pakai klip film/anime/game orang sebagai isi utama; simpan bukti lisensi tiap aset di berkas produksi.
+
+### Konten tidak autentik (inauthentic content, dulu konten berulang)
+- Pemicu: video produksi massal, generik, berulang, terlihat dibuat dari templat; karakter di situasi sama dengan hasil sama berulang; slideshow gambar/teks bergulir dengan narasi minim; video AI dari templat generik tanpa wawasan sendiri. Sejak 15 Juli 2025 namanya inauthentic content, dinilai dari channel secara keseluruhan.
+- Akibat: ditolak atau dicabut dari Program Partner YouTube (demonetisasi), meski tanpa strike.
+- Hindari: format boleh diulang, isi pokok tiap video harus berbeda nyata dan bernilai kreatif/edukasi; riset dan sudut unik Kings tiap video (Geography tempat baru, horor pamali baru, cerita balok alur baru); jangan produksi massal video mirip dalam jumlah besar.
+
+### Konten yang digunakan ulang (reused content)
+- Pemicu: mengunggah ulang materi dari YouTube/sumber lain tanpa komentar orisinal berarti, modifikasi substansial, atau nilai edukasi/hiburan; kompilasi klip, video pendek dari media sosial lain, kumpulan lagu. Berlaku meski ada izin pemilik, dan terpisah dari hak cipta.
+- Akibat: monetisasi dicabut dari seluruh channel bila reviewer tidak jelas melihat konten itu buatan Kings.
+- Hindari: semua visual dan naskah dibuat sendiri; materi pinjaman hanya pendukung kecil dengan narasi dan sudut Kings yang dominan; konten yang sudah dipakai di channel tidak didaur ulang apa adanya.
+
+### Clickbait dan metadata menyesatkan (kebijakan spam)
+- Pemicu: judul, thumbnail, atau deskripsi yang secara jahat menyesatkan, menjanjikan isi yang tidak ada di video.
+- Akibat: konten dihapus dan peringatan/teguran; monetisasi bisa ditangguhkan.
+- Hindari: hook kuat tapi jujur; angka di judul Geography/horor harus fakta yang benar-benar dibahas; thumbnail dari frame video sendiri, bukan gambar mengejutkan yang tidak muncul.
+
+### Spam dan praktik menyesatkan
+- Pemicu: manipulasi engagement (bot, sub4sub, imbalan like/subscribe), engagement palsu, spam komentar, produksi massal otomatis/AI volume tinggi dengan perubahan minim, konten scraped, penipuan, pengalihan keluar platform untuk materi terlarang, menghindari deteksi.
+- Akibat: monetisasi ditangguhkan, konten dihapus, teguran, sampai channel/akun dihentikan. Tiga teguran 90 hari channel dapat dihentikan.
+- Hindari: ajakan like/komentar/subscribe biasa boleh; jangan beli views/subscriber, jangan sub4sub, jangan komentar promosi berulang di channel orang; komentar tersemat pemancing diskusi yang wajar saja; kecepatan produksi tidak berubah jadi banjir video mirip.
+
+### Engagement palsu dan peniruan identitas
+- Pemicu: meniru orang/channel lain, memakai AI meniru suara/wajah orang agar terlihat miliknya; menaikkan views/like/komentar secara artifisial, termasuk viewbotting live.
+- Akibat: konten dan channel dapat dihentikan dan dihapus.
+- Hindari: narasi Gadis adalah suara sintetis umum, bukan meniru orang nyata; jangan buat persona menyerupai kreator/orang terkenal; live bakso interaktif tumbuh dari penonton asli, tanpa bot penonton.
+
+### Konten berbahaya dan kekerasan grafis
+- Pemicu: mendorong aktivitas berbahaya/ilegal berisiko luka serius; tantangan berbahaya, prank mengancam; kekerasan berdarah untuk mengejutkan/menjijikkan, mayat, cairan tubuh, penyiksaan; fiksi/dramatisasi tanpa konteks jelas bahwa itu fiksi.
+- Akibat: konten dihapus dan teguran, atau dibatasi usia bila konteks edukasi/dokumenter cukup.
+- Hindari: horor siluet lampu minyak dan pamali tetap atmosfer, bukan gore; fakta bencana Geography (misalnya Danau Nyos) disampaikan edukatif tanpa gambar korban grafis; gameplay kekerasan biasa umumnya aman, montase kekerasan berlebihan sebagai fokus dihindari; jangan ajak penonton meniru pamali berbahaya atau tantangan apa pun.
+
+### Kebijakan Shorts dan monetisasi Shorts
+- Pemicu: Shorts tidak orisinal (klip film/TV tanpa edit, unggah ulang kreator lain, kompilasi tanpa konten orisinal), Shorts melanggar ramah pengiklan, Shorts lebih dari 1 menit berisi konten terklaim musik.
+- Akibat: views tidak dihitung untuk bagi hasil, Shorts diblokir/tidak memenuhi syarat monetisasi; kebijakan channel secara keseluruhan tetap berlaku.
+- Hindari: Shorts selalu orisinal buatan sendiri; musik buatan sendiri/bebas lisensi; durasi feed 25-35 detik sesuai pola channel juga menjauh dari masalah klaim musik panjang.
+
+### Live streaming
+- Pemicu: pelanggaran Pedoman Komunitas saat live (ucapan, visual, musik berhak cipta di latar, chat yang dibiarkan), viewbotting, tautan terlarang di deskripsi/chat.
+- Akibat: teguran sama seperti video; teguran pertama membatasi live 7 hari, kedua 14 hari; live bisa dihentikan YouTube dan arsipnya dihapus. Catatan: Dosis tidak pernah menghentikan live Kings; risiko ini dicegah dari persiapan, bukan memutus live.
+- Hindari: musik latar live hanya bebas lisensi/buatan sendiri; moderator/filter kata chat aktif untuk spam dan ujaran kebencian; judul/deskripsi/thumbnail live hook jujur; tautan Saweria sah dan relevan.
+
+### Komentar
+- Pemicu: komentar channel sendiri berisi pelecehan, ujaran kebencian, spam, tautan terlarang; membiarkan komentar penonton yang melanggar tanpa moderasi juga merugikan channel.
+- Akibat: komentar dihapus, teguran ke channel untuk komentarnya sendiri, fitur komentar bisa dibatasi.
+- Hindari: balas haters bertahap tegas berkelas lalu mode serius, terakhir sembunyikan/blokir; jangan balas dengan kata kasar atau serangan pribadi; saring komentar spam/judi/tautan mencurigakan.
+
+### Tautan eksternal
+- Pemicu: tautan ke pornografi, malware, phishing, akses ilegal konten berbayar/game/software, judi tidak bersertifikat, penipuan; termasuk URL ditulis di video, disamarkan, atau diarahkan lisan.
+- Akibat: tautan atau konten dihapus, teguran untuk pelanggaran berat, 3 teguran channel dihentikan.
+- Hindari: deskripsi hanya tautan sah Kings (Saweria https://saweria.co/hozinking dan domain sendiri yang bersih); jangan tautkan unduhan mod/APK bajakan, cheat, atau situs penambah subscriber; cek tautan lama di deskripsi video/gameplay lama saat audit fondasi.
+
+### Konten AI dan pengungkapan
+- Pemicu: konten AI realistis yang wajib diungkap tapi konsisten tidak diungkap: orang nyata tampak berkata/berbuat yang tidak dilakukannya, rekaman peristiwa/tempat nyata diubah, adegan realistis yang tidak terjadi, musik AI jadi fokus utama. Persona AI untuk topik sensitif (kesehatan, hukum, keuangan, politik) seolah ahli manusia tidak boleh dimonetisasi.
+- Akibat: label AI dipasang manual oleh YouTube, konten dihapus, atau ditangguhkan dari Program Partner. Mengungkap AI saja tidak membatasi penonton atau kelayakan monetisasi. Animasi non-realistis dan bantuan produksi (naskah/outline) tidak wajib diungkap menurut halaman resmi.
+- Hindari: penanda AI tetap diurus Kings sendiri sesuai keputusannya, Dosis tidak menyentuhnya; yang dijaga Dosis adalah isinya: tidak meniru orang nyata, tidak mengubah rekaman peristiwa nyata jadi seolah asli, peta Geography memakai citra satelit asli berlabel sumber, horor/animasi jelas fiksi, tidak ada persona AI ahli topik sensitif.
+
+### Pedoman ramah pengiklan
+- Pemicu: kata kasar di awal/sepanjang video, fokus darah/kekerasan/luka tanpa konteks, tema sangat seksual di judul/thumbnail, konten mengejutkan/menjijikkan, tindakan berbahaya, ujaran kebencian, narkoba, senjata api, isu kontroversial dan peristiwa sensitif. Berlaku untuk video, Shorts, live, thumbnail, judul, deskripsi, tag.
+- Akibat: pendapatan iklan terbatas atau tidak ada untuk video itu, meski tidak kena teguran.
+- Hindari: judul/thumbnail hook tanpa kata kasar dan tanpa gambar gore/seksual; horor jual atmosfer bukan kejutan menjijikkan; fakta kematian/bencana diberi konteks edukasi; gameplay kekerasan tidak diedit jadi montase sadis; bahasa narasi dan teks layar bersih.
+
+### Barang/jasa ilegal atau diatur dan penipuan
+- Pemicu: menjual/menautkan judi tidak bersertifikat, narkoba, dokumen palsu, data keuangan curian, skema cepat kaya, lowongan palsu.
+- Akibat: konten dihapus, teguran, channel dapat dihentikan untuk tautan kontak barang terlarang.
+- Hindari: tidak ada promosi judi/slot, investasi bodong, atau jual beli akun di video, live, deskripsi, dan komentar tersemat; komentar penonton berisi itu disembunyikan.
