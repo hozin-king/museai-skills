@@ -199,6 +199,36 @@ Bila Kings minta video dibuatkan sekalian (bukan hanya prompt), pakai jalur rend
   dan tidak ada teks yang menutupi takarir atau subjek peta; bila ada, hapus dari
   renderer dan render ulang sebelum dinyatakan selesai.
 
+**Garis rusak di tepian frame (teguran Kings 29 Des 2026, contoh Danau Hillier):**
+- Kings menemukan tepian kiri contoh Shorts investigasi Danau Hillier bergaris-garis
+  rusak dan menegur kenapa bisa terulang. Penyebabnya bukan tile satelitnya, tapi
+  renderer: crop kamera terlebar (0,085 derajat) di level z15 butuh 1981x3521 piksel
+  sedangkan mosaik tile cuma 1792x2816, lalu kekurangannya ditambal
+  `np.pad(mode="edge")` sehingga piksel tepian ditarik mendatar jadi garis rusak.
+  QC montase lama cuma mengambil tengah tiap adegan (fraksi 0,55), jadi momen
+  kamera terlebar di ujung adegan lolos dan video dinyatakan bersih padahal rusak.
+- **Dilarang menambal crop peta di luar mosaik** dengan `np.pad(mode="edge")`,
+  replikasi piksel tepian, atau tambalan sejenis. Mosaik tile wajib diperbesar
+  sampai menutup crop kamera terlebar di semua level yang dipakai; bila level
+  terpilih tidak menutup crop, turun ke level yang menutup atau berhenti keras
+  dengan pesan jelas sebelum render. Lebih baik sedikit lebih lembut daripada rusak.
+- **Preflight mosaik wajib sebelum render:** periksa semua posisi kamera tiap adegan
+  (termasuk awal dan akhir/ujung terlebar, disampel sepanjang gerakan kamera) dan
+  pastikan ada level tile yang menutup crop-nya. Gagal preflight = perbesar mosaik
+  dulu, jangan render.
+- **Montase QC wajib awal + tengah + akhir tiap adegan** (mis. fraksi 0,02/0,5/0,98),
+  bukan tengahnya saja, dan wajib dilihat mata memeriksa garis rusak di empat
+  tepian frame, teks atribusi bocor, dan elemen tenggelam di latar.
+- **QC otomatis garis tepian wajib sesudah render:** jalankan
+  `scripts/qc_garis_tepian.py video.mp4` (salinan kerja di
+  `~/workspace/geography-videos/qc_garis_tepian.py`). Detektor memeriksa strip
+  40 piksel di empat tepian tiap 0,5 detik; gagal bila baris/kolom strip nyaris
+  konstan (frac_flat > 0,70) padahal strip-nya beragam (std > 25) — tanda khas
+  tambalan edge. Terbukti menangkap video Hillier rusak (gagal t~13,0-18,5 detik
+  tepian kiri) tanpa menuduh panel blur-fill yang sah. QC gagal = video tidak
+  boleh dinyatakan selesai, perbaiki renderer lalu render ulang. Detektor ini
+  pelengkap montase mata, bukan penggantinya.
+
 ## Gerak anti-kaku (audit KreiiV, 28 Des 2026)
 
 Kings menunjuk video KreiiV "Sudah Banyak Keyframe, Kok Animasi Masih Kaku?"
