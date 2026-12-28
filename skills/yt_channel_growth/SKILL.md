@@ -1029,3 +1029,98 @@ kelas Shorts target US yang dikuliti Ferry Irwandi di Threads.
   (160 ribu views = Rp2,3 juta vs 2,1 juta Shorts = Rp367 ribu), mendukung uji
   video panjang Geography yang sedang berjalan dengan Shorts sebagai corong;
   retensi/watch time adalah metrik inti, sejalan target tetap menonton ≥60%.
+
+## Audit Arnas St "10 Hal yang JANGAN PERNAH Kamu Lakukan Setelah Mengunggah" (28 Des 2026)
+
+Sumber: https://www.youtube.com/watch?v=UI2v6vQLrAc — ditranskrip tool sendiri
+bahasa asli Inggris (`--bahasa en-orig`; transkrip id/en biasa tidak tersedia),
+3.433 kata, 36 paragraf. Kings minta diaudit untuk channel Hozin Wate.
+Konteks pembuatnya: channel faceless video panjang; klaim otoritasnya (14
+channel faceless, beberapa lewat 1 juta subscriber, satu video 27 juta views,
+channel 2 juta subscriber ditutup YouTube, kisah murid-muridnya) tidak
+terverifikasi, dan videonya bermuara promosi workshop mingguan gratisnya.
+Perlakukan sebagai pengalaman praktisi + corong jualan, bukan data resmi.
+
+**Sepuluh larangannya, dicocokkan dengan praktik kita:**
+
+1. **Jangan menonton video sendiri begitu tayang** (skip-skip cek = retensi
+   awal buruk dari penonton pertama). Kita: QC montase frame dari berkas
+   sebelum upload sudah jalan, tapi Kings/Dosis masih membuka video publik
+   untuk cek tampilan. Ia sendiri mengakui satu view tidak membunuh video;
+   risikonya akumulasi penonton pertama yang tidak menonton sungguhan.
+   **Diadopsi:** QC tuntas dari berkas; sesudah publik cukup cek Analytics,
+   jangan skip-watch video sendiri.
+2. **Jangan langsung publik** — upload unlisted/private dulu sampai versi HD
+   selesai diproses, sekalian isi metadata/end screen; set visibilitas
+   default bukan publik. Kita: **sudah lebih ketat** — upload pertama private,
+   publik/jadwal hanya atas persetujuan Kings, default upload tidak publik.
+   Lulus.
+3. **Jangan kirim tautan ke tim/grup 24 jam pertama** (penonton bukan niche,
+   pergi cepat, mengaburkan sinyal audiens). Kita: tidak menyebar tautan ke
+   grup; komentar tersemat bukan trafik eksternal. Lulus. Bagikan ke
+   keluarga/teman sesudah video menemukan penonton aslinya.
+4. **Jangan beli views / jangan biarkan orang mem-boost** (engagement palsu,
+   views dihapus sampai channel diterminasi; trafik eksternal tidak masuk
+   browse/suggested). Kita: tidak pernah. Lulus — sejalan audit Panji soal
+   botting dan keputusan clipper hanya di akun terpisah berizin.
+5. **Jangan ganti judul/thumbnail 48 jam pertama** (CTR dua kemasan tercampur
+   jadi satu angka, tidak bisa dibaca; sesudah 48 jam ganti satu variabel
+   saja dan catat tanggalnya; buat 2–3 varian sebelum publik). Kita:
+   **pernah melanggar** — Point Nemo diganti judul + thumbnail sekaligus
+   sekitar sejam sesudah publik saat baru 3 views, jadi datanya memang tidak
+   bisa dibandingkan bersih. Alasan saat itu kemasan jelas rusak (frame titik
+   kecil, tetap menonton 33,3%), dan untuk Shorts metrik utamanya tetap
+   menonton, bukan CTR browse seperti video panjangnya. **Diadopsi untuk
+   video panjang:** kunci kemasan 48 jam, lalu satu variabel + catat tanggal;
+   thumbnail video panjang 7 Tempat diganti saat masih private, itu cara
+   yang benar. Untuk Shorts, ganti kemasan dini hanya bila cacatnya jelas,
+   dan sadari datanya tercampur.
+6. **Jangan hapus video yang flop** (jam tonton publik hilang dari hitungan
+   monetisasi; video bisa ditemukan penonton berminggu-minggu kemudian).
+   Kita: Point Nemo yang datar dibiarkan publik — benar. Versi Bir Tawil
+   cacat yang dihapus adalah versi belum tayang yang memang rusak, bukan
+   flop publik; aturan Kings "versi cacat hapus, upload sesudah diperbaiki"
+   tetap berlaku untuk yang belum publik. **Diadopsi:** flop yang sudah
+   publik jangan dihapus/diprivatkan, pelajarannya masuk video berikutnya.
+   Ambang 1 Feb 2027 yang ia sebut (8.000 jam / 20 juta Shorts) sama dengan
+   catatan kelayakan kita.
+7. **Jangan potong video flop jadi Shorts untuk menyelamatkannya** (views
+   Shorts tidak menambah jam tonton; audiens Shorts dan video panjang beda
+   suasana; satu channel satu fokus). Kita: **arahnya terbalik dan disengaja**
+   — Shorts Geography format utama terbukti (Danau Nyos 56,4% tetap
+   menonton), video panjang uji coba sebagai corong jam tonton, dan jalur
+   monetisasi tercepat kita memang 10 juta views Shorts. Saran pisah channel
+   tidak diadopsi; yang diambil peringatannya: jangan mengira Shorts otomatis
+   menghidupkan video panjang, ukur konversi subscribernya, dan Shorts kita
+   selalu karya asli bertopik baru, bukan potongan daur ulang video panjang.
+8. **Jangan ganti niche/format sesudah satu video buruk** (data baru terbaca
+   sekitar video ke-10–20; yang biasanya salah kemasannya, bukan niche-nya).
+   Kita: Geography tetap format utama dan Point Nemo yang datar tidak membuat
+   kita pivot — benar. Uji satu video tipe lain yang disetujui Kings adalah
+   eksperimen terkendali dibandingkan patokan 60%, bukan ganti niche; grid
+   channel tetap dijaga tidak terbaca acak. **Diadopsi:** beri rangkaian
+   Geography kesempatan penuh sebelum menilai niche-nya.
+9. **Jangan upload ulang video yang sama** (tidak me-reset apa pun, membuang
+   views/komentar/jam tonton lama; dua video identik = konten repetitif/
+   tidak autentik saat peninjauan monetisasi). Kita: tidak pernah; konten
+   tidak didaur ulang, topik sama pun naskah dan visual baru. Lulus.
+10. **Jangan brief video berikutnya sebelum membaca angka** (tunggu 3–4 hari,
+    baca CTR = kemasan dan rata-rata durasi tonton = isi; CTR rendah tapi
+    yang klik betah = perbaiki kemasan, CTR bagus tapi pergi di 40 detik
+    pertama = intro tidak membayar janji thumbnail). Kita: cek jam pertama
+    dan audit pra-produksi sudah jalan, tapi itu lebih dini dari sarannya dan
+    sampelnya kecil (Danau Ranau 48,3% sampel awal) — rawan bereaksi
+    berlebihan. **Diadopsi dua tahap:** cek jam pertama hanya untuk kesehatan
+    (tayang benar, tidak cacat), keputusan perubahan dibaca sesudah 3–4 hari
+    (video panjang: CTR + rata-rata durasi; Shorts: tetap menonton + APV),
+    satu variabel diubah, dicatat di paket hook/log eksperimen.
+
+**Catatan kejujuran audit:** klaim penonton pertama menentukan nasib video
+masuk akal sebagai mekanisme uji sampel, tapi besar pengaruhnya tidak
+terbukti dan ia mengakuinya sendiri. Anekdot murid yang macet karena Wi-Fi
+hotel tidak stabil lemah sebab-akibatnya — koneksi upload buruk memperlambat
+proses, bukan terbukti menahan distribusi. Inti yang kokoh dan sejalan
+praktik kita: private dulu sampai HD siap, jangan beli views, jangan hapus
+flop publik, jangan upload ulang, kemasan diputuskan sebelum publik, dan
+angka dibaca sebelum mengubah apa pun. Yang tidak cocok untuk Hozin Wate:
+memisahkan Shorts dari channel utama — di sini Shorts justru mesin utamanya.
