@@ -213,6 +213,31 @@ Kings meminta hasil audit beberapa video YouTube pada 28 Des 2026 dijadikan atur
   - **Syarat YPP dikejar dengan rangkaian konsisten**: format terbukti diulang dengan sudut baru dan live terjadwal, bukan jalan pintas; angka syarat yang berlaku dibaca dari Studio, bukan dari video audit.
   - Penanda AI tetap diurus Kings sendiri dan tidak disentuh, sesuai aturan Kings di atas.
 
+### Audit full video Nizerpedia (ditonton utuh 28 Des 2026 atas permintaan Kings)
+
+Video 12 menit 31 detik ditonton dan diaudit utuh: transkrip lengkap 346 segmen (±2.089 kata), frame berkala tiap 30 detik, dan audio (loudness terukur -15,7 LUFS). Bukan hanya deskripsinya.
+
+**Isi dan cara penyampaian:**
+- Cerita fiktif tokoh "Nizer/Nazar", kreator full AI yang sudah monetisasi, diceritakan hari ke-1 sampai hari ke-100 sampai email penangguhan Program Partner masuk. Formatnya dialog narator vs tokoh sombong yang selalu membantah, lalu narator menjelaskan jebakannya. Struktur 8 babak sesuai deskripsi.
+- Visualnya ironis: satu karakter kartun hoodie merah yang sama di ruangan yang sama berulang hampir sepanjang video, diselingi slide infografis (6 titik audit, kubu A vs B, tombol label AI) dan takarir bawah. Artinya video yang memperingatkan soal templat itu sendiri terasa templat; pelajarannya, peringatan yang benar tidak otomatis membuat penyajiannya orisinal. Untuk Hozin Wate jangan meniru format satu karakter diam berulang ini.
+- Hook pembukanya kuat dan jujur pada isi: kehilangan penghasilan dalam 100 hari bukan karena AI, tapi kesombongan kecil. Penutupnya pertanyaan kubu untuk memancing komentar. Pola hook dan penutup pemancing diskusi ini boleh ditiru, isinya tetap harus riset sendiri.
+
+**Klaim video, dinilai satu-satu:**
+1. *Inauthentic content menggantikan konten berulang sejak pertengahan 2025, yang diburu pola produksi massal templat yang judulnya bisa ditukar kata topiknya.* Masuk akal dan sejalan sumber resmi di bagian 8 (nama berubah 15 Juli 2025, dinilai level channel). Ini klaim terkuat video ini.
+2. *Reviewer membaca 10 judul berurutan dan memutar 3 video terakhir berdampingan; enam titik audit: tema channel, video terpopuler, video terbaru, penyumbang jam tayang terbesar, judul/thumbnail, halaman Tentang.* Masuk akal sebagai cara kerja peninjauan, tapi angka persisnya (10 judul, 3 video, 6 titik) klaim video, bukan prosedur resmi yang diumumkan. Pakai sebagai daftar periksa kesiapan, bukan kepastian.
+3. *Hak cipta dan monetisasi dua pintu berbeda; bersih klaim hak cipta tetap bisa ditolak reused/inauthentic, dan berlaku seluruh channel.* Benar dan sejalan bagian 8.
+4. *Uang cair bukan bukti aman; peninjauan berjalan bergelombang berkala.* Masuk akal; demonetisasi tanpa strike memang dikenal di kebijakan resmi.
+5. *Sejak Mei 2026 deteksi AI otomatis diperluas, label AI bisa ditempel sistem dan permanen bila ada metadata generasi; sejak Agustus 2026 video berlabel otomatis terkumpul di tab Konten.* Tanggal dan mekanismenya klaim video, wajib diverifikasi di Studio/pengumuman resmi sebelum disampaikan sebagai fakta. Yang resmi: YouTube bisa memasang label manual dan menangguhkan monetisasi bila pengungkapan wajib konsisten diabaikan (bagian 8).
+6. *Pembaruan Juli 2026 membagi inauthentic jadi tiga kategori, kategori ketiga memburu persona AI pakar topik sensitif (dokter, investasi, hukum) dan format itu tidak boleh dimonetisasi.* Arahnya sejalan kebijakan resmi soal persona AI topik sensitif, tapi tanggal, jumlah kategori, dan rumusan persisnya klaim video. Aturan amannya tetap: Hozin Wate tidak membuat persona AI ahli kesehatan/keuangan/hukum.
+7. *Menghapus beberapa video bermasalah dan mengganti judul/thumbnail tidak menyelamatkan channel yang jejak produksi massalnya masih terlihat.* Masuk akal karena penilaian level channel; perbaikan harus mengubah pola produksi, bukan kosmetik.
+8. *Mulai Februari 2027 syarat masuk ulang naik jadi 8.000 jam tayang atau 20 juta tayangan Shorts dalam 90 hari.* Klaim video yang sama dengan video Ternyata Begini; belum terverifikasi resmi. Jangan disampaikan ke Kings sebagai kepastian; angka yang berlaku dibaca dari halaman monetisasi Studio.
+
+**Artinya untuk Hozin Wate:**
+- Tiga gabungan penyebab di akhir video adalah daftar hindari yang tepat: (1) produksi massal satu templat kosong tanpa sudut manusia berbeda, (2) visual AI fotorealistik tanpa pengungkapan jujur, (3) persona pakar AI topik sensitif. Channel Kings saat ini tidak melakukan ketiganya: Geography memakai citra satelit asli dan fakta terpilih, horor/animasi jelas fiksi non-realistis, tidak ada persona ahli.
+- Risiko terdekat channel ini bukan persona sensitif, melainkan kemiripan antar-video dalam satu format bila produksi dipercepat. Jaga tiap video berbeda nyata: tempat/pamali/alur baru, hook dan fakta pembuka baru, visual tidak daur ulang apa adanya. Konten yang sudah dipakai tidak dipakai lagi; tipenya boleh, isinya selalu baru (keputusan Kings 28 Des 2026).
+- Siapkan enam titik audit versi video ini sebagai cermin berkala: tema channel jelas, video terpopuler orisinal, video terbaru tidak kembar templat, penyumbang jam tayang bersih, judul/thumbnail hook jujur, halaman Tentang mencerminkan niche. Cek saat audit fondasi, bukan tiap hari.
+- Penanda AI tetap diurus Kings sendiri; bagian Dosis adalah memastikan isi tidak masuk kategori wajib ungkap yang disamarkan: tidak meniru orang nyata, tidak mengubah rekaman peristiwa nyata, tidak menyajikan adegan realistis palsu sebagai asli.
+
 ## 8. Daftar risiko resmi untuk channel Hozin Wate (sumber YouTube Help, dicek 28 Des 2026)
 
 Kings meminta dicari hal-hal berbahaya lain untuk channel-nya dari sumber resmi. Daftar ini dari halaman resmi YouTube Help, bukan klaim video. Aturan Kings tetap berlaku di atasnya: semua hook tapi jujur, upload private dulu, penanda AI diurus Kings sendiri, jangan pernah menghentikan live.
