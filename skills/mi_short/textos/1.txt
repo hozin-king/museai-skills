@@ -1,0 +1,3 @@
+Crea guion.txt con este texto, sin cambiar nada, y después haz la voz:
+
+Esta isla cambia de país cada seis meses. Se llama Isla de los Faisanes. Y no tiene ni un faisán. Está en un río, entre España y Francia. De febrero a julio, es española. De agosto a enero, es francesa. Llevan así más de cien años. Aquí firmaron la paz, en 1659, después de veinticuatro años de guerra. Y aquí, un rey de España entregó a su hija al rey de Francia. Mide unos doscientos metros. ¿Y cuánta gente vive en ella? Cero. Casi siempre está prohibido pisarla.

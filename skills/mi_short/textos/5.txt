@@ -1,0 +1,3 @@
+Lee voz/frases.txt y motor/utils.js y crea escenas-4.js con la frase 9 en una sola escena que entra con luz.
+
+Fondo dorado muy oscuro y la isla abajo. «1660» arriba, en Georgia negrita dorada. Encima de la isla, tres pegatinas de dibujos animados de cuerpo entero, cabezones, con contorno marrón oscuro y luces y sombras, de unos 380 px de alto, en x=210, x=540 y x=870: un rey de España con corona, bigote, barba y capa roja con borde de armiño; una infanta rubia con vestido rosa muy ancho de época; y un rey de Francia joven con peluca larga y rizada castaña, corona y capa azul con flores de lis doradas. Con la palabra «entregó», la infanta se desliza hasta x=690, junto al rey de Francia, y sale un corazón entre los dos, por encima de sus cabezas.

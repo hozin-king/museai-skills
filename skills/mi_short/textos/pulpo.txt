@@ -1,0 +1,1 @@
+Estilo bloques. Lee voz/frases.txt y crea escenas-1.js con las tres frases, una escena por frase. El protagonista cuenta la historia y sale un pulpo morado. Que tenga gracia.

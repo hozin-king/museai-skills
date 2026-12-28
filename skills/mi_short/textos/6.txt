@@ -1,0 +1,9 @@
+Lee voz/frases.txt y motor/utils.js y crea escenas-5.js con las frases 10, 11, 12 y 13.
+
+Frase 10, entra con latigo: fondo azul fuerte. La isla con contorno blanco y, justo por debajo, una línea de medida paralela a ella (unos -20 grados, sube hacia la derecha) que se dibuja de punta a punta. Arriba, «200» enorme que sube contando y «metros» a mano en amarillo.
+
+Frase 11, entra con zoom: fondo azul noche. Aparecen de golpe, de pocas en pocas, 40 siluetas blancas de personas de pie sobre la isla, sin salirse. Arriba, «¿Habitantes?».
+
+Frase 12, entra con corte: el mismo plano. Con «Cero», las siluetas desaparecen con un estallido, la isla se queda gris y arriba sale un «0» gigantesco.
+
+Frase 13, entra con latigoV: fondo rojo oscuro. La isla gris con dos cintas policiales amarillas y negras cruzadas. Con la palabra «prohibido» cae un sello rojo enorme inclinado, «PROHIBIDO», de 900 px de ancho; la cinta baja al 45 % para que se lea bien.

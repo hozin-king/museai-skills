@@ -1,0 +1,7 @@
+Lee voz/frases.txt y motor/utils.js y crea escenas-1.js con las frases 1, 2 y 3.
+
+Frase 1: la foto zona (2160x2740) a pantalla completa, viva, un poco azulada. Un punto rojo con halo late sobre la isla, que está en el píxel 1080,820. La cámara cae muy rápido hacia ella y enlaza, con fundido, con la foto riov (2160x3840) a pantalla completa, con la isla en el píxel 1058,1606. El punto rojo siempre queda sobre la isla. Ya se mueve en el primer fotograma.
+
+Frase 2, entra con zoom: fondo verde azulado casi negro, la isla recortada grande (ancho 840) con brillo turquesa. Título «ISLA DE LOS» y debajo «FAISANES», enorme, con una línea verde lima que se dibuja.
+
+Frase 3, entra con latigoV: el mismo fondo, la isla más abajo y encima una pegatina grande (unos 650 px) de un faisán macho de perfil mirando a la derecha: cuerpo alargado e inclinado, pecho cobrizo con filas de plumas en media luna, ala parda, cuello curvo verde azulado, collar blanco fino, cabeza pequeña verde con mancha roja en el ojo, pico corto, cola larguísima, recta y con rayas negras hacia atrás, y dos patas finas. Cuando la voz dice «ni», le cae un sello rojo «0 FAISANES» y el faisán se vuelve gris.

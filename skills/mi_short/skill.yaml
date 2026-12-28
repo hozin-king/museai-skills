@@ -1,0 +1,5 @@
+name: "mi_short"
+title: "Mi Short"
+description: "Buat Shorts vertikal 1080x1920 dari kode Canvas 2D empat gaya (mapa/peta, bloques/balok, comic/komik, pizarra/papan tulis) dengan suara edge-tts dan perakitan FFmpeg; pakai saat Kings minta Short gaya Mi Short, mapa, bloques, comic, atau pizarra."
+category: "Video dan animasi"
+include_in_prompt: true

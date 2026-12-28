@@ -1,0 +1,9 @@
+Lee voz/frases.txt y motor/utils.js y crea escenas-2.js con las frases 4, 5, 6 y 7.
+
+Frase 4, entra con zoom: la foto riov (2160x3840) a pantalla completa en 0,0,1080,1920, un poco oscurecida. Encima, justo en su sitio, la foto isla en x=133, y=653, ancho 796, alto 300, aclarada y con contorno cian brillante de su silueta. Arriba, la bandera de Francia (300x200) con «FRANCIA» debajo, entre y=200 y y=560. Abajo, la de España con «ESPAÑA» debajo, entre y=1040 y y=1400. Las dos centradas; cada una aparece con su palabra.
+
+Frase 5, entra con latigo: fondo granate oscuro. La isla grande pintada con los colores de España: tres franjas horizontales luminosas, roja, amarilla y roja, solo dentro de su silueta y dejando ver los árboles. Arriba, «FEB – JUL» enorme. Con la palabra «española» se clava su bandera ondeando en un mástil sobre la isla.
+
+Frase 6, entra con corte: igual en azul noche, con tres franjas verticales de Francia (azul, blanca y roja), «AGO – ENE» y su bandera con «francesa». Empieza con la isla girando como una moneda, de España a Francia.
+
+Frase 7, entra con zoom: fondo verde oscuro. Un número gigante sube de 0 a 100 en un segundo, con «+» delante, de 800 px de ancho como mucho, y «años» a mano en amarillo debajo. La isla cambia de España a Francia cada 0.25 segundos girando como una moneda.

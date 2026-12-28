@@ -1,0 +1,56 @@
+﻿MI SHORT — cómo se usa
+Canal: Ismael Murillo IA
+
+Con esta carpeta haces shorts con código, gratis, con OpenCode y DeepSeek.
+Está preparada para Windows 10 y 11.
+
+
+1. PREPARARLO (solo la primera vez)
+   - Descomprime la carpeta «Mi short» y déjala, por ejemplo, en el escritorio.
+     No la uses desde dentro del archivo comprimido.
+   - Descarga OpenCode en opencode.ai e instálalo.
+   - Haz doble clic en INSTALAR. Instala tres programas gratuitos (Python, Node y
+     FFmpeg) y lo que necesita la voz. Si Windows te avisa de que no conoce el
+     archivo, puedes abrirlo antes con el Bloc de notas y ver lo que hace.
+   - Cierra OpenCode si estaba abierto y vuelve a abrirlo.
+   - En OpenCode, abre una sesión nueva, elige la carpeta «Mi short» y el modelo
+     gratuito de DeepSeek. Ponlo en Low: gasta mucho menos.
+
+2. HACER EL SHORT DEL VÍDEO
+   - En la carpeta «textos» están los textos del 1 al 8.
+   - Pega uno en cada sesión nueva, en orden, y espera a que termine.
+   - Si te pide permiso para hacer algo que no entiendes, dile que no.
+   - El vídeo final sale en salida/short.mp4
+
+3. HACER EL TUYO
+   - Haz una copia de la carpeta «Mi short» sin usar.
+   - Pega el texto 1, pero con tu historia en lugar de la mía.
+   - Después pide las escenas con uno de los cuatro estilos: mapa, bloques,
+     comic o pizarra. Por ejemplo:
+       Estilo bloques. Lee voz/frases.txt y crea escenas-1.js con las tres
+       frases, una escena por frase.
+   - Para terminar, pide:
+       Pon en sonidos.json un sonido en cada cambio de escena y ejecuta
+       python motor/montar.py
+
+   La historia del pulpo del vídeo es esta:
+       Un pulpo tiene tres corazones.
+       Dos se paran cuando nada.
+       Por eso, casi siempre prefiere caminar.
+
+4. COSAS QUE DEBES SABER
+   - La versión gratuita tiene un límite y no dicen cuál es. Si te salta, prueba
+     al día siguiente.
+   - El modelo gratuito es por tiempo limitado. Si ya no aparece, elige otro
+     gratuito de la lista.
+   - La voz se crea por internet con las voces de Microsoft Edge: el texto de tu
+     guion se envía a ese servicio. Con DeepSeek pasa lo mismo: no escribas datos
+     privados.
+
+
+CRÉDITOS
+   - Fotos aéreas: PNOA, cedido por © Instituto Geográfico Nacional de España.
+     Licencia CC BY 4.0, scne.es. Están recortadas y retocadas.
+     Si publicas un short con ellas, pon: «Fotos aéreas: PNOA, CC BY 4.0 scne.es»
+   - Sonidos y música: creados desde cero con código para esta carpeta. Puedes
+     usarlos en tus vídeos.

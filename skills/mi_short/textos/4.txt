@@ -1,0 +1,5 @@
+Lee voz/frases.txt y motor/utils.js y crea escenas-3.js con la frase 8, partida en dos escenas.
+
+Escena 1, desde el principio de la frase 8 hasta 0.1 segundos antes de «después», entra con papel: papel antiguo color crema, con manchas y una brújula dibujada muy suave. «1659» enorme en Georgia negrita marrón arriba. En el centro, la foto riov recortada alrededor de la isla, en sepia, dentro de una foto antigua con marco blanco, sombra y un poco inclinada. Con la palabra «paz» le cae un sello rojo grande «PAZ».
+
+Escena 2, desde ahí hasta el final de la frase 8, entra con quemado: fondo rojo muy oscuro con brasas que suben. Dos espadas cruzadas grandes en una sola pegatina de 650 px: hojas de acero con brillo y filo, empuñaduras doradas con cuero. Al empezar chocan y saltan chispas. Arriba, un contador enorme que va de 0 a 24 en 1.2 segundos y «años de guerra» a mano en amarillo.

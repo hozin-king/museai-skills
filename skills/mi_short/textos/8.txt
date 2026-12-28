@@ -1,0 +1,9 @@
+Lee voz/frases.txt y crea sonidos.json con esta forma: {"silencio": [inicio, fin], "efectos": [{"t": segundo, "sonido": "nombre"}]}
+
+- silencio: desde 0.25 segundos antes del principio de la frase 12 hasta 0.2 antes de su final.
+- En el principio de cada frase pon el sonido de su cambio: frase 2 zoom, 3 barrido_corto, 4 barrido2, 5 barrido, 6 giro, 7 barrido_grave, 8 papel, 9 aire, 10 barrido2, 11 barrido_grave y 13 barrido_corto.
+- caida en 1.6.
+- sello cuando dice «ni» y cuando dice «paz». golpe cuando dice «cien». fuego 0.1 segundos antes de «después» y espadas 0.2 después de «después».
+- subida al principio de la frase 12 y golpe_fuerte cuando dice «Cero». golpe y sello cuando dice «prohibido».
+
+Después ejecuta python motor/montar.py. Tarda como un minuto.

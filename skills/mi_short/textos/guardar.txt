@@ -1,0 +1,1 @@
+Apunta en AGENTS.md, en el apartado Estilo, esta norma en una sola línea: sobre fondos claros, los números y los textos van en marrón oscuro. No cambies nada más.
