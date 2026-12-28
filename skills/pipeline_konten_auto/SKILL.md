@@ -158,3 +158,21 @@ Kings memerintahkan Dosis bisa mengecek sendiri angka kelayakan monetisasi untuk
 3. Hitung sisa menuju ambang dan perkirakan kebutuhan produksi dari laju nyata per video terakhir (penayangan dan subscriber baru), asumsi disebut terang-terangan; bukan janji tanggal monetisasi.
 4. Catat potret bertanggal ke `~/workspace/youtube-analisis/kelayakan-monetisasi.md` (tambah, jangan timpa) dan pakai untuk memilih format/topik putaran ini: format yang tembus penjara penayangan diulang tipenya dengan topik baru.
 5. Bila Studio minta verifikasi login atau halaman tidak terbaca, laporkan ke Kings dan jalan terus memakai angka dasar terakhir beserta tanggal datanya; jangan mengarang angka terkini.
+
+## Audit menyeluruh pra-produksi (aturan tetap Kings, 28 Des 2026 malam)
+
+Kings menegaskan: **setiap mau membuat konten, audit menyeluruh dulu** — video terakhir yang diupload, video yang viral/terbaik, channelnya, performanya, intinya semua yang dibutuhkan untuk memutuskan upload video selanjutnya. Ini memperluas Tahap 0 di atas dari sekadar cek kelayakan menjadi audit penuh, dan berlaku untuk **semua tipe konten dan tipe baru**, bukan hanya Geography. Tidak ada render putaran baru sebelum audit ini selesai dan kesimpulannya dicatat.
+
+**Yang diaudit, berurutan:**
+
+1. **Video terakhir yang diupload** (dan yang baru publik dari jadwal): penayangan per jam sejak publik, tetap menonton vs target ≥60%, rata-rata tonton, suka/komentar/subscriber baru yang dibawanya, sumber trafik, dan grafiknya masih naik atau sudah melandai/terjungkal. Bandingkan dengan video sebelumnya pada umur yang sama, bukan angka mentah beda umur.
+2. **Video viral/terbaik channel** (mis. Danau Nyos sebagai patokan awal): apa persisnya yang membuatnya naik — hook detik pertama, angka, judul, thumbnail/frame pertama, struktur beat, jam publik — dan apakah pola itu masih bekerja di video sesudahnya. Yang diulang **tipenya** dengan topik baru, videonya tidak dikloning dan konten tayang tidak didaur ulang.
+3. **Performa channel keseluruhan**: penayangan dan waktu tonton 28 hari, subscriber dan laju hariannya, audiens (negara, perangkat), sumber trafik (Feed Shorts, live, pencarian), jam penonton bila datanya cukup, dan video terjadwal yang belum publik agar tidak tabrakan topik/jam.
+4. **Kelayakan monetisasi + Notifikasi Studio** sesuai prosedur cek mandiri di atas (Penghasilan/Kelayakan, Analytics, tab Semua/Pencapaian/Ide/Berita/Info terbaru), termasuk sisa menuju ambang dan tenggat syarat naik 1 Feb 2027.
+5. **Komentar dan interaksi terakhir**: komentar baru di video terakhir/viral dibaca dan dibalas sesuai konteks (haters tegas berkelas, tahapan sembunyikan/blokir bila berlebihan), pertanyaan penonton yang bisa jadi topik, dan komentar tersemat masih relevan.
+6. **Uji grid anti-templat** (pelajaran Romayroh/One Person Business): lihat halaman channel sebagai orang asing — judul, thumbnail/frame pertama, dan struktur video terakhir-terakhir tidak boleh terbaca satu templat produksi massal. Bila mulai seragam, putaran ini wajib menggilir kalimat judul, komposisi frame pertama, atau urutan beat, dan menyelingi tipe lain.
+7. **Kesehatan channel**: teguran/pembatasan, klaim hak cipta, video yang ditandai, dan live terjadwal/berjalan — dibaca saja; **jangan pernah menghentikan live Kings**, jangan mengubah penanda AI (diurus Kings), jangan mengubah pengaturan tanpa perintah.
+
+**Keluaran audit wajib sebelum produksi:** kesimpulan singkat tertulis — format dan topik berikutnya dipilih karena apa, hook dan angka andalannya, jam publik yang diuji, yang diulang dari yang menang, yang dihindari dari yang datar, dan perkiraan kebutuhan produksi menuju ambang monetisasi dari laju nyata. Potret bertanggal ditambah ke `~/workspace/youtube-analisis/kelayakan-monetisasi.md` dan catatan audit putaran disimpan bersama paket hook video berikutnya, supaya putaran sesudahnya bisa membandingkan.
+
+**Bila data tidak terbaca** (Studio minta verifikasi login, Analytics tertinggal): laporkan apa adanya ke Kings, pakai potret terakhir beserta tanggal datanya, dan tetap jalan dengan kesimpulan yang jujur soal keterbatasannya — jangan mengarang angka. Publikasi tetap hanya atas persetujuan Kings per video; audit ini tidak mengubah aturan itu.
