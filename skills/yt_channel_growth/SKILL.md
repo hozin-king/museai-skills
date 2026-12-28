@@ -184,3 +184,17 @@ Kings meminta hasil audit beberapa video YouTube pada 28 Des 2026 dijadikan atur
 - **Penanda AI diurus Kings sendiri**, jangan disentuh atau diubah di video mana pun.
 - **Komentar dibalas sesuai konteks** dengan bahasa santai. Haters (misalnya "haha AI slop") dibalas tegas dan percaya diri tapi berkelas; bila tetap kekeh, mode serius lebih keras; bila masih berlebihan dan mengganggu, sembunyikan komentarnya dan blokir akunnya dari channel.
 - **Jangan pernah menghentikan live** Kings untuk alasan apa pun; yang boleh diubah hanya metadata live.
+
+### Membereskan Studio sebelum tahun berganti (ARAH KREATOR)
+
+- Video ARAH KREATOR "Cuma 3 Menit! Lakukan Ini di YouTube Studio Sebelum Tahun Berganti" (27 Des 2026): jangan memasuki tahun baru dengan channel berantakan; bereskan fondasi di Studio agar algoritma lebih mudah membaca topik channel dan tepat sasaran. Tiga hal wajibnya:
+  1. **Bersihkan jejak video lama yang tidak relevan** (private-kan yang benar-benar mengaburkan topik channel).
+  2. **Rapikan kata kunci channel, foto profil, dan banner** agar visual dan metadata satu arah dengan niche.
+  3. **Evaluasi data performa** video terbaik: CTR dan durasi tonton, lalu jadikan pola pemenangnya patokan produksi berikutnya.
+- Aturan turunan untuk Hozin Wate: audit fondasi ini dilakukan berkala (akhir bulan/akhir tahun), bukan tiap hari. Video lama tidak dihapus sembarangan dan tidak di-private tanpa perintah eksplisit Kings, karena sebagian video lama adalah mesin pencarian dan live gaming adalah bagian sah channel; yang dibersihkan hanya yang benar-benar tidak relevan dan disetujui Kings. Kata kunci channel sudah dirapikan 28 Des 2026 (fakta geografi utama, gaming tipis-tipis); foto profil dan banner dicek kesesuaiannya dengan niche fakta/geografi tiap audit fondasi. Evaluasi CTR dan durasi tonton dibaca dari Studio Analytics Kings, bukan dikarang dari data publik.
+
+### 7 aturan YouTube 2027 (Ternyata Begini) — klaim video, wajib diverifikasi
+
+- Video Ternyata Begini menyebut 7 aturan YouTube 2027, antara lain: mulai **1 Februari 2027 syarat jam tayang monetisasi disebut naik dari 4.000 menjadi 8.000 jam**, konten game yang terlalu sadis, judul yang tidak jujur (clickbait menyesatkan), musik berhak cipta, tautan yang dibagikan, konten AI, unggah ulang video yang dihapus, dan jalur penayangan Shorts.
+- **Statusnya klaim video, bukan fakta pasti.** Angka dan tanggal di atas tidak boleh disampaikan ke Kings sebagai kepastian sebelum diverifikasi di YouTube Studio (halaman monetisasi channel) atau pengumuman resmi YouTube. Bila Studio menunjukkan syarat berbeda, angka Studio yang berlaku.
+- Aturan turunan yang aman diterapkan tanpa menunggu verifikasi: judul hook tetap jujur pada isi video (hook kuat bukan clickbait bohong); musik hanya yang bebas hak cipta atau buatan sendiri; gameplay/live gaming menghindari adegan terlalu sadis; tautan di deskripsi hanya yang sah dan relevan (Saweria Kings); konten AI tetap sudut unik dan riset sendiri sesuai aturan anti-templat, penanda AI diurus Kings; video yang dihapus tidak diunggah ulang apa adanya; jam tayang dikejar dari rangkaian video dan live yang konsisten, bukan jalan pintas. Bila syarat jam tayang benar naik, jawabannya mempercepat rangkaian format terbukti dan live terjadwal, bukan mengubah standar kualitas.
