@@ -117,3 +117,10 @@ Bila Kings minta video dibuatkan sekalian (bukan hanya prompt), pakai jalur rend
 - Teks thumbnail maksimal 3–4 kata, TIDAK mengulang judul, kontras tinggi terbaca di ukuran feed, dari frame satelit video, tanpa wajah.
 - Deskripsi: dua baris pertama hook kuat, lalu fakta akurat, atribusi Esri, dan penanda narasi/visual bantuan AI. Tag dan hashtag relevan, komentar tersemat pemancing diskusi, saran jam tayang.
 - Upload pertama sebagai private untuk dicek Kings; jangan publikasikan atau ubah visibilitas tanpa perintah eksplisit Kings. Tandai konten sintetis/AI dan bukan untuk anak-anak.
+
+**Deteksi kontras overlay (wajib, pelajaran Bir Tawil 2026-12-28):**
+- Sebelum render, ukur warna dominan latar peta di area overlay. Warna garis, isian poligon, cincin, label, dan chip TIDAK boleh senada dengan latar (mis. poligon kuning di atas pasir kuning = tidak kelihatan, dilarang).
+- Pilih warna aksen yang kontras terhadap latar: latar terang/kuning/pasir pakai aksen gelap atau merah/biru pekat; latar gelap/laut pakai aksen terang. Selalu beri tepi ganda terang-gelap (outline putih + hitam) dan bayangan/glow secukupnya agar elemen terbaca di warna latar apa pun.
+- Isian poligon semi transparan wajib cukup pekat untuk dibedakan dari latar, tepinya lebih tebal dari garis biasa.
+- Periksa montase frame hasil render secara visual sebelum dinyatakan selesai; bila ada elemen yang tenggelam di latar, ganti warnanya dan render ulang.
+- Gaya suara patokan Kings untuk semua konten (2026-12-28): seperti video "20 Keanehan Peta Indonesia" https://youtu.be/grkIbk6fhKE — cepat, semangat, daging sejak detik pertama.
