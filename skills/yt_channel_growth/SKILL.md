@@ -131,3 +131,47 @@ Dari `~/workspace/youtube-analisis/laporan-2026-12-28.md` (20 Shorts publik terb
 - **Rencana yang disusun dari temuan itu**: ulangi Geography Videos 2–3 video berturut-turut selagi distribusi terbuka; padatkan ke ±25–35 detik; momen paling mengejutkan di detik pertama dan frame pertama lulus tes mute; paket hook lengkap tiap video; komentar tersemat pemancing jawaban; cek retensi Danau Nyos di Studio 1–2 hari lagi; analisis ulang mingguan dengan alat yang sama.
 
 Contoh ini adalah pola cara berpikirnya, bukan angka yang boleh dipakai ulang tanpa mengambil data baru. Setiap analisis berikutnya menjalankan alat lagi dan membandingkan dengan laporan ini.
+
+## 7. Pelajaran audit video 28 Desember 2026 (aturan kerja channel Hozin Wate)
+
+Kings meminta hasil audit beberapa video YouTube pada 28 Des 2026 dijadikan aturan kerja tetap di skill ini. Pelajarannya:
+
+### TubeBuddy: tiga pengaturan Studio (sudah terpasang 28 Des 2026)
+
+- **Kata kunci channel** membantu algoritma memahami channel ini tentang apa. Terpasang: fakta geografi, peta dunia, tempat aneh di dunia, fakta mengejutkan, shorts fakta, geografi Indonesia, cerita animasi, fakta unik, gaming santai, live gaming. Unsur gaming sengaja tipis-tipis di akhir karena live bakso adalah game live interaktif dan video panjang kadang gameplay; fakta geografi tetap utama.
+- **Setelan upload default**: deskripsi templat berisi ajakan subscribe, hashtag, dan baris "Dukung channel ini lewat Saweria: https://saweria.co/hozinking"; tag default fakta geografi, tempat aneh, peta dunia, fakta mengejutkan, shorts Indonesia; kategori Pendidikan; visibilitas default tidak publik. Tiap upload baru langsung terisi, tinggal disesuaikan paket hook-nya.
+- **Kombinasi tag strategis** di tiap video: tag spesifik topik video + tag niche channel, bukan tag acak. Ini bagian dari paket hook lengkap.
+- Pengaturan ini tidak membuat viral semalam; fungsinya membuat YouTube mengategorikan konten dengan benar agar direkomendasikan ke penonton yang tepat, terutama channel yang formatnya beragam.
+
+### Monetisasi channel AI faceless
+
+- Channel AI ditolak monetisasi **bukan karena AI-nya**, tapi karena konten templat berulang tanpa nilai tambah (inauthentic/template content).
+- Aturan turunannya: tiap video wajib punya **sudut unik dan riset sendiri**, bukan pola yang sama persis diulang; format divariasikan antar-rangkaian (Geography, cerita balok 3D, kartun 2.5D, Mi Short, horor) sambil format utama yang terbukti tetap diulang dengan sudut baru.
+- Uji tiap ide: kalau video ini bisa dibuat siapa saja dari templat yang sama tanpa riset, itu tanda templat; tambahkan fakta terpilih, sudut Kings, dan ciri khas channel.
+
+### Penjara penayangan Shorts (vidIQ)
+
+- Shorts cenderung mentok di ambang yang sama untuk banyak kreator: **0, 1 ribu, 10 ribu, 30 ribu penayangan** ("view jail"). Ini model kreator, bukan angka resmi YouTube.
+- Mentok di 0 biasanya format/topik tidak jelas; mentok di 1 ribu biasanya tetap menonton dan rata-rata tonton belum cukup kuat untuk didorong ke kelompok penonton berikutnya.
+- Keluar dari tiap penjara dengan sinyal yang sama: **tetap menonton dan rata-rata tonton kuat**, akhir loop, share dan komentar. **Target Kings: tetap menonton minimal 60% baru dianggap lumayan** (28 Des 2026). Danau Nyos menembus penjara 1 ribu dalam sekitar 1 jam (912 penayangan, tetap menonton 54,4%); target berikutnya penjara 10 ribu.
+- Nilai tiap video terhadap penjara yang sedang dihadapi channel, bukan terhadap channel raksasa.
+
+### Penayangan berhenti setelah 24-72 jam
+
+- Di jam-jam pertama YouTube menguji video ke kelompok penonton kecil, lalu memutuskan lanjut didorong atau berhenti berdasarkan tetap menonton, rata-rata tonton, dan kepuasan penonton. Itulah sebabnya penayangan sering berhenti setelah 24-72 jam.
+- **Jam pertama adalah ujian algoritma.** Nilai tetap menonton dan penayangan jam pertama tiap video; bandingkan antar-jam tayang (tes 19.30 vs 12.15 WIB) dan antar-format untuk menentukan jam dan format patokan berikutnya.
+- Video yang berhenti bukan vonis channel; perbaiki frame/detik pertama, kepadatan isi, dan durasi pada video berikutnya, bukan menghapus dan mengunggah ulang video yang sama.
+
+### Hal membosankan yang konsisten (Danny Why)
+
+- Video Danny Why "this is boring, but it will BLOW UP your channel" (25 Des 2026): yang meledakkan channel bukan trik instan, tapi **hal membosankan yang konsisten**, yaitu riset topik, hook yang dipikirkan, dan perbaikan kecil tiap video, diulang terus.
+- Aturan turunannya: tiap video berikutnya wajib satu perbaikan terukur dari video sebelumnya (frame pertama, kepadatan detik awal, durasi, takarir, suara), dan kemajuannya dibaca dari data Studio, bukan perasaan. Konsistensi format dan jadwal mengalahkan sesekali viral.
+
+### Aturan Kings yang berlaku di semua pekerjaan channel
+
+- **Semua hook**: judul, deskripsi, tag, thumbnail/sampul, dan detik pertama video semuanya hook kuat alias daging semua; tidak ada yang asal isi. Thumbnail live landscape AI HD; sampul Shorts dari frame video paling menarik dan lulus tes mute.
+- **Gaya suara**: cepat, semangat, daging sejak detik pertama, seperti video patokan "20 Keanehan Peta Indonesia"; narasi perempuan bawaan Gadis ekspresif, Ardi hanya bila diminta.
+- **Upload private dulu** untuk dicek Kings, publik/jadwal hanya atas perintah eksplisitnya per video.
+- **Penanda AI diurus Kings sendiri**, jangan disentuh atau diubah di video mana pun.
+- **Komentar dibalas sesuai konteks** dengan bahasa santai. Haters (misalnya "haha AI slop") dibalas tegas dan percaya diri tapi berkelas; bila tetap kekeh, mode serius lebih keras; bila masih berlebihan dan mengganggu, sembunyikan komentarnya dan blokir akunnya dari channel.
+- **Jangan pernah menghentikan live** Kings untuk alasan apa pun; yang boleh diubah hanya metadata live.
