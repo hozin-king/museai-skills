@@ -1,0 +1,5 @@
+name: "android_engineering"
+title: "Android Engineering — Java/Kotlin Minim Error"
+description: "Arsitektur, pola ViewModel/error handling, dan testing Android Kotlin/Java (Compose) agar aplikasi minim error; pakai saat Kings minta buat/ubah aplikasi Android Java atau Kotlin, struktur proyek, ViewModel, repository, atau unit test."
+category: "Work and knowledge"
+include_in_prompt: true

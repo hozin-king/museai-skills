@@ -1,0 +1,5 @@
+name: "mobile_app_tester"
+title: "Mobile App Tester — QA Minim Crash"
+description: "Audit QA aplikasi mobile 14 fase: arsitektur, UI/UX, logika, keamanan OWASP, performa, kompatibilitas, crash prevention; pakai sebelum rilis aplikasi Kings atau saat audit aplikasi."
+category: "Work and knowledge"
+include_in_prompt: true

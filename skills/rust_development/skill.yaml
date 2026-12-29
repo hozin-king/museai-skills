@@ -1,0 +1,5 @@
+name: "rust_development"
+title: "Rust Development Minim Error"
+description: "Pengembangan Rust idiomatis: ownership, kontrak error eksplisit, trait/async, struktur proyek, testing dan gerbang kualitas; pakai saat Kings minta buat/ubah program Rust termasuk hozin-panel."
+category: "Work and knowledge"
+include_in_prompt: true

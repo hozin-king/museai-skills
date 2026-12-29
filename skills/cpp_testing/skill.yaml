@@ -1,0 +1,5 @@
+name: "cpp_testing"
+title: "C++ Testing Minim Error"
+description: "Testing C++ modern GoogleTest/CTest, coverage dan sanitizer untuk menangkap error memori; pakai saat Kings minta buat/tes program C++ atau diagnosis crash C++."
+category: "Work and knowledge"
+include_in_prompt: true

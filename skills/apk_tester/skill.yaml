@@ -1,0 +1,5 @@
+name: "apk_tester"
+title: "APK Tester — Tes APK di HP Virtual"
+description: "Tes APK Android di emulator/AVD: install, jalankan alur, cek logcat crash, laporan PASS/FAIL dengan screenshot; pakai saat Kings minta tes APK. Skrip setup emulator tidak dijalankan tanpa persetujuan eksplisit Kings."
+category: "Work and knowledge"
+include_in_prompt: true

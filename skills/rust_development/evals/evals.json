@@ -1,0 +1,63 @@
+{
+  "skill_name": "rust-development",
+  "evals": [
+    {
+      "id": 1,
+      "prompt": "Review this Rust library API and refactor it so callers do not need to clone Strings unnecessarily. Preserve the public behavior and do not introduce an async runtime.",
+      "expected_output": "A focused library refactor that chooses borrowed parameters and return ownership from semantics, preserves the existing architecture and MSRV, and does not add Tokio or backend layers.",
+      "assertions": [
+        "The response inspects or accounts for the existing public API before changing signatures",
+        "Borrowed parameters such as &str or slices are used where ownership is unnecessary",
+        "The output does not introduce Tokio, repository traits, or a workspace without a concrete need",
+        "The response identifies compatibility or semver implications of public signature changes",
+        "Relevant formatting, lint, or test commands are reported"
+      ]
+    },
+    {
+      "id": 2,
+      "prompt": "Build a Rust order update service backed by PostgreSQL. The state update and integration event must be reliable across process crashes, and stale versions should return enough information for an HTTP 409 response.",
+      "expected_output": "A backend design with optimistic concurrency, a typed version-conflict error, one event instance written atomically with state to a durable outbox, and a separate retrying relay. The domain or application service must not depend on an in-process broadcast as the reliability mechanism.",
+      "assertions": [
+        "The version-conflict error carries expected and actual versions and relevant modification metadata",
+        "The state change and event record are persisted in the same transaction",
+        "The event is created once and keeps a stable identity across retries",
+        "A durable relay publishes pending events after commit",
+        "The design acknowledges at-least-once delivery and consumer idempotency",
+        "HTTP mapping occurs at a boundary rather than inside business logic"
+      ]
+    },
+    {
+      "id": 3,
+      "prompt": "This public Rust trait uses async fn and its implementations are called from tokio::spawn. Fix the Send errors without blindly adding Send + Sync everywhere, and explain the API trade-off.",
+      "expected_output": "An explanation that trait bounds on the implementor do not guarantee Send futures, followed by an explicit future return, deliberate boxing or established async-trait approach. The solution should state object-safety, allocation, and public API considerations.",
+      "assertions": [
+        "The response distinguishes a Send + Sync trait value from a Send returned future",
+        "The proposed public trait makes future Send behavior explicit",
+        "The answer discusses at least one trade-off involving boxing, dynamic dispatch, allocation, or generic propagation",
+        "The solution follows the repository's existing async strategy when one is present"
+      ]
+    },
+    {
+      "id": 4,
+      "prompt": "Create a no_std Rust parser crate for a compact binary protocol. It must avoid heap allocation and work on borrowed byte slices.",
+      "expected_output": "A no_std, allocation-conscious library design based on borrowed slices and typed parse errors. It must not introduce Tokio, Axum, SQLx, anyhow in the public API, or backend workspace layers.",
+      "assertions": [
+        "The output uses #![no_std] or explicitly accounts for no_std constraints",
+        "Parsing operates on borrowed byte slices without unnecessary allocation",
+        "Errors are typed and suitable for a reusable library",
+        "No async runtime, web framework, database crate, or backend architecture is introduced"
+      ]
+    },
+    {
+      "id": 5,
+      "prompt": "Our fake repository has type Tx = () and mutates its vectors before commit. Add a test for commit failure and correct the fake so it models rollback.",
+      "expected_output": "A staged fake transaction whose pending state and events are applied only on successful commit, plus a test proving failed commit changes neither authoritative state nor emitted events.",
+      "assertions": [
+        "The fake transaction stores pending writes separately from committed state",
+        "Commit failure returns an error before applying pending writes",
+        "The test asserts both state and event collections remain unchanged",
+        "The response notes that the fake does not replace real adapter integration tests"
+      ]
+    }
+  ]
+}

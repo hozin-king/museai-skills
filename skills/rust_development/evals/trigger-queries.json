@@ -1,0 +1,50 @@
+[
+  {
+    "query": "Can you review this Cargo workspace and fix the ownership and error-handling problems in the Rust service?",
+    "should_trigger": true
+  },
+  {
+    "query": "My tokio::spawn call says the future is not Send because of an async trait method. How should I redesign it?",
+    "should_trigger": true
+  },
+  {
+    "query": "Scaffold a small Rust CLI that reads stdin, validates records, and has integration tests.",
+    "should_trigger": true
+  },
+  {
+    "query": "Help me choose between sqlx and diesel for this existing Rust backend and update Cargo.toml.",
+    "should_trigger": true
+  },
+  {
+    "query": "Refactor this Rust parser crate to be no_std and allocation-free.",
+    "should_trigger": true
+  },
+  {
+    "query": "Our Rust service writes an event row and then broadcasts it. Make the workflow survive a crash between commit and publish.",
+    "should_trigger": true
+  },
+  {
+    "query": "Explain what ownership means in Rust in two paragraphs.",
+    "should_trigger": false
+  },
+  {
+    "query": "Translate this Rust documentation paragraph into Turkish.",
+    "should_trigger": false
+  },
+  {
+    "query": "What is the latest stable Rust version?",
+    "should_trigger": false
+  },
+  {
+    "query": "Make a logo with a rusty gear and a crab mascot.",
+    "should_trigger": false
+  },
+  {
+    "query": "Convert this JSON file to YAML using Python.",
+    "should_trigger": false
+  },
+  {
+    "query": "Summarize this article about the Rust programming language.",
+    "should_trigger": false
+  }
+]
