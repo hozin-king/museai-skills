@@ -79,7 +79,7 @@ Setiap video wajib paket hook utuh, disimpan di folder produksi:
 
 - **Judul** hook berangka/kontras, jujur, sekitar 50 karakter sebelum `#shorts`.
 - **Deskripsi** hook pembuka, ajakan komentar, ajakan subscribe, baris Saweria `https://saweria.co/hozinking`, hashtag relevan.
-- **Tag** spesifik topik ditambah tag niche channel, tanpa tag menyesatkan.
+- **Tag/kata kunci**: **Kata kunci/tag minimal 20** (aturan Kings 29 Des 2026): setiap video — video panjang maupun Shorts, yang masih terjadwal/private maupun semua konten selanjutnya — wajib minimal 20 kata kunci/tag, sedetail dan sespesifik mungkin sesuai konteks isi videonya (nama tempat/subjek, lokasi, angka/fakta kunci, istilah yang benar-benar dibahas, variasi kata pencarian penonton yang nyambung, lalu niche channel). Tag lama yang sudah ada ditambah, jangan diubah/dihapus. Tanpa tag menyesatkan atau tidak nyambung isi; kata kunci channel besar tidak disalin apa adanya.
 - **Thumbnail** teks hook besar dari frame paling kontras, terbaca di ukuran kecil.
 - **Komentar tersemat** pertanyaan pemancing komentar, dipasang begitu video publik.
 

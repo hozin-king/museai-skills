@@ -32,6 +32,8 @@ Tags are a weak signal and YouTube has said so. Use them for disambiguation - sp
 names, the abbreviations people actually type - and stop. Fifteen is plenty. A wall of tags is not
 a strategy and stuffing unrelated ones is against the terms.
 
+**Aturan Kings mengalahkan angka di atas:** **Kata kunci/tag minimal 20** (aturan Kings 29 Des 2026): setiap video — video panjang maupun Shorts, yang masih terjadwal/private maupun semua konten selanjutnya — wajib minimal 20 kata kunci/tag, sedetail dan sespesifik mungkin sesuai konteks isi videonya (nama tempat/subjek, lokasi, angka/fakta kunci, istilah yang benar-benar dibahas, variasi kata pencarian penonton yang nyambung, lalu niche channel). Tag lama yang sudah ada ditambah, jangan diubah/dihapus. Tanpa tag menyesatkan atau tidak nyambung isi; kata kunci channel besar tidak disalin apa adanya.
+
 ## The query test
 
 Before handing anything over, write the three search queries this video should win, and check the

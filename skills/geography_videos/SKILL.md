@@ -115,7 +115,8 @@ Bila Kings minta video dibuatkan sekalian (bukan hanya prompt), pakai jalur rend
 - Judul, deskripsi, tag, dan thumbnail adalah satu paket hook; tidak ada yang asal isi.
 - Buat minimal 8–10 pilihan judul, nilai dengan `yt-package/title.py` dan `yt-script/hookscore.py` (skor hook berbahasa Inggris, pakai peringkat relatifnya), pilih satu pemenang + satu cadangan. Judul membawa angka/nama/tanggal konkret, subjek selamat di potongan mobile ±40 karakter, tanpa clickbait bohong.
 - Teks thumbnail maksimal 3–4 kata, TIDAK mengulang judul, kontras tinggi terbaca di ukuran feed, dari frame satelit video, tanpa wajah.
-- Deskripsi: dua baris pertama hook kuat, lalu fakta akurat, atribusi Esri, dan penanda narasi/visual bantuan AI. Tag dan hashtag relevan, komentar tersemat pemancing diskusi, saran jam tayang.
+- Deskripsi: dua baris pertama hook kuat, lalu fakta akurat, atribusi Esri, dan penanda narasi/visual bantuan AI. Hashtag relevan, komentar tersemat pemancing diskusi, saran jam tayang.
+- **Kata kunci/tag minimal 20** (aturan Kings 29 Des 2026): setiap video — video panjang maupun Shorts, yang masih terjadwal/private maupun semua konten selanjutnya — wajib minimal 20 kata kunci/tag, sedetail dan sespesifik mungkin sesuai konteks isi videonya (nama tempat/subjek, lokasi, angka/fakta kunci, istilah yang benar-benar dibahas, variasi kata pencarian penonton yang nyambung, lalu niche channel). Tag lama yang sudah ada ditambah, jangan diubah/dihapus. Tanpa tag menyesatkan atau tidak nyambung isi; kata kunci channel besar tidak disalin apa adanya.
 - Upload pertama sebagai private untuk dicek Kings; jangan publikasikan atau ubah visibilitas tanpa perintah eksplisit Kings. Tandai konten sintetis/AI dan bukan untuk anak-anak.
 
 **Deteksi kontras overlay (wajib, pelajaran Bir Tawil 2026-12-28):**
