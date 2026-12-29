@@ -238,3 +238,38 @@ dengan pemeran dan visual masing-masing. Aturan lain tidak berubah: audit menyel
 pra-produksi dulu, fakta terverifikasi, hook jujur, publikasi atas persetujuan Kings,
 upload pertama private, penanda AI diurus Kings, live tidak pernah dihentikan, konten
 tayang tidak didaur ulang.
+
+## Upgrade yt-produser (perintah Kings 29 Des 2026)
+
+Kings menerapkan skill `yt-produser` buatan Claude dengan prinsip: yang
+sudah ada diupgrade, yang belum ada ditambahkan. Skill barunya
+`yt_produser` (produser ringkas + `references/animasi-mulus.md` untuk
+animasi/live ngelag). Delta yang masuk pipeline ini:
+
+1. **Skor ide lima kriteria 1–5** di tahap 2, di atas skor alat riset:
+   Penasaran, Dicari, Visual, Bukti, Baru. Total tertinggi yang lulus anti
+   daur ulang + anti-repetitive yang dipilih, alasannya dicatat.
+2. **Riset dua sumber** di tahap 3: angka/nama/lokasi/tahun minimal 2 sumber
+   tidak saling menyalin, koordinat dicocokkan di peta, legenda disebut
+   legenda, semua tautan disimpan di `sumber.md` folder produksi.
+3. **Storyboard tabel wajib** sebelum render (`storyboard.md`: Waktu |
+   Narasi | Visual | Gerak | Teks layar | Suara). Storytelling = ceritanya,
+   storyboard = urutan gambar adegannya; satu gaya penataan per video.
+4. **Preview 10 detik pertama** dicek hook-nya sebelum render penuh.
+5. **Kemasan diperbanyak pilihannya**: judul buat 5 pilih 1; thumbnail buat
+   3 pilih 1, sisanya disimpan untuk uji A/B resmi video panjang publik
+   (maks 3) atau pengganti bila Kings menolak. Thumbnail tetap full hook
+   buatan sendiri, sesuai judul/isi, subjek langsung terbaca.
+6. **Catatan produser** `~/workspace/pipeline-konten/catatan-produser.md`:
+   log topik/rangka/hook/skor/hasil/satu variabel berikutnya, dibaca di
+   audit pra-produksi bersama daftar topik terpakai.
+7. **Pola rangka tambahan** Misteri/Perjalanan/Perbandingan/Ranking/
+   Bagaimana-jika (berlabel skenario) sebagai pilihan di samping
+   perpustakaan `storytelling`, digilir anti-templat.
+
+Yang dari berkas asal **tidak** dipakai karena bentrok aturan Kings:
+kredit/atribusi tampil di frame (tetap hanya di deskripsi), label AI diatur
+produser (penanda AI urusan Kings, jangan disentuh), full auto tanpa
+persetujuan publikasi (tetap private dulu, publik/jadwal atas persetujuan
+Kings), resolusi paksa 1920×1080/1080×1920 (mengikuti skill tipe yang
+terbukti bersih di VM ini).
