@@ -1,6 +1,6 @@
 ---
 name: yt_channel_growth
-description: "Analisis pertumbuhan channel YouTube Kings secara otomatis: jalankan alat analisis Shorts dari data publik, baca rata-rata vs median 10 Shorts terakhir, ambang hit internal 3x, pola durasi dan format yang naik vs datar, dinding distribusi Shorts dan sinyal algoritma, nilai video terakhir dibanding channel, lalu susun rencana pengembangan (format diulang, durasi target, hook detik pertama, paket hook, komentar tersemat, cek retensi). Pakai saat Kings minta analisis channel, kenapa views mentok, performa video terakhir, cara mengembangkan channel, atau strategi Shorts berikutnya, kelayakan dan pendaftaran Program Partner YouTube (YPP), tingkat awal fan funding, bagi hasil iklan Shorts, atau konten khusus pelanggan."
+description: "Analisis pertumbuhan channel YouTube Kings secara otomatis: jalankan alat analisis Shorts dari data publik, baca rata-rata vs median 10 Shorts terakhir, ambang hit internal 3x, pola durasi dan format yang naik vs datar, dinding distribusi Shorts dan sinyal algoritma, nilai video terakhir dibanding channel, lalu susun rencana pengembangan (format diulang, durasi target, hook detik pertama, paket hook, komentar tersemat, cek retensi). Pakai saat Kings minta analisis channel, kenapa views mentok, performa video terakhir, cara mengembangkan channel, atau strategi Shorts berikutnya, kelayakan dan pendaftaran Program Partner YouTube (YPP), tingkat awal fan funding, bagi hasil iklan Shorts, konten khusus pelanggan, pedoman resmi dan quickstart YouTube (yt_policies_guidelines, yt_quickstart), risiko repetitif/tidak memuaskan ala audit Ethan 260 niche, atau menjaga jadwal dua sesi sehari Hozin Wate menuju 1.000 subscriber dan 4.000 jam/10 juta Shorts sebelum syarat naik 1 Februari 2027."
 ---
 
 > **Catatan lokal (Muse workspace, ditambahkan 2026-12-28):** Skill ini dibuat atas permintaan Kings agar analisis channel dan cara mengembangkannya bisa berpikir otomatis, bukan sekali jalan. Berkomunikasi dengan Kings dalam bahasa Indonesia yang baik dan benar, kata sederhana, kesimpulan dulu. Channel utama Kings: 《Hozin Wate》 @hozinwate. Alat analisisnya sudah ada dan terbukti jalan, jangan membuat alat baru dari nol bila alat yang ada cukup.
@@ -2074,3 +2074,169 @@ meskipun berizin; kartu/layar akhir/playlist/bagian channel alat resmi
 waktu tonton; postingan Komunitas tanpa syarat subscriber menyertai
 jadwal pagi-sore. Bila audit kreator lain bertabrakan dengan aturan
 resmi di skill itu atau Pusat Bantuan, yang resmi yang berlaku.
+
+## Sintesis pekerja B: YPP + Policies + Quickstart + Ethan untuk jadwal Hozin Wate (29 Des 2026)
+
+Empat sumber tugas ini dibaca sebagai satu peta, bukan empat ceramah terpisah:
+playlist resmi "The YouTube Partner Program" (8 video, bagian di atas),
+playlist resmi "YouTube Policies & Guidelines"
+(https://www.youtube.com/playlist?list=PLpjK416fmKwSOZ5KNNPn49MtE88B4JSOn,
+19 video — wadahnya skill `yt_policies_guidelines`, jangan diduplikasi di
+sini), playlist resmi "Quickstart Guide to YouTube"
+(https://www.youtube.com/playlist?list=PLpjK416fmKwTA8EpV5Vj3GGIytSxIxMxj,
+19 video — wadahnya skill `yt_quickstart`), dan video Ethan "I Studied 260
+Demonetised Niches" (https://www.youtube.com/watch?v=bXf_NR0CrLM — auditnya
+di atas). Video kunci ditranskrip ulang/dicek dengan
+`~/workspace/tools/transkrip/transkrip.py` (hasil di
+`~/workspace/tools/transkrip/hasil/skill-b/`): YPP utama dan kontrak modular,
+ramah pengiklan/ikon kuning, klaim dan sengketa Content ID, fair use,
+Content ID, anti-bajak, keselamatan kreator, privasi, Copyright Match Tool,
+klaim curang, perubahan waktu tonton, menonjol dan ditonton terus, pedoman
+upload dan menghasilkan uang, judul/thumbnail, serta pencarian dan penemuan.
+Yang dilewati dari transkrip ulang pekerja B karena duplikat persis atau
+sudah ada transkripnya: pengumuman Shorts/akses awal versi 50 detik dan
+47 detik (isi sama dengan versi panjangnya), Rules of the Road bagian 1
+(pengulangan sistem Pedoman Komunitas), Copyright School (pengulangan
+strike hak cipta), izin hak cipta dan cegah unggah ulang (inti izin dan
+cegah salinan sudah masuk lewat video klaim/Copyright Match), Staying Safe
+(pengulangan keselamatan kreator), serta video Quickstart dasar membuat
+channel/format/upload dari ponsel/navigasi Studio/peralatan/editing dan
+moderasi seluler (sudah ditranskrip pekerja paralel dan diringkas di
+`yt_quickstart`/`yt_creator_basics`; channel Kings sudah jadi dan
+produksinya render kode, bukan kamera pemula). Dua video muncul di dua
+playlist sekaligus (sistem Pedoman Komunitas `m8jHLFAmPO0` dan keselamatan
+kreator `ZgyN2JBR6Z0`) — dihitung sekali.
+
+### Posisi angka Kings dan tenggatnya
+
+- Hozin Wate di **701 subscriber**: ambang subscriber akses awal YPP (500)
+  sudah lewat, sisa menuju ambang penuh **299 subscriber** lagi ke 1.000.
+  Yang menentukan bukan subscriber saja: sebelum **1 Februari 2027** ambang
+  penuhnya 1.000 subscriber + **4.000 jam** tonton publik valid 12 bulan
+  **atau 10 juta** penayangan Shorts publik valid 90 hari; mulai tanggal
+  itu pendaftar baru disebut butuh **8.000 jam atau 20 juta** Shorts
+  (terverifikasi resmi, lihat bagian kelayakan di atas; angka kemajuan
+  persis tetap dibaca dari tab Penghasilan Studio, bukan dari skill ini).
+- Artinya jadwal sekarang adalah lomba melawan kalender tanpa boleh
+  mengorbankan substansi: peninjauan YPP menilai **seisi channel**
+  (playlist YPP), dan data Ethan menunjukkan kata terbanyak dalam balasan
+  demonetisasi adalah **repetitive (138 dari 265)**, disusul
+  **unsatisfying/off-putting (109)** — jauh di atas reused content (14).
+  Mengejar 10 juta/4.000 jam dengan video kembar justru membangun alasan
+  penolakan pada saat peninjauan. Faceless dan AI bukan vonisnya: channel
+  yang dipulihkan di data Ethan tidak menampilkan wajah dan sebagian
+  terbuka memakai AI; yang berubah tiap upload adalah subjeknya.
+- Geography Kings diposisikan **tipe 3** (orisinal: riset dan naskah
+  sendiri, citra satelit asli berlisensi, identitas dan editing berniat,
+  fakta terverifikasi), bukan pabrik prompt/slideshow. Daftar format
+  berisiko Ethan yang wajib dijauhi persis: daftar fakta di atas gambar
+  stok berkali-kali sehari, cerita sama ganti nama, kutipan di atas klip
+  berulang, kompilasi tanpa tambahan, membacakan artikel orang, bencana
+  palsu ditampilkan nyata, dan karakter AI memberi nasihat
+  medis/keuangan/hukum.
+
+### Menjaga jadwal 2x upload/hari supaya tidak jadi templat
+
+Jadwal Kings: dua sesi sehari, pagi sekitar **07.00** dan sore **18.50**,
+tiap sesi video panjang + Shorts. Playlist Quickstart resmi menegaskan
+upload tiap hari tidak wajib dan pertumbuhan tidak berhubungan dengan jarak
+antar-upload — jadi jadwal ini alat uji dan pembangun jam tonton, bukan
+kewajiban yang boleh menurunkan mutu. Aturan menjaganya:
+
+1. **Topik tidak didaur ulang.** Isi yang sudah tayang tidak dipakai lagi;
+   tipe, aset, dan pola boleh dipakai ulang hanya dengan subjek, taruhan,
+   dan payoff yang berbeda nyata. Sebelum render jawab tertulis cek
+   repetitive dari audit Ethan: satu hal yang hanya ada di video ini. Bila
+   jawabannya hanya nama tempat/angka yang diganti, rombak rangkanya.
+2. **Hook digilir, bukan diseragamkan.** Rumus hook, kalimat judul,
+   komposisi frame pertama/thumbnail, gerakan kamera, dan rangka beat
+   digilir antar-sesi pagi-sore dan antar-hari; pola judul boleh mirip,
+   subjek dan janjinya yang berubah (garis channel yang dipulihkan di data
+   Ethan). Janji judul/thumbnail wajib dibayar isi — itu penawar label
+   unsatisfying, dan Quickstart resmi sejalan: thumbnail/judul menyesatkan
+   menurunkan waktu tonton.
+3. **Uji tukar judul/thumbnail sebelum publik.** Tukar judul dan thumbnail
+   video ini dengan video sebelumnya di kepala: bila tetap masuk akal
+   karena isinya bisa saling menggantikan, itu templat — perbaiki subjek/
+   sudutnya dulu. Untuk video panjang, kemasan yang ragu diadu lewat
+   Test & Compare resmi (sampai tiga thumbnail, dari video perubahan waktu
+   tonton); kemasan yang sudah berhasil jangan diubah, dan satu variabel
+   diubah sekali jalan supaya hasilnya bisa dibaca.
+4. **Slot boleh kosong, gerbang tidak boleh turun.** Bila naskah sesi pagi
+   atau sore tidak lulus gerbang ganda storytelling + berhenti scroll
+   (minimum 85/100) atau cek repetitive, slot dilewati atau diganti
+   postingan Komunitas, bukan diisi video templat. Satu video buruk tidak
+   menular ke channel menurut Quickstart resmi, tetapi pola kembar
+   se-channel adalah yang dinilai peninjauan YPP — yang dijaga polanya.
+5. **Diagnosis sepi pakai urutan resmi, bukan panik.** Waktu tonton turun:
+   cek perubahan strategi (termasuk jadwal 07.00/18.50 itu sendiri),
+   kemasan, minat topik vs persaingan, penonton rutin vs baru, baseline
+   seri, dan musiman. Penemuan adalah personalisasi penonton + performa
+   video; tag lemah (penambal salah eja), ikon kuning tidak memengaruhi
+   penemuan, dan tayangan di bawah 701 subscriber itu normal. Jangan
+   mengubah kemasan video yang sedang berjalan hanya karena views kecil.
+6. **Empat lapis aturan dicek terpisah sebelum publik** (detail di
+   `yt_policies_guidelines`): Pedoman Komunitas (peringatan pertama bisa
+   hangus lewat pelatihan 90 hari; tiga strike 90 hari channel dihapus),
+   hak cipta/Content ID (klaim bukan strike; sengketa hanya berbukti,
+   tenggat pengklaim 30 hari, banding 7 hari, counter notification 10 hari
+   kerja AS; kredit dan durasi pendek bukan izin; fair use diputuskan
+   pengadilan, bukan rencana produksi), ramah pengiklan (konteks edukasi
+   eksplisit di judul/thumbnail/deskripsi untuk topik bencana/horor;
+   upload private dulu sampai pemeriksaan selesai; ikon kuning bisa minta
+   peninjauan, biasanya sampai 7 hari, edit di Studio membatalkan tinjau
+   ulang), dan kebijakan YPP (orisinal dan autentik, perilaku tidak
+   merusak komunitas). Keamanan channel: phishing jalan masuk utama —
+   kata sandi hanya di accounts.google.com, tawaran sponsor diverifikasi
+   mandiri dan tidak pernah mengunduh berkas/memberi akses, verifikasi
+   2 langkah dan pemulihan akun wilayah Kings sendiri.
+7. **Penanda AI tidak disentuh.** Tetap urusan Kings sendiri; tidak
+   dicentang, diubah, atau disarankan diubah oleh Dosis di video mana pun.
+   Bagian Dosis hanya memastikan isi tidak menyamar: tidak meniru orang
+   nyata, tidak menyajikan adegan realistis palsu sebagai asli, tidak ada
+   persona AI ahli topik sensitif.
+
+Kesimpulan sintesis: kejar 1.000 subscriber + 4.000 jam/10 juta Shorts
+sebelum syarat naik 1 Februari 2027 dengan dua sesi daging semua yang
+subjeknya selalu baru. Kecepatan jadwal dipakai untuk mengumpulkan bukti
+format dan jam tonton, bukan untuk memproduksi kembar; begitu satu sesi
+mulai terasa bisa ditukar judul/thumbnail-nya dengan sesi sebelumnya, yang
+diperbaiki rangkanya — atau slotnya dilewati.
+
+## Audit Lobianco Dark "2.609 channel kecil meledak" (30 Des 2026)
+
+Sumber: https://youtu.be/zpDWrmq5agI, Lobianco Dark, 27 Des 2026, 8:03,
+±53,9 ribu penayangan dari ±1.860 subscriber saat diaudit — videonya
+sendiri outlier ±29x subscriber. Isinya turunan studi Ethan (sumber
+2.609 channel disebut di deskripsi) plus jualan alat berbayar Eleve di
+sepertiga akhir; alat dan janji hasilnya tidak diambil, mekanismenya
+yang dikunci. Bedah lengkap:
+`~/workspace/youtube-analisis/audit-lobianco-motor-video-2026-12-30.md`.
+
+Pelajaran yang diterapkan (detail prosedurnya di skill
+`pipeline_konten_auto` bagian "Motor vs suku cadang"):
+
+1. **Motor vs suku cadang**: yang membuat klik bukan topik (cangkang),
+   melainkan motor — ketegangan yang menggerakkan klik/tontonan. Judul
+   daftar fakta tanpa motor berhenti di belasan penayangan; motor sama
+   dengan suku cadang (konteks/subjek) diganti bekerja lagi. Ini
+   menjelaskan data Hozin Wate sendiri: Tamborasi 63,0% dan Diomede
+   62,7% tetap menonton karena motor paradoksnya terasa di badan, Bir
+   Tawil 44,3% dan Point Nemo 33,3% karena motornya abstrak/lemah.
+2. **Bank motor, bukan bank topik**: motor terbukti disimpan dan diisi
+   suku cadang tempat baru; sejalan aturan Kings pola menang di-upgrade
+   dan pagar anti-repetitive Ethan (satu hal yang hanya ada di video
+   ini = suku cadang barunya).
+3. **Uji cat ulang**: mengganti suku cadang semu (nama/angka mirip,
+   pengalaman sama) gagal, apalagi bila versi aslinya baru tayang di
+   bahasa yang sama — yang datang pertama yang diingat. Uji tertulis:
+   penonton video pertama akan merasa sudah menonton ini?
+4. **Berburu outlier mingguan**: saring minggu ini, bandingkan
+   penayangan vs subscriber channel kecil; persaingan adalah bukti
+   permintaan, ketiadaan pesaing adalah tanda tanya.
+5. **Tiga cek sebelum produksi**: permintaan terbukti, channel kecil
+   bisa masuk, motor bekerja di ≥2 tempat/channel — probabilitas,
+   bukan jaminan.
+6. **Kemasan tidak mengulang**: judul menjual bukti/taruhan, thumbnail
+   kesimpulan 3 kata; contoh thumbnailnya ramai empat gambar + wajah,
+   versi Hozin Wate tetap faceless satu subjek raksasa.
