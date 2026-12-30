@@ -1,0 +1,5 @@
+name: "cli_anything"
+title: "CLI-Anything Harness dan CLI-Hub"
+description: "Buat CLI terstruktur beroutput JSON plus SKILL.md untuk aplikasi GUI (GIMP, Blender, LibreOffice, OBS, Godot) dan cari harness di CLI-Hub; pakai saat Kings minta mengoperasikan aplikasi GUI lewat perintah atau menyebut CLI-Anything/cli-hub. Harness dipasang satu per satu atas perintah Kings."
+category: "Work and knowledge"
+include_in_prompt: true

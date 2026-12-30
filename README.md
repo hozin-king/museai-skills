@@ -2,7 +2,7 @@
 
 Kumpulan skill khusus Kings untuk Dosis (Muse), dicadangkan dari `~/workspace/custom-skills/`. Repo ini private.
 
-Total: **63 skill** di folder `skills/`.
+Total: **74 skill** di folder `skills/`.
 
 ## Cara pakai
 
@@ -22,6 +22,7 @@ Total: **63 skill** di folder `skills/`.
 - `cartoon_short_kit` — Buat Short kartun vertikal selesai dari audio: karakter kartu 2D bean-head di dunia 3D lukisan tinta (three.js Chromium headless, tanpa Remotion/GPU), musik dan
 - `cartoon_world` — Make a horizontal 16:9 YouTube cartoon with a flat 2D hero in a detailed 3D world, lip-sync and finished MP4; use when Kings asks for a cartoon-world explainer 
 - `chart_animation` — Buat video grafik animasi dari data: bar chart race, counter angka, ranking bergerak, visualisasi statistik; pakai saat Kings minta chart bergerak, video dari C
+- `cli_anything` — Buat CLI terstruktur beroutput JSON plus SKILL.md untuk aplikasi GUI dan cari harness di CLI-Hub; harness dipasang satu per satu atas perintah Kings.
 - `claude_shorts` — Ubah video panjang jadi klip Shorts vertikal siap viral (claude-shorts): transkripsi faster-whisper per kata, penilaian 8-12 kandidat segmen, persetujuan Kings,
 - `explainer_video` — Buat video penjelasan 30-90 detik: naskah, storyboard, adegan, narasi dan takarir sinkron; pakai saat Kings minta explainer video, video cara kerja, atau onboar
 - `figma_hyperframes` — Bawa Figma ke video HyperFrames: aset render, token brand, komponen, frame storyboard sebagai gerakan. Pakai saat Kings minta memakai desain/frame/logo Figma di
