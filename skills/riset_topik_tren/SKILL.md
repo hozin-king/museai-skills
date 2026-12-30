@@ -93,3 +93,26 @@ Catatan pemakaian:
 - Bandingkan hasil video sebelumnya (tetap menonton jam pertama) dengan kandidat berikutnya: format dan jenis topik yang menang diberi bobot lebih, yang kalah ditinggal.
 - Ingat penjara penayangan Shorts (0 / 1k / 10k / 30k): kandidat dipilih untuk menembus penjara berikutnya, bukan sekadar mengisi jadwal.
 - Kecepatan penting: topik tren yang relevan dikerjakan cepat sebelum basi, tanpa mengorbankan hook dan riset fakta.
+
+## Alat berburu outlier buatan sendiri (30 Desember 2026)
+
+Kings bertanya alat berbayar di video Lobianco bisa dibuat sendiri atau
+tidak; jawabannya alat ini, gratis, di `~/workspace/tools/outlier/`
+(`outlier.py` + `README.md`). Data publik YouTube lewat yt-dlp, tanpa
+login/API berbayar/kredensial.
+
+Wajib dijalankan pada riset Geography sebelum menyajikan kandidat,
+untuk membuktikan permintaan, bukan menebak:
+
+```bash
+python3 ~/workspace/tools/outlier/outlier.py --simpan ~/workspace/tools/outlier/hasil/
+python3 ~/workspace/tools/outlier/outlier.py --jenis shorts --maks-subs 200000
+```
+
+Keluaran tabel Markdown: skor outlier (55% rasio penayangan/subscriber,
+25% kecepatan tayang, 20% kecilnya channel), kelas OUTLIER KUAT/outlier/
+channel kecil bisa masuk, motor terbaca dari pola judul, pola judul,
+thumbnail. Ambil motornya ke bank motor, ganti suku cadangnya, bedah
+manual motor teratas, jangan menyalin isi/judul/thumbnail orang.
+Subscriber adalah angka hari ini, bukan saat tayang; hasil pencarian
+condong video lama besar, jadi saring dengan kueri spesifik.

@@ -228,3 +228,9 @@ tidak). Bedah lengkap di
 - **Kemasan**: judul menjual bukti/taruhan, thumbnail menjual kesimpulan
   sekitar 3 kata, keduanya tidak mengulang kata yang sama; tetap satu
   subjek raksasa faceless khas Hozin Wate.
+- **Alatnya buatan sendiri, gratis** (30 Desember 2026, pertanyaan Kings soal alat
+  berbayar Lobianco): `python3 ~/workspace/tools/outlier/outlier.py --simpan ~/workspace/tools/outlier/hasil/`
+  — data publik yt-dlp tanpa login/API berbayar, skor outlier dari rasio
+  penayangan/subscriber + kecepatan + kecilnya channel, motor terbaca dari
+  pola judul, keluaran tabel Markdown. Dokumentasi `~/workspace/tools/outlier/README.md`.
+
