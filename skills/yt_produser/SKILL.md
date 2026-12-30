@@ -1,14 +1,13 @@
 ---
 name: yt_produser
-description: Produser YouTube channel Hozin Wate Kings untuk video panjang dan Shorts, menyambung skill yang sudah ada. Pakai saat Kings minta buat video/konten YouTube, produser full auto, atau saat animasi/live game ngelag dan ngebug.
+description: "Produser YouTube channel Hozin Wate Kings untuk video panjang dan Shorts: cari dan skor ide, riset dua sumber, cerita, storyboard tabel, naskah, produksi, thumbnail full hook, metadata, QC, dan belajar dari analytics, menyambung skill yang sudah ada (pipeline_konten_auto, geography_videos, storytelling, shorts_berhenti_scroll, riset_topik_tren, yt_channel_growth). Pakai saat Kings minta buat video/konten YouTube, termasuk hanya kata buat video, minta produser full auto, atau saat animasi/live game ngelag dan ngebug. Aturan Kings mengikat: audit menyeluruh dulu, gerbang ganda minimum 85, target tetap menonton minimal 60%, upload private dulu, thumbnail full hook buatan sendiri, penanda AI diurus Kings jangan disentuh, publikasi hanya atas persetujuan/jadwal Kings, live jangan dihentikan."
 ---
 
 # YT Produser — Channel Hozin Wate
 
-Diterapkan 29 Desember 2026 atas perintah Kings dari berkas skill `yt-produser`
-buatan Claude. Prinsip Kings: **yang sudah ada diupgrade, yang belum ada
-ditambahkan**. Skill ini produser/orkestrator ringkas; ia menyambung skill
-yang sudah terpasang, bukan menggantikannya:
+Produser/orkestrator ringkas channel Hozin Wate; menyambung skill yang sudah
+terpasang, bukan menggantikannya. Prinsip Kings: yang sudah ada diupgrade,
+yang belum ada ditambahkan.
 
 | Tahap | Skill yang wajib dibaca/dijalankan |
 |---|---|
@@ -21,7 +20,7 @@ yang sudah terpasang, bukan menggantikannya:
 | Aturan resmi Studio | `yt_studio_resmi`, `yt_studio_tools` |
 | Gerak terasa hidup | `animation_principles` |
 
-## Aturan Kings mengalahkan berkas asal bila bentrok
+## Aturan Kings yang mengikat
 
 - **Audit menyeluruh pra-produksi dulu** (video terakhir, yang viral, performa
   channel, monetisasi, notifikasi Studio, komentar, anti-templat) sebelum
@@ -37,16 +36,15 @@ yang sudah terpasang, bukan menggantikannya:
 - **Thumbnail full hook buatan sendiri**, tidak pernah thumbnail bawaan
   YouTube dari isi video. Satu fokus besar, teks sedikit kontras, lulus cek
   ukuran kecil HP.
+- **Gaya thumbnail paten Semeru (aturan Kings 30 Des 2026, untuk semua video seterusnya, bukan cuma satu video)**: font besar tebal di kiri dengan outline hitam, baris pertama putih lalu kata kunci kuning, chip kecil berbingkai kuning di bawah kiri berisi nama subjek + angka kunci (mis. "SEMERU • 3.676 M"), subjek raksasa memenuhi sisi kanan, garis merah kecil di atas kiri, cincin merah penanda subjek bila cocok, tanpa kotak hitam besar di belakang teks. Teks tetap maksimal 3–4 kata, tidak mengulang judul kata demi kata, terbaca di ukuran kecil HP.
 - **Upload pertama private dulu** dengan paket hook lengkap. Publikasi/jadwal
   hanya atas persetujuan Kings atau jadwal yang sudah ia setujui (pagi
   ±07.00 dan sore ±18.50 WIB, masing-masing video panjang + Shorts topik
-  berbeda, produksi disiapkan jauh sebelum jam tayang). Berkas asal bilang
-  jangan upload tanpa kata "upload" — aturan Kings yang dipakai.
-- **Penanda AI YouTube diurus Kings sendiri: jangan disentuh**, jangan
-  dicentang/dikosongkan. (Berkas asal: "label AI bila perlu" — tidak dipakai.)
+  berbeda, produksi disiapkan jauh sebelum jam tayang).
+- **Penanda AI YouTube diurus Kings sendiri: jangan disentuh**, jangan dicentang/dikosongkan.
 - **Atribusi satelit/sumber hanya di deskripsi, tidak tampil di frame.**
   Di frame hanya nama/lokasi, label wilayah yang dibahas, angka kunci, chip
-  fakta, takarir satu baris. (Berkas asal: "kredit tampil" — tidak dipakai.)
+  fakta, takarir satu baris.
 - **Konten tayang tidak didaur ulang**; tipe dan aset boleh dipakai ulang
   dengan topik/sudut baru. Tiap video wajib satu hal yang hanya ada di video
   itu (anti-repetitive); uji tukar judul/thumbnail.
@@ -74,7 +72,7 @@ Baca `~/workspace/pipeline-konten/catatan-produser.md` dan daftar topik
 terpakai pipeline: topik sudah dibuat, hook dipakai, hasil CTR/retensi.
 Jangan ulang topik. Selesai produksi, catat topik + hook + hasil ke sana.
 
-## 2. Cari ide — skor lima kriteria (baru dari yt-produser)
+## 2. Cari ide — skor lima kriteria
 
 Di atas skor alat `riset_topik_tren`, nilai 10 kandidat 1–5 per kriteria:
 **Penasaran** (ingin tahu jawabannya?), **Dicari** (minat sekarang/sepanjang
@@ -84,7 +82,7 @@ lulus anti daur ulang dan anti-repetitive yang dipilih; catat alasannya.
 Sudut contoh: bentuk aneh, perbatasan unik, pulau terpencil, tempat
 tersembunyi, perubahan wilayah antar tahun, perbandingan ukuran.
 
-## 3. Riset — dua sumber (diperketat dari yt-produser)
+## 3. Riset — dua sumber
 
 - Utamakan lembaga resmi, ensiklopedia, jurnal, media tepercaya.
 - Angka, nama, lokasi, tahun: **minimal 2 sumber yang tidak saling menyalin**.
@@ -114,7 +112,7 @@ Kalimat pendek, satu kalimat satu tugas/informasi, tanpa basa-basi.
   pertama lulus tes mute; satu ide, fakta naik bertahap, re-hook 5–7 detik,
   visual berubah 1,5–3 detik; jawaban di akhir loop ke awal, tanpa outro.
 
-## 6. Storyboard — tabel wajib (baru dari yt-produser)
+## 6. Storyboard — tabel wajib
 
 Storyboard dibutuhkan Kings: storytelling = ceritanya, storyboard = urutan
 gambar adegannya. Simpan `storyboard.md` di folder produksi sebelum render:
@@ -140,9 +138,9 @@ bab), jangan ditumpuk.
 
 ## 8. Kemasan — paket hook
 
-- **Judul: buat 5, pilih 1** (baru dari yt-produser). Spesifik, kata penting
+- **Judul: buat 5, pilih 1**. Spesifik, kata penting
   di depan, hook jujur; Shorts ±50 karakter sebelum `#shorts`.
-- **Thumbnail: buat 3, pilih 1, simpan sisanya** (baru dari yt-produser)
+- **Thumbnail: buat 3, pilih 1, simpan sisanya**
   untuk uji A/B resmi video panjang publik (maks 3 pilihan) atau pengganti
   bila Kings menolak yang pertama. Full hook buatan sendiri, satu fokus,
   maks ±4 kata, kontras, terbaca kecil, sesuai judul/isi — bukan mengulang
@@ -181,3 +179,7 @@ dihapus/diprivatkan.
 
 Alat tidak tersedia = bilang tahap mana yang tidak bisa, kerjakan sisanya,
 jangan mengaku sudah melakukan. Render belum dites = jangan bilang mulus.
+
+## Detail Files
+
+- `references/animasi-mulus.md` — trik render/live mulus (frame-based, easing, zoom peta, pooling) dan tabel diagnosa ngelag/kedip/audio geser. Buka dengan `muse.read` saat animasi atau live game Kings ngelag, patah-patah, kedip, atau audio geser.
