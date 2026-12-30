@@ -265,3 +265,15 @@ Yang ditiru (struktur/motor, bukan isi/judul/kalimat):
 Tidak ditiru: durasi 15 menit langsung, mengabaikan Shorts (Shorts
 Hozin Wate mesin penemuan), topik dunia tanpa sudut Indonesia,
 clickbait orang, footage stok pihak lain.
+
+**Auto-apply teknik INVOICE (perintah Kings 30 Des 2026):** semua
+tekniknya yang bisa diterapkan sudah dibedah mendalam (transkrip 4
+video + frame + metadata; `~/workspace/youtube-analisis/teknik-invoice-indonesia-2026-12-30.md`)
+dan dijadikan skill **`invoice_indonesia_teknik`**
+(`~/workspace/custom-skills/invoice_indonesia_teknik/SKILL.md`).
+Setiap produksi Shorts maupun long **wajib** membaca dan melewati
+checklist skill itu sebelum render (ide paradoks peta, hook kontras,
+storytelling multi-faktor, storyboard peta berlabel, edit/thumbnail,
+pembawaan), di samping gerbang ganda 85. Teknik yang tidak cocok
+untuk topik itu alasannya ditulis di paket hook, bukan dilewati
+diam-diam.

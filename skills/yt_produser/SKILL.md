@@ -66,6 +66,16 @@ yang belum ada ditambahkan.
   tiap adegan + `qc_garis_tepian.py`), tambalan piksel tepian dilarang.
 - Layanan berbayar wajib izin Kings (harga + alternatif gratis dulu).
   Jangan pernah menghentikan live Kings. Bahasa Indonesia baik dan benar.
+- **Teknik INVOICE INDONESIA auto-apply (perintah Kings 30 Des 2026)**:
+  INVOICE INDONESIA (@invoiceindonesia) patokan channel; semua tekniknya
+  (ide pertanyaan paradoks peta sudut Indonesia, hook kontras dua sisi,
+  storytelling satu pertanyaan jawaban multi-faktor, storyboard peta
+  berlabel, edit/thumbnail chip pertanyaan, pembawaan reflektif) dibedah
+  di `~/workspace/youtube-analisis/teknik-invoice-indonesia-2026-12-30.md`
+  dan jadi skill **`invoice_indonesia_teknik`**. Setiap produksi Shorts
+  dan long wajib membaca skill itu dan melewati checklist-nya sebelum
+  render, di samping gerbang ganda 85; teknik yang tidak cocok alasannya
+  ditulis di paket hook. Struktur ditiru, isi/kalimat tidak.
 
 ## 0. Input (semua opsional)
 
