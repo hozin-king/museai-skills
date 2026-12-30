@@ -1,0 +1,5 @@
+name: "graphify"
+title: "Graphify Peta Kode"
+description: "Petakan folder kode jadi peta hubungan yang bisa ditanya dengan Graphify lokal; pakai saat Kings minta memetakan repo, audit hubungan antarberkas, atau persiapan refactor."
+category: "Work and knowledge"
+include_in_prompt: true
