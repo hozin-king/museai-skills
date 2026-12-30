@@ -9,6 +9,7 @@ Skill orkestrator ini dipakai saat Kings minta konten full auto: otomatis mencar
 - **Tidak daur ulang konten**: konten yang sudah tayang di channel tidak dipakai lagi. Aset dan tipenya boleh dipakai ulang dengan topik dan sudut baru, sama seperti YouTuber gaming main game yang sama bertahun-tahun dengan isi tiap video berbeda.
 - **Penanda AI YouTube diurus Kings sendiri**, jangan disentuh atau diubah. Atribusi satelit/sumber hanya di deskripsi, tidak tampil di frame.
 - **Publikasi hanya atas persetujuan Kings**, kecuali jadwal yang sudah ia setujui. Upload pertama selalu **private dulu** untuk dicek Kings.
+- **Riset mulai minimal 5 jam sebelum upload publik (aturan Kings 30 Des 2026)**: produksi slot pagi tayang 07.00 WIB mulai riset **02.00 WIB**, slot sore tayang 18.50 WIB mulai riset **13.50 WIB**. Tujuannya tidak buru-buru dan banyak waktu untuk audit, riset, naskah, storyboard, render, QC, dan paket hook. Jangan memulai produksi mepet jam tayang; bila mulai terlambat dari batas 5 jam, jangan mengorbankan gerbang mutu/QC demi mengejar slot — laporkan ke Kings dan geser/lewaati slot bila perlu.
 - Suara patokan: Gadis ekspresif, cepat-semangat, daging sejak detik pertama, seperti "20 Keanehan Peta Indonesia yang Jarang Disadari"; tidak berganti suara tanpa diminta Kings.
 - Bahasa Indonesia yang baik dan benar, jelas, tidak kaku. Teks layar bahasa Indonesia.
 - Layanan berbayar wajib izin Kings, sampaikan harga dan alternatif gratis dulu.
@@ -111,7 +112,7 @@ Keluaran `~/workspace/pipeline-konten/<slug-topik>/rencana.md` + `rencana.json`:
 
 ## Ritme otomatis
 
-- Satu putaran pipeline menghasilkan satu video. Jadwal tayang yang disetujui Kings: pagi ±07.00 dan sore ±18.50 WIB, masing-masing video panjang + Shorts topik berbeda, produksi disiapkan jauh sebelum jam tayang; di luar jadwal itu publikasi menunggu persetujuan Kings.
+- Satu putaran pipeline menghasilkan satu video. Jadwal tayang yang disetujui Kings: pagi ±07.00 dan sore ±18.50 WIB, masing-masing video panjang + Shorts topik berbeda. **Riset/produksi mulai minimal 5 jam sebelum tayang: pagi mulai 02.00 WIB, sore mulai 13.50 WIB** (aturan Kings 30 Des 2026, jangan buru-buru); di luar jadwal itu publikasi menunggu persetujuan Kings.
 - Topik tren dikerjakan sebelum basi, tanpa mengorbankan verifikasi dan hook. Jangan membanjiri channel video mirip (pola tidak autentik, risiko demonetisasi).
 
 ## Kerja paralel dan QC visual

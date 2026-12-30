@@ -41,6 +41,13 @@ yang belum ada ditambahkan.
   hanya atas persetujuan Kings atau jadwal yang sudah ia setujui (pagi
   ±07.00 dan sore ±18.50 WIB, masing-masing video panjang + Shorts topik
   berbeda, produksi disiapkan jauh sebelum jam tayang).
+- **Riset mulai minimal 5 jam sebelum upload publik (aturan Kings 30 Des 2026)**:
+  slot pagi tayang 07.00 WIB mulai riset **02.00 WIB**, slot sore tayang
+  18.50 WIB mulai riset **13.50 WIB**, supaya tidak buru-buru dan banyak
+  waktu untuk audit, riset, naskah, storyboard, render, QC, dan paket hook.
+  Jangan memulai produksi mepet jam tayang; bila terlambat dari batas 5 jam,
+  jangan mengorbankan gerbang mutu/QC demi mengejar slot — laporkan ke Kings
+  dan geser/lewaati slot bila perlu.
 - **Penanda AI YouTube diurus Kings sendiri: jangan disentuh**, jangan dicentang/dikosongkan.
 - **Atribusi satelit/sumber hanya di deskripsi, tidak tampil di frame.**
   Di frame hanya nama/lokasi, label wilayah yang dibahas, angka kunci, chip
