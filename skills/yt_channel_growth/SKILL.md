@@ -2240,3 +2240,20 @@ Pelajaran yang diterapkan (detail prosedurnya di skill
 6. **Kemasan tidak mengulang**: judul menjual bukti/taruhan, thumbnail
    kesimpulan 3 kata; contoh thumbnailnya ramai empat gambar + wajah,
    versi Hozin Wate tetap faceless satu subjek raksasa.
+
+## Patokan INVOICE INDONESIA (ditetapkan Kings 30 Desember 2026)
+
+Channel patokan pertumbuhan Hozin Wate: INVOICE INDONESIA
+(@invoiceindonesia), 1,77 jt subs, 630 long + 27 Shorts, sejak ±2020,
+median long 173 rb tayang, durasi median 15 menit, upload tiap 2–3
+hari, motor pertanyaan paradoks tempat bersudut Indonesia. Bedah:
+`~/workspace/youtube-analisis/bedah-invoice-indonesia-patokan-2026-12-30.md`.
+
+Target bertahap Kings dari 743 subs (30 Des 2026): tahap 1 tembus
+1.000 subs + median Shorts 2–3 rb + long 500–1.000 tayang/video;
+tahap 2 (1–10 rb subs) median long 5–20 rb, satu long paradoks
+Indonesia tembus 100 rb, 4.000 jam tonton; tahap 3 (10–100 rb subs)
+median long 50–100 rb mendekati median terbaru mereka 86,5 rb.
+Yang dikejar mesinnya (motor paradoks Indonesia + thumbnail peta +
+konsistensi evergreen), bukan angka 1,77 jt-nya besok. Nilai kemajuan
+dari median sendiri yang naik, sesuai aturan median di skill ini.

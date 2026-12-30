@@ -235,3 +235,33 @@ tidak). Bedah lengkap di
   penayangan/subscriber + kecepatan + kecilnya channel, motor terbaca dari
   pola judul, keluaran tabel Markdown. Dokumentasi `~/workspace/tools/outlier/README.md`.
 
+
+## Patokan INVOICE INDONESIA (ditetapkan Kings 30 Desember 2026)
+
+Kings: "nah ini sekarang bisa ini di jadikan patokan" untuk
+https://youtube.com/@invoiceindonesia. Bedah lengkap:
+`~/workspace/youtube-analisis/bedah-invoice-indonesia-patokan-2026-12-30.md`.
+Data 30 Des 2026: 1,77 jt subs, 630 long + 27 Shorts, sejak ±Mar 2020,
+total ±235 jt tayang long, median 173 rb/video (40 terbaru median
+86,5 rb), durasi median 15 menit, upload tiap 2–3 hari.
+
+Yang ditiru (struktur/motor, bukan isi/judul/kalimat):
+
+1. **Motor pertanyaan paradoks tempat**, utamanya sudut Indonesia:
+   "Mengapa [tempat Indonesia] aneh?", kekosongan di peta, tetangga
+   terlupakan, bencana jadi kekayaan, dulu raksasa sekarang apa.
+   Sudut Indonesia median-nya mengalahkan topik dunia umum di data
+   mereka sendiri (100 rb vs 67 rb, 40 video terbaru).
+2. **Angka pembanding terasa di badan** di judul (Krakatau 8,81 jt:
+   "30.000 kali bom Hiroshima"), bukan angka mentah.
+3. **Thumbnail peta satelit subjek raksasa + chip 2–4 kata pertanyaan**,
+   panah/garis rute, label lokasi kecil, tidak mengulang judul —
+   menyatu dengan gaya Semeru Hozin Wate.
+4. **Long satu topik dalam**: pertanyaan dibuka di awal, jawaban dibayar
+   bertahap; durasi naik bertahap 6 → 8–10 menit bila retensi menahan.
+5. **Topik evergreen + ritme konsisten**; katalog lama terus bekerja.
+6. **Median = patokan normal** yang dinaikkan bertahap, bukan viral.
+
+Tidak ditiru: durasi 15 menit langsung, mengabaikan Shorts (Shorts
+Hozin Wate mesin penemuan), topik dunia tanpa sudut Indonesia,
+clickbait orang, footage stok pihak lain.
