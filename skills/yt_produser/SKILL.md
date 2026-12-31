@@ -16,6 +16,7 @@ yang belum ada ditambahkan.
 | Cerita + naskah | `storytelling` |
 | Hook Shorts | `shorts_berhenti_scroll` |
 | Geography peta satelit | `geography_videos` |
+| Horor geografi Indonesia | `horor_geografi` (tempat horor/pesugihan/pemujaan di peta, utamanya video panjang, kata kunci minimal 25) |
 | Suara narasi | `narator_tts_id` (Gadis ekspresif) |
 | Aturan resmi Studio | `yt_studio_resmi`, `yt_studio_tools` |
 | Gerak terasa hidup | `animation_principles` |

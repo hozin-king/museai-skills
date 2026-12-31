@@ -63,6 +63,7 @@ Pasangkan topik ke satu format dan kerjakan lewat skill-nya, membaca SKILL.md sk
 | Format | Skill | Untuk |
 |---|---|---|
 | Geography | `geography_videos` | fakta tempat dan peta, satelit asli, overlay warna berlawanan latar |
+| Horor Geografi | `horor_geografi` | tempat nyata di peta yang dipercaya horor/pesugihan/pemujaan Indonesia, utamanya video panjang, kata kunci minimal 25 |
 | Horor Malam | `horor_malam` | pamali dan kisah horor Nusantara, siluet lampu minyak |
 | Konten Horor | `konten_horor` | horor sinematik dalam, enam cue |
 | Sen Yapardın | `sen_yapardin_blender_shorts` | cerita kartun 2.5D garis tinta cokelat |
