@@ -180,6 +180,51 @@ re-hook detik 5–7, payoff menyambung balik ke awal, tanpa outro; gerbang
   Cek juga frame pertama, takarir terbaca, tidak ada frame hitam/beku,
   tidak AI slop.
 
+## Berburu referensi sendiri (perintah Kings 31 Des 2026)
+
+Kings: "harusnya sih kamu bisa hunting sendiri kek apa yg di butuhkan kira
+kira kek oh ini kurang ini oh ini harus di giniin atau gimana ya lu nyari
+otomatis di internet referensi nya" dan "patokan kek apanya bisa di jadikan
+skill juga". Jadi skill ini tidak statis: **sebelum produksi horor-geografi
+berikutnya, dan berkala, Dosis berburu sendiri** tanpa menunggu disuruh.
+
+1. **Berburu**: jalankan alat outlier
+   `~/workspace/tools/outlier/outlier.py` dengan kueri horor/pesugihan/
+   tempat angker (Indonesia dan global), tambah pencarian web/YouTube.
+   Bedah 3–5 referensi terkuat: motor ketegangan, judul, thumbnail, hook
+   detik pertama, pembawaan narasi, struktur bagian, durasi, komentar
+   penonton. Transkrip dibedah strukturnya dengan
+   `~/workspace/tools/transkrip/transkrip.py`.
+2. **Bandingkan dengan produksi kita**: tulis kekurangan kita ("oh ini
+   kurang ini") dan perbaikan konkretnya ("oh ini harus diginiin");
+   perbaikan masuk checklist produksi berikutnya. Ambil pola/strukturnya
+   saja, isi riset sendiri, jangan menyalin isi/kalimat referensi.
+3. **Simpan di bank referensi** `references/bank-referensi.md` dengan
+   tanggal dan angka nyata, diperbarui tiap berburu.
+4. **Patokan resmi** di `references/patokan.md`: patokan utama
+   Ensiklopedia Horor (faceless narasi tempat angker, outlier 36,3x),
+   pendukung Nessie Judge #NERROR, RJL 5, dan channel pesugihan lapangan
+   untuk motor judul. Checklist patokan di berkas itu **wajib dilewati
+   sebelum render tiap video horor-geografi, auto diterapkan**, di samping
+   checklist INVOICE dan gerbang 85. Patokan diperbarui bila berburu
+   berikutnya menemukan yang lebih kuat, alasannya dicatat.
+
+## Alur full auto (penegasan Kings: "ya intinya biar full bisa Auto")
+
+Tanpa menunggu disuruh, Dosis menjalankan sendiri: (1) berburu referensi
+dan memperbarui patokan, (2) audit kekurangan produksi sendiri dan
+memperbaikinya, (3) memilih topik horor-geografi baru anti daur ulang
+dengan motor ketegangan klik tertulis, (4) naskah + storyboard + gerbang
+85 + checklist INVOICE + checklist patokan, (5) render, paket hook lengkap
+kata kunci minimal 25, thumbnail gaya Semeru, (6) upload private dulu lalu
+jadwalkan slot 07.00/18.50 bila masuk slot reguler (riset mulai minimal
+5 jam sebelum tayang, cek Studio anti-dobel), tepat satu komentar
+pemancing sesudah tayang, cek jam pertama dan bedah kegagalan. Kings hanya
+menilai hasil dan memberi koreksi; **koreksi Kings wajib ditulis balik ke
+skill ini** supaya tidak terulang. Batas tetap: penanda AI jangan
+disentuh, live jangan dihentikan, layanan berbayar wajib izin Kings,
+gerbang mutu tidak lulus = jangan upload asal, laporkan alasannya.
+
 ## Upload dan jadwal
 
 - **Upload private dulu** dengan paket hook lengkap; publik/jadwal hanya
