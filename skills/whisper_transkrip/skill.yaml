@@ -1,0 +1,5 @@
+name: "whisper_transkrip"
+title: "Whisper Transkrip Suara"
+description: "Transkrip audio/video jadi teks dan takarir per kata memakai Whisper resmi OpenAI lokal CPU; pakai saat Kings minta transkrip suara, subtitle, atau video tanpa subtitle."
+category: "Work and knowledge"
+include_in_prompt: true
