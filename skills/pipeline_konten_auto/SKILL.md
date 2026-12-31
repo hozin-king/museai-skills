@@ -119,6 +119,7 @@ Keluaran `~/workspace/pipeline-konten/<slug-topik>/rencana.md` + `rencana.json`:
 ## Kerja paralel dan QC visual
 
 - **Peran paralel**: riset topik, verifikasi fakta, naskah, render/visual, suara+takarir, paket hook, dan satu **pemeriksa akhir** yang menonton hasil jadi dan menolak/menyuruh perbaiki sebelum sampai ke Kings. Pakai subagent yang ada; layanan berbayar sejenis tidak dipasang tanpa izin eksplisit Kings.
+- **QC penataan teks wajib (teguran Kings 31 Des 2026)**: semua video mengikuti sistem tipografi & penataan teks tetap di skill `geography_videos` (zona papan atas tetap, label tempat satu gaya, chip angka satu gaya, takarir satu baris zona bawah tetap, satu keluarga font, jarak aman tepi, larangan teks menabrak subjek/rute/label dan kotak template asal, uji "kenapa di situ" tiap elemen). Montase frame wajib diperiksa mata khusus teks sebelum render dinyatakan selesai; teks nabrak/melayang/ukuran beda-beda/takarir dua baris = gagal, render ulang. Patokan RedBionic ID https://youtu.be/MphViLig3v8.
 - **QC visual sinkron narasi**: tiap kalimat narasi baru, layar harus sudah menunjukkan hal yang disebut; layar tidak berubah lebih dari sekitar 2 detik saat narasi pindah topik = gagal, perbaiki dulu.
 - **Tes mute**: cerita utuh dipahami tanpa suara (takarir besar, hook visual detik pertama). Twist/payoff ditahan di akhir agar penonton bertahan.
 - **Yang menang diulang tipenya, bukan videonya**: dilarang membuat ulang video yang sama dengan variasi kecil dan memakai klip viral orang lain sebagai bahan utama.

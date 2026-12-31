@@ -296,3 +296,75 @@ storyboard Geography bertema tempat bersejarah. Intinya mengikat:
   penutup, sekitar −14 LUFS. Gerbang ganda ≥85/100, tetap menonton
   ≥60%, thumbnail full hook buatan sendiri, upload private dulu,
   penanda AI diurus Kings.
+
+## Sistem tipografi & penataan teks tetap (teguran Kings 31 Des 2026, patokan RedBionic ID)
+
+Kings menegur keras 31 Des 2026: teks video kita masih terasa template,
+penataannya acak-acakan dan amburadul asal taruh. Patokannya RedBionic ID
+"3 Trayek Bus Terpanjang di Indonesia" https://youtu.be/MphViLig3v8
+(audit: `~/workspace/youtube-analisis/audit-redbionic-trayek-bus-2026-12-31.md`):
+teksnya sudah diedit beneran, bukan kotak template ditempel. Sistem di bawah
+mengikat semua video Geography (Shorts dan panjang) mulai sekarang.
+
+### Zona tetap (koordinat relatif frame, tidak berpindah antaradegan)
+- **Zona papan (atas)**: papan ranking/judul bab selalu di zona atas yang
+  sama, rata kiri dengan margin aman yang sama. Format ranking: baris
+  bernomor 1-2-3 bertumpuk rapi, slot belum terungkap tampil "?" (lubang
+  penasaran visual permanen), slot terisi teksnya rata dan seukuran.
+  Papan tidak melompat, tidak bergeser, tidak berganti gaya di tengah video.
+- **Zona subjek (tengah)**: peta/subjek mengisi frame; rute digambar
+  mengikuti jalan/bentuk asli. Zona ini bersih dari teks bebas — hanya
+  label tempat dan chip angka yang boleh masuk, itu pun menempel pada
+  titiknya.
+- **Label tempat**: satu gaya saja per video — kotak putih sudut membulat
+  kecil, teks gelap tebal satu baris, menempel di titik tempatnya dengan
+  penanda titik kecil. Ukuran semua label sama; label tidak menutupi rute,
+  subjek, atau label lain; bila bertabrakan, geser labelnya, bukan
+  mengecilkan font-nya.
+- **Chip angka kunci**: satu gaya saja — chip kecil kontras (mis. kuning
+  berteks gelap) berisi angka + satuan, selalu di posisi relatif yang sama
+  terhadap subjeknya, muncul sesudah kamera berhenti (lihat gerak
+  anti-kaku). Satu chip per fakta, tidak bertumpuk.
+- **Zona takarir (bawah tetap)**: takarir selalu satu baris di zona bawah
+  yang sama, kotak gelap semitransparan selebar teksnya, rata tengah.
+  Kalimat narasi dipecah agar muat satu baris; takarir dua baris = gagal.
+  Zona takarir tidak menutupi label/chip; bila subjek penting di bawah,
+  kamera yang digeser, bukan takarirnya yang dipindah-pindah.
+- **Jarak aman tepi**: semua teks minimal 4% lebar frame dari tepi kiri/
+  kanan dan 3% tinggi frame dari tepi atas/bawah (Shorts: hindari zona
+  tombol kanan dan judul bawah YouTube, takarir di atas zona itu).
+
+### Hierarki & gaya
+- **Satu keluarga font** per video (sans tebal bersih), beda tingkat hanya
+  lewat ukuran dan bobot: papan/judul terbesar, label tempat menengah,
+  chip angka menengah-kecil, takarir terbaca jelas di HP. Tidak ada font
+  dekoratif, tidak ada gaya teks baru muncul di tengah video.
+- **Kontras wajib**: teks terang di atas kotak gelap atau teks gelap di
+  atas kotak terang; teks langsung di atas satelit hanya bila outline/
+  bayangan membuatnya terbaca di ukuran HP. Uji di ukuran kecil: tidak
+  terbaca = gagal.
+- **Satu fakta per layar**: tiap layar maksimal satu pesan teks utama di
+  luar papan, label, dan takarir. Teks tidak mengulang narasi kata demi
+  kata; teks menambah angka/nama yang tidak terucap atau menegaskan
+  taruhannya.
+- **Larangan template asal**: dilarang kotak/kartu generik yang ditempel
+  tanpa hubungan dengan subjek, teks melayang tanpa jangkar visual,
+  ukuran teks beda-beda antaradegan untuk peran yang sama, dan penataan
+  yang berubah-ubah tanpa alasan cerita.
+- **Uji "kenapa di situ"**: sebelum render, tiap elemen teks harus bisa
+  dijawab satu kalimat kenapa posisinya di situ dan kenapa ukurannya
+  segitu. Tidak bisa dijawab = pindah atau hapus elemennya.
+
+### Gerbang QC penataan teks (wajib, sebelum render dinyatakan selesai)
+- Montase frame (awal+tengah+akhir tiap adegan, sama seperti QC garis
+  tepian) wajib diperiksa mata khusus teks, bukan cuma tepian.
+- Gagal bila ada satu saja: teks menabrak subjek/rute/label/chip lain;
+  teks melayang tanpa jangkar; ukuran teks sejenis beda-beda antaradegan;
+  takarir dua baris atau berpindah zona; papan ranking bergeser/berganti
+  gaya; teks keluar jarak aman tepi; teks tidak terbaca di ukuran HP;
+  kotak template asal tempel.
+- Gagal = perbaiki penataannya lalu render ulang, periksa lagi montasenya.
+  Jangan upload/nyatakan selesai sebelum QC teks lulus. Catat hasil QC
+  teks (lulus/gagal + yang diperbaiki) di log produksi video itu.
+- Aturan lain tidak berubah: atribusi satelit hanya di deskripsi,
+  thumbnail gaya Semeru, satu gaya penataan per video jangan ditumpuk.

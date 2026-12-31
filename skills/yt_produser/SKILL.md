@@ -177,6 +177,7 @@ bab), jangan ditumpuk.
 - [ ] Kata kunci/tag minimal 20, detail & spesifik sesuai konteks video
 - [ ] 5 detik pertama dipahami tanpa suara (tes mute)
 - [ ] Teks terbaca di HP, audio sinkron ±-14 LUFS, tidak ada typo
+- [ ] QC penataan teks lulus (sistem tipografi tetap `geography_videos`: zona papan/label/chip/takarir tetap, takarir satu baris, tidak ada teks nabrak/melayang/template asal; gagal = render ulang)
 - [ ] QC garis tepian lulus; tidak ada atribusi bocor ke frame
 - [ ] Beda sudut/struktur/subjek dari video sebelumnya (uji tukar judul)
 - [ ] Aset boleh dipakai; penanda AI tidak disentuh

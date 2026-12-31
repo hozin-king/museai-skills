@@ -1,4 +1,4 @@
-# Animasi mulus & diagnosa ngelag (dari yt-produser, diterapkan 29 Des 2026)
+# Animasi mulus & diagnosa ngelag
 
 Dipakai saat animasi/render/live game Kings ngelag, patah-patah, kedip, atau
 audio geser. Prinsip Kings tetap: render hanya yang masuk kamera, uji
