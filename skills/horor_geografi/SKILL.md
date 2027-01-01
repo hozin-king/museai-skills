@@ -1,6 +1,6 @@
 ---
 name: horor_geografi
-description: "Buat konten horor geografi Indonesia untuk channel Hozin Wate Kings: tempat nyata di peta satelit yang dipercaya horor, pesugihan, pemujaan, atau keramat (gunung pesugihan, alas angker, pantai selatan, bangunan tua, danau/sungai keramat, makam keramat, desa adat/larangan). Utamanya video panjang, Shorts boleh sebagai corong. Hook paradoks tempat nyata vs kepercayaan, pembawaan Gadis ekspresif mood horor yang matang dan agak mencekam, kata kunci minimal 25 detail spesifik. Pakai saat Kings minta konten horor geografi, tempat horor/pesugihan/pemujaan di Indonesia, atau menyebut horor_geografi."
+description: "Buat konten horor geografi Indonesia untuk channel Hozin Wate Kings: tempat nyata di peta satelit yang dipercaya horor, pesugihan, pemujaan, atau keramat (gunung pesugihan, alas angker, pantai selatan, bangunan tua, danau/sungai keramat, makam keramat, desa adat/larangan). Utamanya video panjang, Shorts boleh sebagai corong. Hook paradoks tempat nyata vs kepercayaan, pembawaan Gadis ekspresif mood horor yang matang dan agak mencekam, kata kunci minimal 40 detail spesifik. Pakai saat Kings minta konten horor geografi, tempat horor/pesugihan/pemujaan di Indonesia, atau menyebut horor_geografi."
 ---
 
 # Horor Geografi — Hozin Wate
@@ -34,12 +34,10 @@ kepercayaan/sejarah tempat itu, bukan cerita pamali atau animasi hantu.
   pertama (hook + intro + awal bagian pertama, suara dan backsound asli),
   (5) outline bagian-bagian bernomor + perkiraan durasi total. Render penuh
   menunggu penilaian Kings atas contoh itu.
-- **Kata kunci minimal 25** (aturan Kings 31 Des 2026: "kata kunci nya
-  minimal 25 kita boost banter soalnya itu"), detail dan spesifik sesuai
+- **Kata kunci minimal 40** (aturan Kings 1 Jan 2027: "tags atau kata kuncinya di naikin minimal 40", naik dari minimal 25), detail dan spesifik sesuai
   konteks: nama tempat, lokasi administratif, istilah kepercayaan yang
   dibahas, tokoh/legenda terkait, angka/fakta kunci, variasi kata pencarian
-  penonton yang nyambung, lalu niche channel. Ini di atas standar umum
-  channel minimal 20. Tag lama yang sudah ada ditambah, jangan
+  penonton yang nyambung, lalu niche channel. Sama dengan standar umum channel minimal 40 sejak 1 Jan 2027. Total karakter tag YouTube maks 500, jadi pilih frasa pendek spesifik agar minimal 40 muat; hitung karakter sebelum upload. Tag lama yang sudah ada ditambah, jangan
   diubah/dihapus. Tanpa tag menyesatkan atau tidak nyambung isi.
 - **Hook harus kuat.** Paradoksnya: tempat ini nyata, ada di peta, bisa
   didatangi — tapi orang datang bukan untuk pemandangannya. Kontras dua sisi
@@ -171,7 +169,7 @@ re-hook detik 5–7, payoff menyambung balik ke awal, tanpa outro; gerbang
   kata, chip 2–4 kata, tidak mengulang judul, terbaca ukuran kecil HP.
 - Deskripsi hook pembuka, ringkasan isi, atribusi satelit/sumber, ajakan
   komentar, baris Saweria, hashtag relevan.
-- **Kata kunci minimal 25** detail spesifik (lihat aturan di atas).
+- **Kata kunci minimal 40** detail spesifik (lihat aturan di atas).
 - **Tepat satu komentar pemancing** dari pertanyaan biner payoff, dipasang
   dan disematkan sesudah tayang, tidak dobel.
 - **QC garis tepian wajib** sesudah render (`qc_garis_tepian.py` di
@@ -216,7 +214,7 @@ dan memperbarui patokan, (2) audit kekurangan produksi sendiri dan
 memperbaikinya, (3) memilih topik horor-geografi baru anti daur ulang
 dengan motor ketegangan klik tertulis, (4) naskah + storyboard + gerbang
 85 + checklist INVOICE + checklist patokan, (5) render, paket hook lengkap
-kata kunci minimal 25, thumbnail gaya Semeru, (6) upload private dulu lalu
+kata kunci minimal 40, thumbnail gaya Semeru, (6) upload private dulu lalu
 jadwalkan slot 07.00/18.50 bila masuk slot reguler (riset mulai minimal
 5 jam sebelum tayang, cek Studio anti-dobel), tepat satu komentar
 pemancing sesudah tayang, cek jam pertama dan bedah kegagalan. Kings hanya

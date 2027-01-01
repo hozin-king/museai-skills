@@ -72,6 +72,6 @@ Tekniknya yang diterapkan:
 - [ ] Pembawaan Gadis ekspresif mood horor matang-mencekam, kontras
       berpasangan, kalimat pendek di momen kunci.
 - [ ] Visual satelit bernuansa malam terbaca jelas; storyboard tabel ada.
-- [ ] Kata kunci minimal 25 detail spesifik; tepat satu komentar
+- [ ] Kata kunci minimal 40 detail spesifik; tepat satu komentar
       pemancing pertanyaan biner.
 - [ ] Fakta vs kepercayaan dibedakan; tidak ada panduan ritual.

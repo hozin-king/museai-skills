@@ -63,7 +63,7 @@ Pasangkan topik ke satu format dan kerjakan lewat skill-nya, membaca SKILL.md sk
 | Format | Skill | Untuk |
 |---|---|---|
 | Geography | `geography_videos` | fakta tempat dan peta, satelit asli, overlay warna berlawanan latar |
-| Horor Geografi | `horor_geografi` | tempat nyata di peta yang dipercaya horor/pesugihan/pemujaan Indonesia, utamanya video panjang, kata kunci minimal 25 |
+| Horor Geografi | `horor_geografi` | tempat nyata di peta yang dipercaya horor/pesugihan/pemujaan Indonesia, utamanya video panjang, kata kunci minimal 40 |
 | Horor Malam | `horor_malam` | pamali dan kisah horor Nusantara, siluet lampu minyak |
 | Konten Horor | `konten_horor` | horor sinematik dalam, enam cue |
 | Sen Yapardın | `sen_yapardin_blender_shorts` | cerita kartun 2.5D garis tinta cokelat |
@@ -81,7 +81,7 @@ Setiap video wajib paket hook utuh, disimpan di folder produksi:
 
 - **Judul**: buat 5, pilih 1; hook berangka/kontras, jujur, sekitar 50 karakter sebelum `#shorts` untuk Shorts.
 - **Deskripsi** hook pembuka, ajakan komentar, ajakan subscribe, baris Saweria `https://saweria.co/hozinking`, hashtag relevan.
-- **Tag/kata kunci**: **Kata kunci/tag minimal 20** (aturan Kings 29 Des 2026): setiap video — video panjang maupun Shorts, yang masih terjadwal/private maupun semua konten selanjutnya — wajib minimal 20 kata kunci/tag, sedetail dan sespesifik mungkin sesuai konteks isi videonya (nama tempat/subjek, lokasi, angka/fakta kunci, istilah yang benar-benar dibahas, variasi kata pencarian penonton yang nyambung, lalu niche channel). Tag lama yang sudah ada ditambah, jangan diubah/dihapus. Tanpa tag menyesatkan atau tidak nyambung isi; kata kunci channel besar tidak disalin apa adanya.
+- **Tag/kata kunci**: **Kata kunci/tag minimal 40** (aturan Kings 1 Jan 2027, naik dari minimal 20): setiap video — video panjang maupun Shorts, yang masih terjadwal/private maupun semua konten selanjutnya — wajib minimal 40 kata kunci/tag, sedetail dan sespesifik mungkin sesuai konteks isi videonya (nama tempat/subjek, lokasi, angka/fakta kunci, istilah yang benar-benar dibahas, variasi kata pencarian penonton yang nyambung, lalu niche channel). Tag lama yang sudah ada ditambah, jangan diubah/dihapus. Tanpa tag menyesatkan atau tidak nyambung isi; kata kunci channel besar tidak disalin apa adanya. Total karakter tag YouTube maks 500, jadi pilih frasa pendek spesifik agar minimal 40 muat; hitung karakter sebelum upload.
 - **Thumbnail full hook buatan sendiri** (bukan frame bawaan YouTube): buat 3, pilih 1, sisanya untuk uji A/B resmi video panjang publik (maks 3) atau pengganti bila Kings menolak; satu fokus besar, teks sedikit kontras, terbaca di ukuran kecil, subjek sesuai judul/isi.
 - **Gaya thumbnail paten Semeru (aturan Kings 30 Des 2026, untuk semua video seterusnya, bukan cuma satu video)**: font besar tebal di kiri dengan outline hitam, baris pertama putih lalu kata kunci kuning, chip kecil berbingkai kuning di bawah kiri berisi nama subjek + angka kunci (mis. "SEMERU • 3.676 M"), subjek raksasa memenuhi sisi kanan, garis merah kecil di atas kiri, cincin merah penanda subjek bila cocok, tanpa kotak hitam besar di belakang teks. Teks tetap maksimal 3–4 kata, tidak mengulang judul kata demi kata, terbaca di ukuran kecil HP.
 - **Komentar tersemat** pertanyaan pemancing komentar, dipasang begitu video publik.

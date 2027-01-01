@@ -16,7 +16,7 @@ yang belum ada ditambahkan.
 | Cerita + naskah | `storytelling` |
 | Hook Shorts | `shorts_berhenti_scroll` |
 | Geography peta satelit | `geography_videos` |
-| Horor geografi Indonesia | `horor_geografi` (tempat horor/pesugihan/pemujaan di peta, utamanya video panjang, kata kunci minimal 25) |
+| Horor geografi Indonesia | `horor_geografi` (tempat horor/pesugihan/pemujaan di peta, utamanya video panjang, kata kunci minimal 40) |
 | Suara narasi | `narator_tts_id` (Gadis ekspresif) |
 | Aturan resmi Studio | `yt_studio_resmi`, `yt_studio_tools` |
 | Gerak terasa hidup | `animation_principles` |
@@ -165,7 +165,7 @@ bab), jangan ditumpuk.
   judul kata demi kata, tapi subjeknya sama jelasnya.
 - Deskripsi hook: pembuka inti, bab (panjang), pertanyaan komentar, Saweria,
   kredit sumber/atribusi, hashtag.
-- **Kata kunci/tag minimal 20** (aturan Kings 29 Des 2026): setiap video — video panjang maupun Shorts, yang masih terjadwal/private maupun semua konten selanjutnya — wajib minimal 20 kata kunci/tag, sedetail dan sespesifik mungkin sesuai konteks isi videonya (nama tempat/subjek, lokasi, angka/fakta kunci, istilah yang benar-benar dibahas, variasi kata pencarian penonton yang nyambung, lalu niche channel). Tag lama yang sudah ada ditambah, jangan diubah/dihapus. Tanpa tag menyesatkan atau tidak nyambung isi; kata kunci channel besar tidak disalin apa adanya.
+- **Kata kunci/tag minimal 40** (aturan Kings 1 Jan 2027, naik dari minimal 20): setiap video — video panjang maupun Shorts, yang masih terjadwal/private maupun semua konten selanjutnya — wajib minimal 40 kata kunci/tag, sedetail dan sespesifik mungkin sesuai konteks isi videonya (nama tempat/subjek, lokasi, angka/fakta kunci, istilah yang benar-benar dibahas, variasi kata pencarian penonton yang nyambung, lalu niche channel). Tag lama yang sudah ada ditambah, jangan diubah/dihapus. Tanpa tag menyesatkan atau tidak nyambung isi; kata kunci channel besar tidak disalin apa adanya. Total karakter tag YouTube maks 500, jadi pilih frasa pendek spesifik agar minimal 40 muat; hitung karakter sebelum upload.
 - Satu komentar tersemat berisi pertanyaan pilihan/dilema biner.
 
 ## 9. Cek sendiri sebelum serahkan
@@ -174,7 +174,7 @@ bab), jangan ditumpuk.
 - [ ] Fakta sesuai `sumber.md`, dua sumber untuk angka kunci
 - [ ] Lokasi di layar sesuai yang dibahas; batas wilayah berlabel
 - [ ] Judul/thumbnail/frame pertama hook jujur, tidak membingungkan
-- [ ] Kata kunci/tag minimal 20, detail & spesifik sesuai konteks video
+- [ ] Kata kunci/tag minimal 40, detail & spesifik sesuai konteks video
 - [ ] 5 detik pertama dipahami tanpa suara (tes mute)
 - [ ] Teks terbaca di HP, audio sinkron ±-14 LUFS, tidak ada typo
 - [ ] QC penataan teks lulus (sistem tipografi tetap `geography_videos`: zona papan/label/chip/takarir tetap, takarir satu baris, tidak ada teks nabrak/melayang/template asal; gagal = render ulang)
