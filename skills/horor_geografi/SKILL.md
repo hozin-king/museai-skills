@@ -37,7 +37,7 @@ kepercayaan/sejarah tempat itu, bukan cerita pamali atau animasi hantu.
 - **Kata kunci minimal 40** (aturan Kings 1 Jan 2027: "tags atau kata kuncinya di naikin minimal 40", naik dari minimal 25), detail dan spesifik sesuai
   konteks: nama tempat, lokasi administratif, istilah kepercayaan yang
   dibahas, tokoh/legenda terkait, angka/fakta kunci, variasi kata pencarian
-  penonton yang nyambung, lalu niche channel. Sama dengan standar umum channel minimal 40 sejak 1 Jan 2027. Total karakter tag YouTube maks 500, jadi pilih frasa pendek spesifik agar minimal 40 muat; hitung karakter sebelum upload. Tag lama yang sudah ada ditambah, jangan
+  penonton yang nyambung, lalu niche channel. Sama dengan standar umum channel minimal 40 sejak 1 Jan 2027. Total karakter tag YouTube maks 500, jadi pilih frasa pendek spesifik agar minimal 40 muat; hitung karakter sebelum upload. **Tags di deskripsi (aturan Kings 1 Jan 2027):** semua video berikutnya — video panjang DAN Shorts, termasuk horor-geografi — deskripsinya wajib ditutup blok `Tags:` di akhir berisi minimal 40 hashtag spesifik sesuai konteks (tanpa spasi, relevan, bukan spam generik), di luar kolom tag minimal 40 frasa pendek maks 500 karakter di atas; deskripsi muat jauh lebih banyak jadi tags deskripsi jangan dikurangi. Tag lama yang sudah ada ditambah, jangan
   diubah/dihapus. Tanpa tag menyesatkan atau tidak nyambung isi.
 - **Hook harus kuat.** Paradoksnya: tempat ini nyata, ada di peta, bisa
   didatangi — tapi orang datang bukan untuk pemandangannya. Kontras dua sisi
