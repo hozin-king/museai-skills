@@ -1,0 +1,5 @@
+name: "pr_social_automation"
+title: "PR.SOCIAL Automation"
+description: "Kelola tugas berbayar PR.SOCIAL (follow, like, comment, repost) sebagai batch terukur dengan peringkat bayaran per menit, verifikasi dashboard, dan ledger harian; pakai hanya saat Kings memerintahkan eksplisit dan hanya pada akun terpisah khusus tugas, tidak pernah akun Hozin Wate atau akun utama."
+category: "Work and knowledge"
+include_in_prompt: true
